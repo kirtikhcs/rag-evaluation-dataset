@@ -1,0 +1,764 @@
+{
+  "question": "Sleep nutrition",
+  "question_id": "Q10",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 84,
+  "top_results": [
+    {
+      "post_id": "35279886",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: sleep + food, food + sleep | Foods: magnesium, melatonin, chamomile",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "28382795",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: food + sleep, bedtime food | Foods: magnesium, cherry, almond",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26481031",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: sleep + food, food + sleep | Foods: magnesium, melatonin, kiwi",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "29356374",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: sleep + food, food + sleep | Foods: magnesium, melatonin",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30480156",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, melatonin",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "25299919",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: melatonin, kiwi, almond",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "26398276",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, melatonin",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "32079024",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, melatonin",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "32559309",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: bedtime food | Foods: magnesium, milk",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "27801826",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: bedtime food | Foods: milk, honey",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "29995775",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, melatonin, tryptophan",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30164932",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, milk, honey",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26777863",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, milk",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "26698479",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, almond, milk",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "29633728",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: bedtime food | Foods: almond, milk",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30298386",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, milk",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "25492214",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: sleep + food, food + sleep | Foods: melatonin",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "32871777",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: sleep + food | Foods: magnesium, melatonin",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "34512850",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep | Foods: magnesium, honey",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "27438128",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: food + sleep, bedtime food | Foods: melatonin",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "29793359",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: sleep + food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "34685701",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "28044604",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "25890533",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "27986757",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "35260079",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "32710000",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "35397328",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "25851470",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "25786989",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31862565",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "32911772",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "31286595",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "24338105",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "27554324",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "33034467",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "35212342",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "25653053",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: sleep + food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "36083483",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bedtime food | Foods: honey",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "29582947",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "26283096",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "32033376",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "24913717",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "34611845",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bedtime food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28239264",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bedtime food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "25294122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "30602491",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bedtime food | Foods: melatonin",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "25987120",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "24794546",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: sleep + food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "30262648",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "35359880",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: chamomile",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "30681826",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bedtime food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "26519882",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bedtime food | Foods: chamomile",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "36136412",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: sleep + food | Foods: melatonin",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "26370186",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "25386227",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: melatonin",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "26347407",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "28181243",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: sleep + food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "27729578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "32628696",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bedtime food | Foods: milk",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "30574853",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: chamomile",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "35499343",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "34611828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "28675081",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: sleep + food | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26085365",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "34846491",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + sleep | Foods: magnesium",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "33456598",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "24376214",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: improve sleep food | Foods: ",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "25294107",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: improve sleep food | Foods: ",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25816542",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "31873142",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "25405319",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "29756977",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "31047773",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "24908910",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "29994772",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "36023888",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "34555345",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "29875180",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "24602730",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "29443965",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "32435876",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "24824101",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "24798156",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bedtime food | Foods: ",
+      "is_relevant": true,
+      "rank": 84
+    }
+  ]
+}

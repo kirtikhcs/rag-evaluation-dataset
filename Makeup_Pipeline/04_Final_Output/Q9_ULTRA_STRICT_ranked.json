@@ -1,0 +1,908 @@
+{
+  "question": "Makeup hacks",
+  "question_id": "Q9",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 115,
+  "top_results": [
+    {
+      "post_id": "25176937",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hack + method, how to + area | Areas: eyeshadow, eyeliner, brow",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30745652",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hack + method, how to + area | Areas: concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "35126950",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hack + method, secret + area | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26220121",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "35677612",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28354350",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: contour, blush, mascara",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "24841289",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: eyeshadow, setting, blend",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "25119379",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "24520787",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, eyeshadow, eyeliner",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "31070874",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, eyeshadow",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, blush, eyeliner",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "28241339",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25799267",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "32720030",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, blush, setting",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "26606392",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, lipstick, setting",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "26544126",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, eyeliner",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "31413141",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "32861128",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "30744853",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: foundation, setting, blend",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "29076489",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: setting, blend, highlight",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "35346118",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "29888441",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, blush, eyeliner",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "34736111",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: blush, mascara, brow",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "27789105",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "30025909",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, setting, blend",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "34997631",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26659216",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "33865788",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: lipstick, brow, highlight",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "32849370",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, setting, highlight",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "31224339",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, blend, highlight",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "26463964",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: eyeshadow, brow, setting",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "25857045",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, eyeshadow, mascara",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "24938635",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28523550",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: blush, mascara, brow",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "33507826",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "34031144",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, brow, setting",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26737686",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, lipstick, setting",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "34385467",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "26467083",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "31279937",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "26848555",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "26085445",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, contour, setting",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "28246616",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "27077162",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "24499845",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, contour, blush",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "32815456",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, blush, blend",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "34548659",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: brow, highlight",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "25040195",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, eyeshadow",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "36044670",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, blush, mascara",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "28517808",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: contour, eyeshadow, mascara",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "35641205",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, setting, blend",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "28439972",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, setting, blend",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "32429186",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "34547681",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, lipstick, brow",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "26495807",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: brow, blend, highlight",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "34384087",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: eyeshadow, mascara, brow",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "26586448",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "28819327",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "27583000",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "35495960",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, blend, highlight",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "26725614",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "25804792",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, setting, blend",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "32557669",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: contour, blush, brow",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "32295789",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "30871517",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "25055963",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: blend, highlight",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "35432443",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: setting, blend",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "30956897",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, eyeshadow, lipstick",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "32290181",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: concealer, contour, blend",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "26644559",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: brow, highlight",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "29891672",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "29083409",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "35169760",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, setting, blend",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "28133345",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: contour, blush, lipstick",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "30151363",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "25911875",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, lipstick, blend",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "30160074",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "32282416",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: lipstick, highlight",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "28322938",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: concealer, blush, mascara",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "29481366",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, contour, blush",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "26335489",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: concealer, blend, highlight",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "28400801",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "25320093",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: lipstick, brow",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25176650",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "26715891",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: blush, setting, blend",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "29295705",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: how to + area | Areas: foundation, concealer, blush",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "26867508",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: secret + area | Areas: concealer, contour, eyeshadow",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "31141386",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "26714142",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hack + method | Areas: foundation, concealer, contour",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "question": "Mascara",
+  "question_id": "Q7",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 111,
+  "top_results": [
+    {
+      "post_id": "35035056",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: mascara + benefit, brand + mascara | Brands: benefit, dior",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + mascara, recommendation + mascara | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28943258",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: mascara + benefit, recommendation + mascara | Brands: charlotte tilbury, nars",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "29902946",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: mascara + benefit, brand + mascara | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "26867149",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: mascara + benefit, brand + mascara | Brands: maybelline, benefit",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29764192",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: mascara + benefit, recommendation + mascara | Brands: elf",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "29349174",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: mascara + benefit, brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "27151899",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: mascara + benefit, brand + mascara | Brands: tarte, milk",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, too faced",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, too faced",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "25119379",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, dior",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "24520787",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "27303374",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "30282342",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: mac",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "26730322",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, milk",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, too faced",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "34247955",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: lancome, nars",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "29577814",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "24377135",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: lancome, nars",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, tarte",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "30881261",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, benefit",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31408043",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: lancome, dior",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25178466",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: loreal",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "34149437",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, benefit",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "34729232",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, essence",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "24229027",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, elf",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "33507826",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, covergirl",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "31877258",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, too faced",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "34398331",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: essence, milk",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26133347",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, too faced",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "29375938",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, tarte",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "28359712",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, tarte",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "35549235",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, too faced",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "29489978",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, too faced",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "35033710",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: too faced, tarte",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "34082631",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, tarte",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "26088855",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "27431322",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "25169539",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "31548325",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "34729104",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "35003440",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "31909663",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "27317074",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "29374774",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, tarte",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "27583000",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "30424671",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, benefit",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "24625996",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, benefit",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "32140995",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: mac, milk",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "35872832",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: essence, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "35977647",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, elf",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "26725614",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + mascara | Brands: maybelline, essence",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "34382141",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, too faced",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "27649628",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, elf",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "29468972",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: benefit, lancome",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "28360026",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, tarte",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "30681548",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: essence, milk",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "24673640",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, benefit",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "28869980",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "31885091",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: benefit",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "33038670",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "25586085",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, elf",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "34743838",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: tarte",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "36112611",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: benefit, elf",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "26584647",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, lancome",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "24673641",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, benefit",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "26296942",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, milk",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "30789769",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "25817800",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "25534791",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, elf",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "26541930",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "25479902",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: benefit",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "29347606",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + mascara | Brands: milk",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "35157504",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: elf, essence",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "28942782",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, benefit",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "33553639",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "31185626",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + mascara | Brands: loreal, benefit",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "24577471",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: benefit",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "27057859",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: benefit, covergirl",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "30281749",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: benefit, essence",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "32049842",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: mascara + benefit | Brands: benefit, covergirl",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "35163317",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: mascara + benefit, recommendation + mascara | Brands: ",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "29072051",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "25399834",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "29218279",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "30301137",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "25522819",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "31640885",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "33727991",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: recommendation + mascara | Brands: ",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "35129129",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "31275506",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: mascara + benefit | Brands: ",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

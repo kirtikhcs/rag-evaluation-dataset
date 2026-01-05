@@ -1,0 +1,125 @@
+{
+  "question": "Cooking tips/hacks",
+  "question_id": "Q9",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 13,
+  "top_results": [
+    {
+      "post_id": "27908017",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "25278140",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "25368748",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26091857",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "29479032",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30488393",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "29609802",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: pro tip + kitchen",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "35216421",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "33788493",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "26110924",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "35004412",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "28575853",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: tip + cooking",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "31246850",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: alternative method",
+      "is_relevant": true,
+      "rank": 13
+    }
+  ]
+}

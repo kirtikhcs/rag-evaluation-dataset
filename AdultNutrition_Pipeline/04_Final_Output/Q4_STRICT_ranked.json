@@ -1,0 +1,908 @@
+{
+  "question": "Blood sugar/diabetes management",
+  "question_id": "Q4",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 432,
+  "top_results": [
+    {
+      "post_id": "26889580",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes | Foods: fiber, protein, whole grain",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "33092026",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "25413328",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein, cinnamon",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25235435",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, whole grain",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "27165664",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes | Foods: fiber, protein, whole grain",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "24470336",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: cinnamon, whole grain, oats",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "25104385",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetic, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "24889868",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, diabetic | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "25266800",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetic, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "24828308",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: protein, leafy green",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "29040367",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26583272",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "28494010",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: protein",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "31308314",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, diabetic | Foods: fiber, whole grain, nuts",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "29989419",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "29337754",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, insulin | Foods: protein",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "29519586",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: fiber, protein, nuts",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "27854481",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31537928",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "31767882",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: protein",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26858097",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "25851470",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: fiber, protein, whole grain",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "29521238",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "26117429",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein, nuts",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "24938954",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein, cinnamon",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30264412",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: cinnamon, bitter gourd, oats",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "27784628",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glucose | Foods: fiber, protein, oats",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31308298",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "25024143",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "26669192",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, glucose | Foods: whole grain, nuts",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "25402513",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, whole grain, oats",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "26222904",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, sugar spike | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "30476431",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetic, insulin | Foods: protein",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "30235752",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: fiber, whole grain, oats",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "25298830",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein, nuts",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "25482607",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, sugar spike | Foods: fiber, protein, complex carb",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "28360918",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "35612425",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "25405319",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, insulin | Foods: fiber, protein, methi",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "26858166",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, methi",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "26419766",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: protein, methi",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "28554809",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: protein, oats, complex carb",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "29035946",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "24872561",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28926532",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin, glucose | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "28551715",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, diabetic | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "34537051",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, insulin | Foods: fiber, protein, whole grain",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "30028955",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: methi",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "35280036",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein, oats",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "27223716",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: protein, cinnamon, nuts",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26298126",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: fiber, protein, whole grain",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "32117294",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin, insulin resistance | Foods: oats, nuts",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "29587201",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein, methi",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "26587581",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin, insulin resistance | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "25928621",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, diabetic | Foods: fiber, protein, oats",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "36035850",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin, insulin resistance | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "34695720",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: protein, whole grain, nuts",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "25159100",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin, insulin resistance | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "25380627",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, cinnamon, fenugreek",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "25948486",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, cinnamon",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "31048941",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, insulin | Foods: fiber, protein, fenugreek",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "34493531",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: protein",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "31794749",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glucose | Foods: fiber, protein, leafy green",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "30993676",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: protein, no sugar",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26398276",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glucose | Foods: protein, nuts",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "30993691",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: whole grain",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "34911634",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: protein",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "26786023",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein, nuts",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "28994483",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein, cinnamon",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25520385",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "25507373",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "26456041",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: fiber, whole grain, oats",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "26786021",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein, oats",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29191175",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein, methi",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "31119690",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin, insulin resistance | Foods: whole grain, nuts",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "26390205",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetic, insulin | Foods: fiber, protein, nuts",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "34730504",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin, insulin resistance | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "28824909",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glycemic | Foods: fiber, protein, fenugreek",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "34206568",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein, low carb",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "28056488",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "34744198",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, insulin | Foods: protein, nuts",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "29040364",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glucose | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "27178734",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: karela",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "31433521",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetes, glucose | Foods: fiber",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "34502636",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, sugar spike | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "36023888",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: methi",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "27779967",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetic | Foods: protein",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "29677749",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: diabetic, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "25471213",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "27490836",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: methi",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "24945549",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein, nuts",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "25886722",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glycemic | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "24201842",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "35585049",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glucose | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "29995775",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, glucose | Foods: fiber, nuts",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "25323763",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, insulin | Foods: fiber, protein, methi",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "34046312",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: insulin | Foods: fiber, protein, cinnamon",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "28494742",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: fiber, protein, complex carb",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "26511208",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar | Foods: fiber, protein, cinnamon",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "26534235",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Context: blood sugar, diabetes | Foods: fiber, protein",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

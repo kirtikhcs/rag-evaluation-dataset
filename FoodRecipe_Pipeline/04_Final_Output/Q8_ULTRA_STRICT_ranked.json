@@ -1,0 +1,908 @@
+{
+  "question": "Indian recipes",
+  "question_id": "Q8",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 171,
+  "top_results": [
+    {
+      "post_id": "29082486",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, chutney | Spices: chili",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "24637590",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: coriander, chili, garlic",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "32991522",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: turmeric, ginger, garlic",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25298632",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal, dosa | Spices: cumin, ginger",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "27778707",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paratha, roti | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30578713",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, korma | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "27294259",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: turmeric, coriander, garam masala",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "25492691",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: coriander, chili, garlic",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "24445310",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, dal | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "27781331",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: tikka | Spices: coriander, garlic, cinnamon",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "27557883",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, idli | Spices: garlic",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26089358",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, roti | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "27337773",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, biryani | Spices: turmeric, coriander, chili",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "30662518",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, paneer | Spices: ginger",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "33829153",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: cumin, coriander, garam masala",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "32709685",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: ginger, garlic, clove",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "32495438",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, dosa | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "34777373",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, dosa | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30515776",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, dosa | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "30305185",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: garam masala, chili, ginger",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "35028604",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: ginger, garlic, cardamom",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "29351045",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paneer | Spices: chili, ginger, garlic",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "33591926",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dosa | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "25965121",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dosa | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "27610410",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, roti | Spices: turmeric, coriander, garam masala",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "27319738",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "35000148",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: samosa, naan | Spices: garlic",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "28357161",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: cumin, chili, garlic",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "34524679",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: turmeric, chili, mustard seed",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "29396206",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal | Spices: turmeric, garlic, clove",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "30639947",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, roti | Spices: turmeric, coriander, chili",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "30070104",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, dal | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "27424583",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "33210196",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal, roti | Spices: turmeric, chili",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "29097817",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, idli | Spices: coriander",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "27293882",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, chutney | Spices: coriander, chili",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "33422830",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, dal | Spices: turmeric, garam masala, ginger",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "29235830",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, chutney | Spices: coriander",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26076608",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: chili, ginger, garlic",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "28199802",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal | Spices: cumin, coriander, chili",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "31750943",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paneer, paratha | Spices: cumin, coriander, ginger",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "29957432",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: coriander, ginger, garlic",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "29460858",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, roti | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "27457986",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "34349250",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal, paratha | Spices: coriander, garlic, clove",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "30147348",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: cumin, turmeric, ginger",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "24222369",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: garam masala, garlic",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "27178732",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, chutney | Spices: cumin, coriander, chili",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "25131275",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: cumin, coriander, garam masala",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "32010222",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal, roti | Spices: cinnamon",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "29518878",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paneer | Spices: coriander, chili, garlic",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "30411574",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: turmeric, coriander, garam masala",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "28242088",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: turmeric, garam masala, chili",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "31481881",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paneer | Spices: coriander, chili, garlic",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "34053770",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: coriander, ginger, garlic",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "26816255",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "30167503",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: garlic",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "29880234",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: biryani, tikka | Spices: coriander, ginger, garlic",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "24893847",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: cumin, coriander, ginger",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "25541136",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, chutney | Spices: ginger, garlic",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "28835292",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: turmeric, coriander",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "34079271",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, dal | Spices: turmeric, coriander, garlic",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "34573729",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, biryani | Spices: ginger",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "24855726",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, dal | Spices: chili, garlic, clove",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "24963396",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, dal | Spices: cumin, turmeric, chili",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "27293773",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: chili, ginger, garlic",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "31947373",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, dal | Spices: turmeric, ginger, garlic",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "27922390",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: turmeric, coriander, garam masala",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "27961126",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: coriander, chili",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "32694322",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: cumin, coriander, garlic",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30496232",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: coriander, chili",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29262147",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: coriander, ginger",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "29184484",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: turmeric, coriander, chili",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "24503528",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paneer | Spices: coriander, chili, ginger",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "25779334",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: coriander, garam masala, garlic",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "25103009",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: turmeric, coriander, chili",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "24870585",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, dal | Spices: garlic",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "32016880",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "25788808",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paneer | Spices: chili, ginger, garlic",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "33571782",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "25517814",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "27155469",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, chutney | Spices: turmeric, chili, garlic",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "26513798",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "28037779",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, dal | Spices: turmeric, coriander",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "32694314",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal, paratha | Spices: turmeric, coriander, ginger",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "35628702",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: roti | Spices: turmeric, coriander, garlic",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "28670035",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, roti | Spices: turmeric, coriander, garam masala",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "25073798",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: turmeric, coriander, chili",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "30070090",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: paneer, dosa | Spices: cumin, ginger",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "28374056",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, paneer | Spices: garlic",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "30924771",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: cumin, turmeric, coriander",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "28027416",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, paneer | Spices: coriander, ginger, garlic",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "30331551",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, biryani | Spices: ginger, garlic",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "35478363",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, masala | Spices: turmeric, coriander, chili",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25316318",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry | Spices: ginger, garlic, clove",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28187827",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala | Spices: turmeric, coriander, ginger",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "27118951",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: masala, paneer | Spices: garam masala, chili, garlic",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "31560591",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal, dosa | Spices: garlic",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "32362741",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: dal | Spices: cumin, coriander, chili",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "27428045",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Indian: curry, dal | Spices: garlic, curry powder",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "question": "What acne treatments have people tried and what were their results?",
+  "question_id": "Q10",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 362,
+  "top_results": [
+    {
+      "post_id": "25655551",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: healed, helped | Products: deconstruct",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "27785500",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: reduced | Products: plum",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28811817",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: nykaa, himalaya",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "29087400",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: healed | Products: dr. althea",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30559431",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: plum, simple",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29746073",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, reduced | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "24950498",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: nykaa, celimax",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "26163276",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: simple, plum",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "29962806",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28087597",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "28074882",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: garnier",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "33887584",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, reduced | Products: medicube",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "32861200",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: anua",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "26088555",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: cosrx, anua",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "32715125",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "32763449",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: reduced, healed | Products: simple",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "30994473",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: nykaa, himalaya",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "27435262",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: healed | Products: simple",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "28339152",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: healed, helped | Products: derma co, the ordinary",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "28576879",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: hyphen",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "24949219",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: garnier, clinique",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "28263737",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: dot & key",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "25827221",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: clinique, tatcha",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "26849334",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: simple, la roche-posay",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "27028126",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: laneige, cetaphil",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "32254441",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: cosrx, anua",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "24515673",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: simple",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "28166385",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: clinique",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "27111242",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: kiehls",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "24911706",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: derma co, beauty of joseon",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33190833",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: simple, anua",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "35555359",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: healed, helped | Products: numbuzin, isntree",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "35343351",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: reduced | Products: anua, medicube",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "27298847",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: dr. althea",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "30604273",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: anua, purito",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "28476792",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: simple",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "30798020",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: minimalist",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "34776101",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: deconstruct",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26573978",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: helped | Products: cerave",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "30780302",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: healed, helped | Products: dr. jart, dot & key",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "36048811",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: reduced, helped | Products: simple, neutrogena",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "34886813",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "34383016",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared | Products: anua",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "30753622",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: beauty of joseon, anua",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "30270462",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, helped | Products: nykaa, cetaphil",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "28430098",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Results: cleared, healed | Products: minimalist",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "26457064",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared, helped | Products: simple, the ordinary",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "27785506",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared, helped | Products: derma co",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "30358667",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: healed | Products: axis-y",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "31287111",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: ",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "34347562",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "27247152",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "29753848",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: ",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "25300454",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: deconstruct",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "24768991",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, healed | Products: simple, chemist at play",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "35093052",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: ",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "26369467",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: ",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "26760289",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: nykaa, minimalist",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "26424502",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: nykaa",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "25650606",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: plum",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "32716634",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, helped | Products: cerave, neutrogena",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "32443500",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: skin1004",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "31013404",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: nykaa",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "33670767",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: reduced | Products: neutrogena",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "31723164",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: derma co",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "25004592",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: simple",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "34822271",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: aveeno, cerave",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "27929211",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: axisy",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "27910570",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, helped | Products: himalaya",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "30609262",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: healed | Products: ",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "31842576",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: reduced, helped | Products: ",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "31723159",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: ",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "33867503",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: reduced, helped | Products: cosrx",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "25733508",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, healed | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "26744001",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, healed | Products: simple",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "25167835",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: ponds",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "29870148",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: reduced | Products: nykaa",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "28825445",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: ",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "29995156",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: ",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "33874578",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: simple, dot & key",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "30734189",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: simple, nivea",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "32723207",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared | Products: dralthea",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "25656921",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, helped | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "25206173",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: ",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "27566154",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: la roche-posay",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "33623252",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: healed, made worse | Products: cerave, sebamed",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "31129015",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, healed | Products: la roche-posay",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "35679831",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: reduced, helped | Products: derma co",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "30258134",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: plum, simple",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "34906668",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: simple, cerave",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "26453129",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: simple, cerave",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "27055066",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: simple, isntree",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "30990335",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_info": "Results: healed, helped | Products: anua",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "31131646",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: garnier",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "26975548",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: helped | Products: derma co",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28239743",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, reduced | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "29762757",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: healed | Products: pond, vaseline",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "32526496",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, helped | Products: beauty of joseon",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "34906670",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, healed | Products: hyphen",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "30299482",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_info": "Results: cleared, healed | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

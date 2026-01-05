@@ -1,0 +1,908 @@
+{
+  "question": "Hair oils with benefits",
+  "question_id": "Q2",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 187,
+  "top_results": [
+    {
+      "post_id": "27020504",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, hair oil + result | Oils: coconut, castor, rosemary",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "29846354",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: benefit + oil, hair oil + result | Oils: coconut, almond",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28916286",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, castor",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "34687863",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, almond, rosemary",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "27954171",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, bhringraj",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "24887970",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, castor",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "26462666",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, castor, rosemary",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "30409432",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, castor, amla",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "28605417",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, rosemary",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "26904189",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, hair oil + result | Oils: coconut, rosemary, amla",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "27295027",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, castor, rosemary",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "25931719",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "32461703",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: argan, rosemary",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "25369180",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: benefit + oil, hair oil + result | Oils: rosemary, amla",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27383022",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, castor, almond",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "28533256",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "32653396",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, amla",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "28206525",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut, amla",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "35319238",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: olive, rosemary",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "31783395",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: oil + benefit, hair oil + result | Oils: coconut, argan, almond",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "35005438",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, argan, almond",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "31788964",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, almond, amla",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "34887127",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, castor, jojoba",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "28668696",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, castor, argan",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "31773157",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: argan",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30441044",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "29793203",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: jojoba, rosemary",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31281930",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: argan, olive",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "30434702",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: argan, jojoba, rosemary",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "34171349",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, amla",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "35335478",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, castor, jojoba",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "33514587",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, castor, bhringraj",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "26775177",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hair oil + result | Oils: rosemary, amla",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "29493281",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "24484870",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: almond, rosemary, amla",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "33839249",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: argan, almond, jojoba",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "27359470",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, amla",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "28693181",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "32458336",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, olive, almond",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "33649260",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, rosemary",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "33918913",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, amla",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "29995216",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hair oil + result | Oils: coconut, almond",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "26362896",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "24862293",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: argan, jojoba",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "35683829",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, amla",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "25458958",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, rosemary",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "33864123",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "24594070",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: jojoba",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26829822",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: rosemary",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "26880373",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, olive, rosemary",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26643759",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, castor",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "35131017",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, argan",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "30385130",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, castor, argan",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "26378803",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, castor",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "24346828",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: jojoba, rosemary",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "33010877",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: rosemary",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "30368717",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: jojoba, rosemary",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "28649866",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, amla",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "34929992",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, rosemary",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "26904187",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, rosemary, amla",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "35950851",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: castor",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "28379057",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, amla",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "35130964",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, argan, rosemary",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "26049737",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "29695099",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, olive, rosemary",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "24830798",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "24198352",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: rosemary",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "30867850",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, castor",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "26601953",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: rosemary",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "26669216",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, rosemary",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "32289443",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan, olive",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29056671",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, almond, rosemary",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "27067127",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hair oil + result | Oils: rosemary, amla",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "25064931",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "24394115",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "31475498",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: rosemary",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "30187503",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: jojoba, rosemary",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "33184746",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, castor, jojoba",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "33908955",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, rosemary",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "27429192",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "29614980",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, amla",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "32514402",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: argan, almond, jojoba",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "26575045",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "31713983",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: olive",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "29255835",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, rosemary",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "26942044",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "24933658",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, bhringraj",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "29541938",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: rosemary, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "27285982",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, rosemary",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "29477139",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: argan",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "31730553",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, almond, amla",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "32559935",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: castor",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "33940282",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: argan, bhringraj",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "34599607",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, rosemary",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25835671",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: benefit + oil | Oils: coconut, argan",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "35867512",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit, benefit + oil | Oils: coconut",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "26612463",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: castor, rosemary",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "33486139",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: argan, rosemary",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "26642040",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: argan, jojoba, rosemary",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "31113485",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: oil + benefit | Oils: coconut, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

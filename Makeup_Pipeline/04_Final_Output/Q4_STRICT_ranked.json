@@ -1,0 +1,908 @@
+{
+  "question": "Affordable dupes",
+  "question_id": "Q4",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 228,
+  "top_results": [
+    {
+      "post_id": "34419355",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: maybelline, revlon | High-end: mac",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26066634",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: nyx, maybelline | High-end: mac, armani",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "25139389",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: nyx, maybelline | High-end: mac, armani",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "24943363",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: colourpop | High-end: nars",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "31877258",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: elf, maybelline | High-end: chanel, mac",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "36050697",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: elf, nyx | High-end: dior",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "28246949",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: maybelline, essence | High-end: hourglass",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "26867149",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: elf, nyx | High-end: charlotte tilbury, mac",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "28933677",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: maybelline | High-end: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "33195489",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: milani, covergirl | High-end: hourglass",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "31134766",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Affordable: essence, milani | High-end: hourglass, armani",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "35329295",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: nyx, maybelline | High-end: charlotte tilbury, mac",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "35033710",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: elf, revlon | High-end: too faced, tarte",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "27744198",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: nyx, sheglam | High-end: armani",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "30998189",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: elf | High-end: charlotte tilbury, mac",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "29326546",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: maybelline, loreal | High-end: tarte",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "32722447",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: elf | High-end: mac",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "33348279",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: elf | High-end: too faced",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30281749",
+      "entity_score": 10,
+      "context_score": 5,
+      "final_score": 15,
+      "key_info": "Affordable: essence | High-end: nars",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "27303374",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: nyx, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "28591845",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: loreal | High-end: ",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "30998187",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "26081708",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "34729232",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: maybelline, essence | High-end: ",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "26078059",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "34992579",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "26241677",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "32815456",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "29075911",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "31753869",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33880006",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "27608818",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf, nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "33347167",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: milani | High-end: ",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "33865104",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "30750763",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf, revlon | High-end: ",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "26760979",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: milani | High-end: ",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "25018201",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "34016691",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: essence, catrice | High-end: ",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "33126089",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "33038670",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf, nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "25518642",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "30443284",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "26541930",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf, nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "35087602",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "27832543",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Affordable: elf, nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "33348702",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: nyx, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "29880587",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "24841289",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "32271859",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: maybelline, loreal | High-end: ",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "25663664",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "31120870",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: colourpop | High-end: ",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: nyx, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "35670034",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: maybelline, milani | High-end: ",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf, nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: nyx, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "30799020",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "32170538",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "25860657",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: dior",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "26857324",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: chanel",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "30301137",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "28084905",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: dior",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "34736111",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "28458256",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "28214823",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "26234750",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "24835275",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "35510604",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: nyx, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "28926320",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30612534",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: milani | High-end: ",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "32019538",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "34203558",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: loreal | High-end: ",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29925580",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "29077098",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: charlotte tilbury, dior",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "30460156",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "33507826",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: nyx, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "32864220",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "35510545",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: nyx, covergirl | High-end: ",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "34937980",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: mac",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "33022388",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: loreal | High-end: ",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "29902946",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "31886685",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "33500859",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "25272547",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: essence | High-end: ",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "24485806",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "35332210",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf | High-end: ",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "31314587",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "28085021",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "34384473",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: milani | High-end: ",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "33870466",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "24959061",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: maybelline, loreal | High-end: ",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "30361436",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "28953255",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf, nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "35329279",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf, nyx | High-end: ",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "31926791",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "30069174",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: loreal | High-end: ",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30988655",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "34886539",
+      "entity_score": 3,
+      "context_score": 8,
+      "final_score": 11,
+      "key_info": "Affordable:  | High-end: ",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "27317074",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_info": "Affordable: elf, maybelline | High-end: ",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

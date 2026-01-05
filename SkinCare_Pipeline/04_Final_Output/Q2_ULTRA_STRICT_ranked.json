@@ -1,0 +1,551 @@
+{
+  "question": "What skincare products are people calling their 'holy grail' or 'must-have', and what specific results did they achieve?",
+  "question_parsed": {
+    "entities": [
+      "A NAMED product explicitly called holy grail/must-have/game changer IN THE MAIN TEXT",
+      "Not in hashtags - must be in natural language describing the product"
+    ],
+    "context": "STRONG ENDORSEMENT + SPECIFIC RESULTS. The holy grail language must be ABOUT the product, not just a hashtag."
+  },
+  "strict_methodology": "Holy grail language must be in main text (not hashtags), directly describing a named product, with specific results.",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 22,
+  "top_100": [
+    {
+      "post_id": "35161442",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (la roche-posay, vichy, minimalist) with 'my holy grail' endorsement.",
+      "context_score": 10,
+      "context_justification": "Multiple results (brightened/glowing, smooth/soft) + personal experience.",
+      "final_score": 20,
+      "hg_language": [
+        "my holy grail"
+      ],
+      "products_found": [
+        "la roche-posay",
+        "vichy",
+        "minimalist"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "smooth/soft",
+        "plump/firm",
+        "calmed/repaired"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "24918927",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (cerave, simple, mixsoon) with 'my holy grail' endorsement.",
+      "context_score": 10,
+      "context_justification": "Multiple results (brightened/glowing, hydrated) + personal experience.",
+      "final_score": 20,
+      "hg_language": [
+        "my holy grail",
+        "will repurchase"
+      ],
+      "products_found": [
+        "cerave",
+        "simple",
+        "mixsoon",
+        "dr althea",
+        "thankyou farmer"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "hydrated",
+        "smooth/soft",
+        "calmed/repaired",
+        "glass skin"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "30753622",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (anua, beauty of joseon) with '10/10' endorsement.",
+      "context_score": 10,
+      "context_justification": "Multiple results (cleared acne, brightened/glowing) + personal experience.",
+      "final_score": 20,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "anua",
+        "beauty of joseon"
+      ],
+      "results_found": [
+        "cleared acne",
+        "brightened/glowing",
+        "hydrated",
+        "smooth/soft",
+        "calmed/repaired",
+        "clear skin"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "33950360",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (eucerin, kiehl, isntree) with 'repurchase indicator' endorsement.",
+      "context_score": 10,
+      "context_justification": "Multiple results (brightened/glowing, hydrated) + personal experience.",
+      "final_score": 20,
+      "hg_language": [
+        "repurchase indicator",
+        "will repurchase"
+      ],
+      "products_found": [
+        "eucerin",
+        "kiehl",
+        "isntree",
+        "klairs",
+        "paula's choice",
+        "axis-y",
+        "jumiso",
+        "uriage"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "hydrated",
+        "calmed/repaired"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "34889868",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (simple, bodywise) with 'absolute must-have' endorsement.",
+      "context_score": 8,
+      "context_justification": "Result ('smooth/soft') with personal experience.",
+      "final_score": 18,
+      "hg_language": [
+        "absolute must-have",
+        "genuinely obsessed",
+        "repurchase indicator"
+      ],
+      "products_found": [
+        "simple",
+        "bodywise"
+      ],
+      "results_found": [
+        "smooth/soft"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "27641139",
+      "entity_score": 8,
+      "entity_justification": "Product 'mamaearth' explicitly called '10/10'.",
+      "context_score": 10,
+      "context_justification": "Multiple results (brightened/glowing, hydrated) + personal experience.",
+      "final_score": 18,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "mamaearth"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "hydrated",
+        "smooth/soft",
+        "plump/firm"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "27111242",
+      "entity_score": 8,
+      "entity_justification": "Product 'kiehls' explicitly called 'my holy grail'.",
+      "context_score": 10,
+      "context_justification": "Multiple results (cleared acne, brightened/glowing) + personal experience.",
+      "final_score": 18,
+      "hg_language": [
+        "my holy grail"
+      ],
+      "products_found": [
+        "kiehls"
+      ],
+      "results_found": [
+        "cleared acne",
+        "brightened/glowing",
+        "hydrated",
+        "calmed/repaired",
+        "clear skin"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "30733752",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (anua, skin1004, purito) with '10/10' endorsement.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "anua",
+        "skin1004",
+        "purito",
+        "axis-y"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "calmed/repaired"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "28936999",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (anua, numbuzin, skin1004) with 'always repurchase' endorsement.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "always repurchase"
+      ],
+      "products_found": [
+        "anua",
+        "numbuzin",
+        "skin1004",
+        "round lab",
+        "dr.althea"
+      ],
+      "results_found": [
+        "cleared acne",
+        "brightened/glowing",
+        "hydrated",
+        "calmed/repaired",
+        "clear skin"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "26348835",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (simple, skin1004) with 'holy grail product' endorsement.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "holy grail product"
+      ],
+      "products_found": [
+        "simple",
+        "skin1004"
+      ],
+      "results_found": [
+        "calmed/repaired"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "33700501",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (medicube, dr. althea) with '10/10' endorsement.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "medicube",
+        "dr. althea"
+      ],
+      "results_found": [
+        "calmed/repaired"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "29321969",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 10,
+      "context_justification": "Multiple results (reduced dark spots, brightened/glowing) + personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "ride or die"
+      ],
+      "products_found": [
+        "beauty of joseon",
+        "celimax"
+      ],
+      "results_found": [
+        "reduced dark spots",
+        "brightened/glowing",
+        "smooth/soft",
+        "plump/firm"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "25617290",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 10,
+      "context_justification": "Multiple results (hydrated, plump/firm) + personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "this is holy grail"
+      ],
+      "products_found": [
+        "pond"
+      ],
+      "results_found": [
+        "hydrated",
+        "plump/firm"
+      ],
+      "is_personal": true,
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "32020032",
+      "entity_score": 8,
+      "entity_justification": "Product 'nykaa' explicitly called 'will repurchase'.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "will repurchase"
+      ],
+      "products_found": [
+        "nykaa"
+      ],
+      "results_found": [
+        "brightened/glowing"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "30791450",
+      "entity_score": 8,
+      "entity_justification": "Product 'eucerin' explicitly called '10/10'.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "eucerin"
+      ],
+      "results_found": [
+        "hydrated"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "28375600",
+      "entity_score": 8,
+      "entity_justification": "Product 'paula's choice' explicitly called 'holy grail product'.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "holy grail product"
+      ],
+      "products_found": [
+        "paula's choice"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "hydrated",
+        "plump/firm",
+        "controlled oil"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "29321799",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 8,
+      "context_justification": "Result ('hydrated') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "absolute must-have"
+      ],
+      "products_found": [
+        "neutrogena",
+        "eucerin",
+        "bioderma",
+        "clinique",
+        "wishcare",
+        "hyphen"
+      ],
+      "results_found": [
+        "hydrated"
+      ],
+      "is_personal": true,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "33670767",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "neutrogena"
+      ],
+      "results_found": [
+        "plump/firm"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "28086427",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "beauty of joseon"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "hydrated",
+        "smooth/soft",
+        "plump/firm",
+        "calmed/repaired"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "25798634",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "holy grail product"
+      ],
+      "products_found": [
+        "la roche-posay"
+      ],
+      "results_found": [
+        "hydrated",
+        "calmed/repaired"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "27437761",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "brightened/glowing",
+        "plump/firm"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "27298847",
+      "entity_score": 5,
+      "entity_justification": "Product and HG language present but not directly linked.",
+      "context_score": 5,
+      "context_justification": "Result mentioned but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "holy grail product"
+      ],
+      "products_found": [
+        "dr. althea"
+      ],
+      "results_found": [
+        "plump/firm",
+        "calmed/repaired"
+      ],
+      "is_personal": false,
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 22
+    }
+  ]
+}

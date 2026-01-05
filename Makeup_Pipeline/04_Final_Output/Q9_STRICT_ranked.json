@@ -1,0 +1,908 @@
+{
+  "question": "Makeup hacks/techniques",
+  "question_id": "Q9",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 478,
+  "top_results": [
+    {
+      "post_id": "35035056",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, contour, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "34838122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, eyeshadow, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28402277",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: lipstick",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26220121",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blush, eyeshadow, mascara",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "27024882",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, contour, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "29353559",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blush, brow, blend",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "35677612",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, contour, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "32284388",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: lipstick",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "29208200",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, mascara",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "33027617",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: eyeshadow, eyeliner, lipstick",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "28386467",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "25933525",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: eyeshadow, eyeliner, mascara, setting",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "35334596",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, lipstick",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "28354350",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: contour, blush, mascara, lipstick",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "24841289",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: eyeshadow, setting, blend",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "25119379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, mascara",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "27445567",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, mascara",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "24520787",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, eyeshadow, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "31145488",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: contour, blush, eyeshadow, eyeliner",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31423447",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, eyeshadow, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "31070874",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, eyeshadow, eyeliner",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "25399834",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: eyeshadow, eyeliner, mascara, brow",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "28941566",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: contour, blush, eyeshadow, eyeliner",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "25663664",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: lipstick",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "28241339",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, brow",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "29218279",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "29341576",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blend",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "34500017",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, setting",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "25799267",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "26206700",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, contour, mascara, brow",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "32026999",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, setting",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "29209594",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: lipstick, brow",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "32720030",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blush, setting, blend",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26606392",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, lipstick, setting",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26544126",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, eyeliner, lipstick",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "30028671",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blush, mascara, lipstick",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "30440941",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, lipstick, brow, setting",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "34549701",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: brow, setting",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "26674636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "30799020",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: lipstick",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "31413141",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "27305719",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blush, eyeshadow, eyeliner",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "32861128",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, contour, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "25177512",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, eyeshadow, eyeliner, lipstick",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "25167139",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: setting, blend",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "33870894",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: eyeshadow, eyeliner, mascara, setting",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "30744853",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, setting, blend",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "31263519",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "29076489",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: setting, blend",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "35346118",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "28977817",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blend",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "25807497",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "30991046",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "29888441",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "33586329",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, eyeshadow, lipstick, setting",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "25936831",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: setting",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "25176962",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, brow, blend",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "25176937",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: eyeshadow, eyeliner, brow, setting",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "36085169",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, setting",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "34736111",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, mascara, brow",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "28519433",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "32005125",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, eyeshadow, eyeliner",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "27789105",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, eyeshadow, mascara",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "32698980",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, blush, eyeliner, mascara",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "30167148",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, contour, eyeshadow, mascara",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "28214823",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, blush, eyeshadow",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "32475375",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, contour, blush, eyeliner",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "30025909",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, setting, blend",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "34733101",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: setting",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "29063286",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "34997631",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "31408043",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "26466616",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, mascara, brow",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "32926934",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: concealer, blush, eyeshadow, mascara",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "28554228",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: lipstick",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "24937941",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: blush, lipstick, brow, setting",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "30754805",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, eyeshadow, eyeliner",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "30152466",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Areas: foundation, concealer, contour, blush",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

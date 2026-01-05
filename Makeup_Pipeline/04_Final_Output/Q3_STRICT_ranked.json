@@ -1,0 +1,908 @@
+{
+  "question": "Eyeshadow palettes",
+  "question_id": "Q3",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 612,
+  "top_results": [
+    {
+      "post_id": "35035056",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior | Looks: smoky, natural",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "34838122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: colourpop, huda, nyx | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26220121",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: flower knows, elf | Looks: glam",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: pat mcgrath, nars, mac | Looks: glam, shimmer",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: natasha denona, mac, abh | Looks: nude, shimmer, matte",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "35677612",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: natural, glam",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "28084767",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, charlotte tilbury, dior | Looks: matte",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "35023595",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: flower knows | Looks: shimmer, matte",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "29208200",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, huda, charlotte tilbury | Looks: ",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: urban decay, huda, nars | Looks: glam",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: shimmer",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, nars, mac | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: urban decay, too faced, morphe | Looks: ",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, pat mcgrath, nars | Looks: nude",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, tarte, nars | Looks: natural, nude",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "31362004",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: colourpop, huda, nyx | Looks: natural, nude, matte",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "24520787",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: abh | Looks: nude, matte",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe | Looks: ",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31145488",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Looks: shimmer",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "31070874",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: flower knows | Looks: glam, shimmer, matte",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, huda, charlotte tilbury | Looks: natural, glam, matte",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "30168472",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, nars, charlotte tilbury | Looks: glam, nude",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "30282342",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Looks: natural, matte",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "31120870",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: colourpop | Looks: ",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe | Looks: glam",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, huda, mac | Looks: glam",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "25799267",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior | Looks: ",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "27034923",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Looks: nude, glitter",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: urban decay, too faced, tarte | Looks: glam",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, colourpop, mac | Looks: natural, shimmer",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: urban decay, too faced, huda | Looks: nude, matte",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25934316",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior, anastasia | Looks: ",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "34247955",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars | Looks: matte",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, elf, nyx | Looks: matte",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "35210138",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: urban decay | Looks: natural, glitter",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "24822427",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, charlotte tilbury | Looks: matte",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "34918765",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: natasha denona, huda, charlotte tilbury | Looks: glam",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, nyx | Looks: ",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "24377135",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, elf | Looks: natural, glitter",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, pat mcgrath, huda | Looks: natural, nude, matte",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "26543844",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, huda, nyx | Looks: ",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Looks: shimmer",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "26543827",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, huda, nyx | Looks: ",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "26328863",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: shimmer",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "31413141",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda | Looks: nude, matte",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "27305719",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: makeup by mario | Looks: natural, matte",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "32861128",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: urban decay, morphe | Looks: nude",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, mac, nyx | Looks: nude, colorful, glitter",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "25177512",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte | Looks: natural, glam, shimmer",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "35211873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: colourpop, mac, charlotte tilbury | Looks: glam",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "31475582",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: pat mcgrath, huda, nyx | Looks: glam",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, mac | Looks: shimmer",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "31263519",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "29076876",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury, nyx | Looks: natural",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "25807497",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "30991046",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Looks: natural, glitter",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars | Looks: natural, glam, matte",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "24545636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, natasha denona, huda | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "33586329",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury | Looks: shimmer",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "28084905",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior | Looks: ",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "25176937",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: matte",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte, natasha denona, pat mcgrath | Looks: natural",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25522819",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda | Looks: matte",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "28519433",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: flower knows | Looks: glam",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, nars, mac | Looks: glam, shimmer",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: matte",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "30167148",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, makeup by mario | Looks: glam, nude",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "27170113",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, charlotte tilbury, dior | Looks: glam, nude, matte",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, huda, mac | Looks: glam",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "32421873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: ",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "28803384",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda | Looks: shimmer, matte, glitter",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury | Looks: nude, shimmer",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: urban decay, huda, nars | Looks: ",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29076106",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, elf | Looks: glam, shimmer, matte",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "29063286",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: natasha denona, mac, nyx | Looks: natural, shimmer",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "26458597",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, elf | Looks: ",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "31408043",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, dior, anastasia | Looks: natural",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "27772518",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: natasha denona, charlotte tilbury, dior | Looks: ",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "26164439",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Looks: shimmer",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "32926934",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte, huda, mac | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "26164435",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Looks: matte, glitter",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "25296692",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, mac | Looks: smoky",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "35879755",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, dior, anastasia | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "30754805",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Looks: ",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "27324184",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Looks: cut crease",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "26659216",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, nars | Looks: glam, shimmer",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "25300010",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, mac | Looks: matte",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "26384240",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe, huda, mac | Looks: natural, glam, matte",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "29610851",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, elf, nyx | Looks: smoky, nude",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "33727991",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: flower knows, makeup by mario | Looks: matte, glitter",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "24937282",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: morphe | Looks: natural, glam",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "26066634",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: colourpop, huda, mac | Looks: glam, nude, matte",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "25650684",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, mac | Looks: matte",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "29207890",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: smoky, natural, shimmer",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28922092",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: natasha denona, dior, elf | Looks: ",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "26744939",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, charlotte tilbury, elf | Looks: glam, matte",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "27589761",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, elf | Looks: ",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "25299970",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, mac | Looks: matte",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "32019538",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Looks: natural",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "34149437",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Looks: matte",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

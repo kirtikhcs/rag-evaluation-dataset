@@ -1,0 +1,908 @@
+{
+  "question": "Foundation/base with benefits",
+  "question_id": "Q1",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 244,
+  "top_results": [
+    {
+      "post_id": "34838122",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: maybelline, armani",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "29353559",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: dior",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "28182598",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, recommendation + foundation | Brands: elf",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "33586329",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26456118",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + foundation, recommendation + foundation | Brands: tirtir",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "34997631",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, recommendation + foundation | Brands: maybelline, fenty",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "27772518",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: fenty, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "27540395",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + foundation, recommendation + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "31036838",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: loreal, mac",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "25967814",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: loreal, fenty",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "29077098",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: fenty, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "36084888",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + foundation, recommendation + foundation | Brands: maybelline, fenty",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "35022102",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: dior, rare beauty",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "32186108",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "25040195",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + foundation, recommendation + foundation | Brands: dior",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "26315954",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: tirtir",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "33347167",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, recommendation + foundation | Brands: huda",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "26726027",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + foundation, recommendation + foundation | Brands: dior",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "32847886",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, recommendation + foundation | Brands: too faced, huda",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "26084846",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: mac",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "26866006",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, skin type + foundation | Brands: elf",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "35347041",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "26259188",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: armani",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "29077558",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, recommendation + foundation | Brands: fenty, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "32726155",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "25534938",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31578844",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: dior, armani",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "24487814",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "24856416",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: foundation + finish, brand + foundation | Brands: nars, tirtir",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "35035056",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: dior",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, huda",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "25797022",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: huda, rare beauty",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + foundation | Brands: charlotte tilbury, too faced",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "30994122",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "31786639",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, nars",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "31136991",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + foundation | Brands: elf",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "31070874",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: tirtir",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: armani",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "26730322",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: loreal, armani",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "25799267",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: dior",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "32026999",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: loreal, mac",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "25934316",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: dior",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "34247955",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, armani",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "35092636",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, armani",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "30440941",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: mac, dior",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, fenty",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "25177512",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: tarte",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "31735092",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: huda, elf",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "29076876",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, fenty",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, armani",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "30431096",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + foundation | Brands: elf",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "35166660",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: elf",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "29076106",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "31408043",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: dior, huda",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25296692",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30754805",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, armani",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29610851",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "26066634",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "25650684",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: mac, too faced",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "28922092",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: dior, elf",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "25161848",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, nars",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "34149437",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "35163663",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: dior, elf",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "34729232",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "33185691",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: mac, tarte",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "25139389",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "24229027",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: loreal, dior",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "27151217",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: nars, nyx",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "28035232",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "31877258",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "33501607",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: charlotte tilbury, huda",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "29375938",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "28359712",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: mac, tarte",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "34385467",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: mac, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "35516898",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "34737794",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "35033710",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: too faced, tarte",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "34536881",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, fenty",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "25860315",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + foundation | Brands: huda, nyx",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "29482338",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: fenty, too faced",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "26088855",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "28246616",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: charlotte tilbury, dior",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "27077162",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "24499845",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + foundation | Brands: loreal, nars",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "27431322",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: foundation + finish | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

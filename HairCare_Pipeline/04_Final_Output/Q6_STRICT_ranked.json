@@ -1,0 +1,908 @@
+{
+  "question": "Dandruff treatments",
+  "question_id": "Q6",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 356,
+  "top_results": [
+    {
+      "post_id": "25527396",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, anti-dandruff",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "27566180",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: ketoconazole, anti-dandruff, nizoral",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "31328089",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, neem",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "27606493",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: ketoconazole, anti-dandruff, nizoral",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "35643644",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, anti-dandruff",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31674511",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, anti-dandruff",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "24970255",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, anti-dandruff",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "31617042",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, anti-dandruff",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "34192171",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, neem, anti-dandruff",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "33864123",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: anti-dandruff, head & shoulders, nizoral",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "26393837",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: ketoconazole, zinc pyrithione, tea tree",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "33759027",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, anti-dandruff",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26363485",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: salicylic, tea tree, anti-dandruff",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "29625062",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: ketoconazole, anti-dandruff, nizoral",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "24896914",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: ketoconazole, zinc pyrithione, salicylic",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "32415615",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Treatments: ketoconazole, anti-dandruff, nizoral",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "25198286",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "28386870",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, scalp scrub, shampoo",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30734188",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "35680172",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "27206324",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "26119569",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "32702956",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "33656693",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "28180500",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "35693962",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: anti-dandruff, nizoral, shampoo",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "33514587",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: neem, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "25089671",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: ketoconazole, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "30248770",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "36045996",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "29440141",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: ketoconazole, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "24484870",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: neem, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "33604892",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "27901150",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "29755940",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "35496902",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: anti-dandruff, nizoral, shampoo",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "32458336",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, scalp scrub, shampoo",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "25598630",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "34534002",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "28244106",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27216970",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: anti-dandruff, scalp scrub, shampoo",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "24074886",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "25618784",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "35138548",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "29361156",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: anti-dandruff, head & shoulders, shampoo",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "28791377",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "35672922",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "24376497",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "32289443",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: tea tree, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "26745019",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "32860758",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "27374525",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: anti-dandruff, nizoral, shampoo",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "32138551",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "26904340",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "28163733",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: ketoconazole, salicylic, shampoo",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "28700851",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "33173695",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "24817738",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "25519697",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "26978884",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: neem, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "31784439",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "32620651",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "27785508",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "31723174",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26441353",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "30638898",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "33234692",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "31229270",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: neem, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "24372640",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: salicylic, anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25414356",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Treatments: anti-dandruff, head & shoulders, shampoo",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "26073436",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: head & shoulders, shampoo",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "24831287",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: neem, shampoo",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "32228018",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "34059073",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: neem, shampoo",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "28897790",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: ketoconazole, shampoo",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "32138006",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "26093284",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "25617040",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "22543291",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: neem, shampoo",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "25206489",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: neem, shampoo",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "29575112",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: salicylic, shampoo",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "30708846",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "27954171",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: neem, shampoo",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "26564040",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: salicylic, shampoo",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "28797758",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: salicylic, shampoo",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "33597091",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "29125892",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "30166237",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "28180915",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: salicylic, shampoo",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "26996719",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "36199657",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: neem, anti-dandruff",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "28549069",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: tea tree, shampoo",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "28247462",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: head & shoulders, shampoo",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "30848250",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "26334379",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "27529103",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "26077585",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "27592175",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "29177326",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: anti-dandruff, shampoo",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "32461703",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Treatments: head & shoulders, shampoo",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

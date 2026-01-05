@@ -1,0 +1,341 @@
+{
+  "question": "Complete meal plans",
+  "question_id": "Q6",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 37,
+  "top_results": [
+    {
+      "post_id": "28417213",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, chicken, fish, salad",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30564373",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, chicken, fruit, nuts",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "31345846",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, roti, chicken, fish",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25402513",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: oats, lentil, vegetable, salad, fruit",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "27191727",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, chicken, yogurt, seeds",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31493337",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, lentil, fruit, quinoa",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "30300777",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: oats, egg, rice, roti, chicken",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "26435389",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, dal, salad, fruit",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "27914696",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: oats, egg, chicken, dal, vegetable",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28116101",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, dal, fruit, nuts",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "32276229",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: chicken, salad, smoothie, seeds, quinoa",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "34512850",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: egg, chicken, fish, lentil, smoothie",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26995948",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Meals: 3 | Foods: rice, roti, dal, fruit, nuts",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "29804915",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, chicken",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "24840608",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: chicken, salad, seeds, quinoa",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30927127",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, chicken",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "26429173",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, chicken, vegetable, quinoa",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "30775940",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: oats, egg, rice",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "27869471",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, chicken, fish, yogurt",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "27479675",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, rice, chicken, salad",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26585859",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Meals: 2 | Foods: egg, chicken, salad, fruit, smoothie",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "31695802",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Meals: 2 | Foods: egg, rice, chicken, salad, fruit",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "26381583",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: rice, roti, dal, salad",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "33707257",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, chicken, yogurt",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "30104111",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, salad, nuts, seeds",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30298386",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: rice, chicken, fruit, yogurt",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "27513112",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Meals: 2 | Foods: egg, fish, fruit, smoothie, seeds",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "30293970",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Meals: 3 | Foods: egg, fruit, nuts",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "32234629",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Meals: 2 | Foods: roti, dal, fruit, paneer, nuts",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "30790995",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Meals: 2 | Foods: oats, egg, dal, lentil, salad",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "27221264",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Meals: 2 | Foods: egg, chicken, fish",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "35028199",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Meals: 2 | Foods: egg, vegetable, yogurt",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "29559441",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Meals: 2 | Foods: salad, fruit, yogurt",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "33879256",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Meals: 2 | Foods: egg, salad, quinoa",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "29889828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Meals: 2 | Foods: egg, vegetable, salad, fruit",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "26411636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Meals: 2 | Foods: egg, salad, yogurt",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "25448147",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Meals: 2 | Foods: egg, rice, salad, quinoa",
+      "is_relevant": true,
+      "rank": 37
+    }
+  ]
+}

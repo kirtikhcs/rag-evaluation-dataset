@@ -1,0 +1,46 @@
+You're building an evaluation dataset for a RAG system that retrieves social media conversations to answer research questions.
+Given these 2,000 skincare conversations (each has post_id, post_text, video_description), identify 10 questions that:
+1. A brand researcher or consumer insights analyst would realistically ask
+2. Can be answered by RETRIEVING relevant conversations (not by summarizing all of them)
+3. Have at least 50 relevant conversations in this dataset (we need statistical significance)
+4. Have varying difficulty:
+   - 2-3 easy (100+ conversations likely relevant)
+   - 4-5 medium (50-100 conversations likely relevant)
+   - 2-3 hard (50-75 conversations relevant, requires nuanced matching)
+WHAT MAKES A GOOD RESEARCH QUESTION:
+1. ANSWERABLE BY RETRIEVAL
+   The question can be answered by finding and citing specific conversations — not by summarizing all of them.
+   :x: Bad: "What is the overall sentiment about skincare?" (requires aggregation)
+   :white_tick: Good: "What specific complaints do people have about sunscreen texture?" (retrieval)
+2. SPECIFIC ENOUGH TO SCORE
+   Two people (or LLMs) reading the same conversation should agree whether it answers the question.
+   :x: Bad: "What do people think about beauty products?" (too vague)
+   :white_tick: Good: "What ingredients are people actively seeking out or avoiding in skincare?" (specific)
+3. VALUABLE TO A BRAND
+   Someone would pay for this insight. It informs a product, marketing, or strategy decision.
+   :x: Bad: "Do people talk about skincare?" (obvious, no value)
+   :white_tick: Good: "What triggers people to switch from one sunscreen brand to another?" (actionable)
+4. HAS SUFFICIENT SIGNAL IN THE DATA
+   You must have seen at least 50 conversations that would be relevant to this question. Do not generate questions based on sparse signals.
+   :x: Bad: "What do people think about Korean skincare devices?" (maybe only 5 conversations)
+   :white_tick: Good: "What local/Indian brands are people recommending as alternatives to international brands?" (you saw 50+ discussing this)
+CATEGORIES TO CONSIDER:
+- Trend identification ("What are people saying about X?")
+- Behavior patterns ("How do people use X in their routine?")
+- Sentiment drivers ("Why are people frustrated with X?")
+- Emerging signals ("What new ingredients/products are getting attention?")
+- Comparisons ("How do people compare X vs Y?")
+- Purchase triggers ("What makes people buy/switch/repurchase X?")
+- Unmet needs ("What problems are people struggling to solve?")
+OUTPUT FORMAT:
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "...",
+      "difficulty": "easy|medium|hard",
+      "estimated_relevant_conversations": <number>
+    }
+  ]
+}
+Only output the JSON. No preamble.

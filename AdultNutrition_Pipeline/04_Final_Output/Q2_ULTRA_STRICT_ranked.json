@@ -1,0 +1,908 @@
+{
+  "question": "Protein for specific goals",
+  "question_id": "Q2",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 313,
+  "top_results": [
+    {
+      "post_id": "26930285",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "31685825",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "25851096",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25598651",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "32086199",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30254842",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "25184442",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "29242224",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "25565704",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "31555309",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25229319",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "31180367",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "25890533",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "27986757",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "28410013",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "35260079",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "24376214",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "28806781",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "28111179",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "32710000",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26591892",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "24868577",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, weight loss protein | Specific: True",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "27275811",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "29536094",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "31532384",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "24827603",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "30476431",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "32911772",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "32506856",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "30138864",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33426526",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25031651",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "28551720",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "28551715",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "26587581",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "28943823",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "27191727",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "28890892",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "28761573",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "24947677",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "35642610",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "31124830",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "25780175",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "31206322",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "24827542",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "27911120",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "25689250",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "31202461",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "29676466",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "32330563",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "35322659",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "31467141",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "25530075",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "34338543",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "27689208",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "32449447",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "25523020",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30077979",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for recovery, food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "28156479",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "29141029",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: goal to protein, weight loss protein | Specific: True",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "25806190",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "27419935",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "30162761",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "30459768",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "28526600",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "29456330",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "29083699",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "29171710",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "26698479",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "28608829",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "32330569",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "31683524",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "34512850",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29529259",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "31140721",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "34730488",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "25031632",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for weight loss, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "35471593",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: food protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "27088245",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "31721853",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "31136785",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for recovery, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "26199432",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "27600911",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, protein for recovery | Specific: True",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "26411636",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "25395479",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for recovery, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "31124850",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: protein for muscle, goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "28496182",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "26025439",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "35279886",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "34593101",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: goal to protein | Specific: True",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "25104385",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "25266800",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "29586133",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "35261125",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "27419936",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "29586151",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "34813495",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "25690217",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "25024143",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: protein for weight loss | Specific: True",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "25551956",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food protein for muscle | Specific: True",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "question": "Breakfast recipes",
+  "question_id": "Q5",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 461,
+  "top_results": [
+    {
+      "post_id": "31379101",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Breakfast: breakfast, morning, pancake",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "35028194",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Breakfast: breakfast, oatmeal, eggs",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "27429733",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Breakfast: breakfast, pancake, eggs",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "32717258",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Breakfast: breakfast, morning, toast",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "31485884",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Breakfast: breakfast, morning, toast",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "26811363",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, oatmeal, eggs",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "25036478",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: pancake, waffle, eggs",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "34390124",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: oatmeal, eggs, toast",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26960752",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, toast",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "26245594",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, toast",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "31279829",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, toast",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "34990031",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, morning, eggs",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "35290752",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, pancake, eggs",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "33596288",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, toast",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "29603251",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, morning, oatmeal",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "33889651",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, omelet",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "35337250",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: pancake, eggs, cereal",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "33235081",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, toast",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31346727",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, morning, pancake",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "35178473",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, toast",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "35678673",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, pancake, eggs",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "35404465",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, morning, eggs",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "32407950",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: breakfast, eggs, toast",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "33351389",
+      "entity_score": 9,
+      "context_score": 8,
+      "final_score": 17,
+      "key_info": "Breakfast: waffle, toast, french toast",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "28093548",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: waffle, eggs",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "28086432",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "33517229",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "33529038",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "28767685",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "29757534",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: pancake, eggs",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "28649298",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "34746000",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: toast, french toast",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "30578713",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "30858495",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, omelet",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "30029675",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "30329729",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, pancake",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "24865599",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, toast",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26858204",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: oatmeal, eggs",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "28653698",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, oatmeal",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "35036342",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "35214502",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "32085473",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "34554585",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, pancake",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "25178691",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "25174645",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, pancake",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "24949445",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: toast, omelet",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "32425619",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "27088245",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26580738",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "32291829",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "31276861",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "28494742",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: morning, eggs",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "26712903",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: morning, eggs",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "31274673",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "32768995",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: pancake, waffle",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "29751530",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "35165287",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30748625",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "26585627",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: waffle, toast",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "28522177",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: oatmeal, eggs",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "34189354",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "33334650",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "29619301",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "26574345",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, omelet",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26851642",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: oatmeal, eggs",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "25799819",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: pancake, toast",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "33210200",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: morning, toast",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "29683188",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "29235833",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "34724169",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "27032430",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "31720481",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: pancake, eggs",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "35691267",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29758409",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, toast",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "32926305",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, toast",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "29380791",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, oatmeal",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "31265683",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "35290751",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, cereal",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "26427595",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: oatmeal, eggs",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "25223465",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "25695229",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: morning, eggs",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "27884281",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, morning",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "36036240",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, toast",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "26084818",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: oatmeal, toast",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "26075143",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: pancake, toast",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "27288180",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, pancake",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "32002519",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "30297166",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "30891224",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, toast",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "28514759",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, toast",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "25657192",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, toast",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "30789989",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, oatmeal",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "25141069",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: pancake, oatmeal",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "30664975",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28357828",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28411068",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, oatmeal",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "27063759",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: breakfast, eggs",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "26322660",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: toast, cereal",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "32715256",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, cereal",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "25073798",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Breakfast: eggs, omelet",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

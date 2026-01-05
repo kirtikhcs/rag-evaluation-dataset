@@ -1,0 +1,908 @@
+{
+  "question": "Pasta/noodle recipes",
+  "question_id": "Q7",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 197,
+  "top_results": [
+    {
+      "post_id": "31575708",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "24097019",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26860265",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "27742268",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: spaghetti | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30432126",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: sauce, carbonara",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29079144",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "25261693",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "30741740",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: carbonara, garlic",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "27864415",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28892510",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: spaghetti | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "24633162",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: cream",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30167877",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "36031634",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "27304042",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, spaghetti | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "31731069",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "35483336",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "28528825",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25492691",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30008300",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "27781331",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: tomato, garlic",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "25378551",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "31718078",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "31998941",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, spaghetti | Sauce: sauce",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "28803761",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "24375334",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: tomato, garlic",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "35155244",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "32556483",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "28008227",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "24949445",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, spaghetti | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "28927389",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, penne | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33862005",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "26601138",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "25807530",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, macaroni | Sauce: sauce",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "28927393",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, spaghetti | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "30305185",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "35028604",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "26712764",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "33710967",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: spaghetti | Sauce: sauce, alfredo",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "29871446",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: tomato, garlic",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "29801634",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: carbonara",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27431998",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "32568858",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, spaghetti | Sauce: sauce",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "31274673",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "26326848",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "26585627",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "30300272",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "25395644",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "31362429",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: sauce",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "28645150",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: alfredo, cream",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "35129015",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, spaghetti | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26090358",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "33489287",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: ramen | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34902071",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "31690352",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "35350071",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: cream, tomato",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "28217062",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "25115080",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "27296243",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, macaroni | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "26462023",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "28085598",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "30020489",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "24962315",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, tomato",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "26076608",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "35786857",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "24487823",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, alfredo",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "25660422",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "30665872",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "27381024",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "29801389",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: sauce",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "31082995",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, alfredo",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "29729945",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, alfredo",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "25534368",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, macaroni | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "31720481",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "35024725",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "29921520",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "28509743",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "31872476",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: sauce",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "30594508",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, garlic",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "33878780",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, ramen | Sauce: pesto, tomato",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "26805820",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, penne | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "36042347",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "26258134",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "35371509",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "26469840",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: macaroni | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "26427595",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: spaghetti | Sauce: sauce, bolognese",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "32986329",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, tomato",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "35337250",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: cream, tomato",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "26713240",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, noodle | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "27306383",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: tomato, garlic",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "26707623",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "30125287",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: tomato, garlic",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "29255714",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "29386982",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: cream, tomato",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "29209792",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta | Sauce: sauce, cream",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "31307243",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28376951",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, spaghetti | Sauce: sauce, marinara",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "34740127",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "25657192",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: pasta, spaghetti | Sauce: bolognese, cream",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "31876896",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "28034627",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Pasta: noodle, ramen | Sauce: sauce, garlic",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

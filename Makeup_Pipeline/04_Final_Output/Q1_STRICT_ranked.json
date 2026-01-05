@@ -1,0 +1,908 @@
+{
+  "question": "Foundation/base products",
+  "question_id": "Q1",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 762,
+  "top_results": [
+    {
+      "post_id": "35035056",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior | Benefits: natural, full, light",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "34838122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, armani, huda | Benefits: matte",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28402277",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milk | Benefits: full",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26220121",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, elf, sheglam | Benefits: light",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, nars, charlotte tilbury | Benefits: light",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, mac, fenty | Benefits: coverage, matte, light",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "33342461",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: light",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "29353559",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior | Benefits: dewy, natural, long wear",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "35677612",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, natural, light",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28084767",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, dior, huda | Benefits: matte, hydrat",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "29208200",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, too faced, huda | Benefits: light",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, huda, milk | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, hydrat, dry",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "25797022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, rare beauty | Benefits: oily, dry, light",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "28542817",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, fenty, dior | Benefits: matte, hydrat",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, nars | Benefits: coverage, matte, long wear",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, too faced, huda | Benefits: coverage, dry, light",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "30994122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury, dior | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31786639",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Benefits: coverage, matte, full",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, charlotte tilbury | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "25119379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, nars, fenty | Benefits: full, medium",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "31136991",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: ",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "31362004",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, huda, nyx | Benefits: matte, dewy, natural",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "24520787",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: matte, dewy, light",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, covergirl | Benefits: light, medium",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "31070874",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tirtir | Benefits: matte, light",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, charlotte tilbury, huda | Benefits: matte, natural, hydrat",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31902033",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, huda | Benefits: light",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "26454553",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, charlotte tilbury, huda | Benefits: full",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "31456703",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, full, light",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "28182598",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, oily, dry",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, fenty | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "28241339",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, nars, huda | Benefits: natural",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "27303374",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, huda, nyx | Benefits: matte, light",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: armani, kosas | Benefits: full, light, medium",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, dior | Benefits: light",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "25799267",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, nyx | Benefits: full, light, medium",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "27034923",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Benefits: full",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "32026999",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, too faced | Benefits: oily, full, light",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, nars | Benefits: hydrat, light",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, mac, fenty | Benefits: natural",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, too faced, huda | Benefits: matte, light, medium",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "30784985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, mac, dior | Benefits: coverage, matte, natural",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "25934316",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior | Benefits: coverage, hydrat, light",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "36223901",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: full, medium",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "32720030",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, huda | Benefits: light, medium",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "34247955",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, armani | Benefits: matte, hydrat, light",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, elf | Benefits: matte, full, light",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "30028671",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: ilia | Benefits: matte, natural, light",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "24822427",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, charlotte tilbury | Benefits: matte, oily, light",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "25660838",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal | Benefits: light",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "35092636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, armani, rare beauty | Benefits: dry, full, light",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "29577814",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, ilia | Benefits: coverage, matte, long wear",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "30440941",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, dior | Benefits: natural, light",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, nyx | Benefits: light",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "24377135",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, mac | Benefits: dewy, natural, dry",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, fenty, charlotte tilbury | Benefits: matte, natural, light",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "26543844",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, nyx | Benefits: ",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "26674636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, elf, milk | Benefits: light",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx | Benefits: coverage, dewy, full",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "26543827",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, nyx | Benefits: ",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "31413141",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda | Benefits: matte, full, light",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "32170538",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: full",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "34729317",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: revlon | Benefits: matte, light",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, huda, nyx | Benefits: coverage, dry, light",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "25177512",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte | Benefits: coverage, natural, light",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "35211873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, charlotte tilbury | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "31735092",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, elf, milk | Benefits: coverage, dewy, natural",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "31475582",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda, nyx, sheglam | Benefits: light",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, huda | Benefits: light",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "28820913",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: natural",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "31263519",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, nars, fenty | Benefits: matte, dewy",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29076876",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, fenty, charlotte tilbury | Benefits: natural, light",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "35346118",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, huda | Benefits: hydrat",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "28977817",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte | Benefits: natural, hydrat, full",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "25807497",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: matte, full, light",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "30991046",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, mac | Benefits: natural",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, armani | Benefits: matte, natural, light",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "24545636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior, huda, elf | Benefits: matte, light",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "33586329",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "30431096",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, hydrat, light",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury, armani | Benefits: natural, light",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "25522819",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: huda | Benefits: matte, light",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "28519433",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: sheglam | Benefits: light",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "33523714",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, charlotte tilbury, armani | Benefits: ",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "32005125",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, kosas | Benefits: light",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, nars, fenty | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, elf | Benefits: matte, oily, medium",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "30167148",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Benefits: light",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "27170113",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, dior, huda | Benefits: matte, dewy, light",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "35166660",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, matte, natural",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, dior | Benefits: light",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "32421873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, milk | Benefits: ",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25630855",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, nars, huda | Benefits: medium",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury | Benefits: hydrat, light, medium",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, nars, dior | Benefits: light",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "29076106",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, elf | Benefits: coverage, matte, full",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "26234750",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: rare beauty | Benefits: coverage, full, light",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "26456118",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tirtir | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

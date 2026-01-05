@@ -1,0 +1,54 @@
+{
+  "question": "Ingredient effects from personal experience",
+  "question_id": "Q7",
+  "ultra_strict_criteria": "Named ingredient + PERSONAL effect described (not educational) + specific outcome",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 5,
+  "top_results": [
+    {
+      "post_id": "25205903",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: retinol, vitamin c, hyaluronic acid",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "36034871",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: niacinamide",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26635493",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: retinol",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30972952",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: vitamin e",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "33942323",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Ingredients: kojic acid",
+      "is_relevant": true,
+      "rank": 5
+    }
+  ]
+}

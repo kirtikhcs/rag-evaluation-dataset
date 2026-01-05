@@ -1,0 +1,162 @@
+{
+  "question": "Acne treatments with explicit results",
+  "question_id": "Q10",
+  "ultra_strict_criteria": "Acne mentioned + treatment context + EXPLICIT result (cleared/reduced/healed/didn't work)",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 17,
+  "top_results": [
+    {
+      "post_id": "28811817",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Results: cleared | Products: himalaya, nykaa",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30753622",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Results: healed, improved | Products: anua, beauty of joseon",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "29746073",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Results: reduced | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "32763449",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Results: reduced | Products: simple",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "24515673",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Results: improved | Products: simple",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31287111",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_evidence": "Results: reduced | Products: ",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "35347484",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "Results: cleared | Products: himalaya, simple",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "33027035",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_evidence": "Results: cleared | Products: ",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "28627441",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_evidence": "Results: improved | Products: ",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "34886814",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_evidence": "Results: reduced | Products: ",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "30998406",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_evidence": "Results: reduced | Products: ",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "25760450",
+      "entity_score": 4,
+      "context_score": 10,
+      "final_score": 14,
+      "key_evidence": "Results: improved | Products: ",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "35680152",
+      "entity_score": 6,
+      "context_score": 6,
+      "final_score": 12,
+      "key_evidence": "Results: reduced | Products: deconstruct",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "25242846",
+      "entity_score": 4,
+      "context_score": 6,
+      "final_score": 10,
+      "key_evidence": "Results: cleared | Products: ",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "25860002",
+      "entity_score": 4,
+      "context_score": 6,
+      "final_score": 10,
+      "key_evidence": "Results: cleared | Products: ",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "32286549",
+      "entity_score": 4,
+      "context_score": 6,
+      "final_score": 10,
+      "key_evidence": "Results: reduced | Products: ",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "28509916",
+      "entity_score": 4,
+      "context_score": 6,
+      "final_score": 10,
+      "key_evidence": "Results: cleared | Products: ",
+      "is_relevant": true,
+      "rank": 17
+    }
+  ]
+}

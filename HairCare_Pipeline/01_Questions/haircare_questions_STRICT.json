@@ -1,0 +1,133 @@
+{
+  "discovery_methodology": {
+    "approach": "Analyzed 2,000 Hair Care conversations for EXPLICIT, SCOREABLE patterns",
+    "dataset": "conversations_hairCare.json",
+    "criteria_for_inclusion": [
+      "Pattern must have 50+ conversations with EXPLICIT content",
+      "Two evaluators must AGREE whether a conversation answers the question",
+      "Question asks for something DIRECTLY STATED, not implied"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What products or remedies are people recommending for hair fall, and what results do they claim?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 400,
+      "strict_relevance_criteria": {
+        "entity_required": "Hair fall/hair loss context AND specific product/remedy named",
+        "context_required": "EXPLICIT recommendation or result claimed for hair fall",
+        "what_counts": "Product/remedy linked to hair fall reduction with stated benefit",
+        "what_does_NOT_count": "Just mentioning hair fall without solution"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "What hair oils are people using, and what benefits do they attribute to each?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 300,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific hair oil named (coconut, castor, argan, etc.) or branded oil",
+        "context_required": "EXPLICIT benefit stated (growth, shine, strength, etc.)",
+        "what_counts": "Oil + specific benefit claimed",
+        "what_does_NOT_count": "Just mentioning oil without benefit"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "What shampoo or conditioner products are people reviewing, and what are their pros/cons?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 250,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific shampoo/conditioner brand or product named",
+        "context_required": "EXPLICIT review with pros, cons, or verdict",
+        "what_counts": "Named product with specific feedback (good/bad/results)",
+        "what_does_NOT_count": "Just listing products without review"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "What DIY or homemade hair treatments are people sharing, and what ingredients do they use?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 180,
+      "strict_relevance_criteria": {
+        "entity_required": "DIY/homemade context AND specific ingredients listed",
+        "context_required": "Recipe or method described with ingredients",
+        "what_counts": "Homemade treatment with 2+ ingredients and method",
+        "what_does_NOT_count": "Just mentioning natural ingredients without recipe"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "What solutions are people recommending for frizzy or dry hair, and do they work?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "Frizzy/dry hair context AND specific solution (product/method)",
+        "context_required": "EXPLICIT recommendation for frizz/dryness",
+        "what_counts": "Frizz/dry hair + specific product/method with claimed result",
+        "what_does_NOT_count": "Mentioning frizz without solution"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "What dandruff treatments are people discussing, and which ones do they say work?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 150,
+      "strict_relevance_criteria": {
+        "entity_required": "Dandruff context AND specific treatment/product",
+        "context_required": "EXPLICIT recommendation or result for dandruff",
+        "what_counts": "Dandruff + treatment with stated effectiveness",
+        "what_does_NOT_count": "Just mentioning dandruff without solution"
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "What hair growth ingredients or products are people recommending (onion, rosemary, biotin, etc.)?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 350,
+      "strict_relevance_criteria": {
+        "entity_required": "Hair growth context AND specific ingredient/product",
+        "context_required": "EXPLICIT link between ingredient and hair growth",
+        "what_counts": "Ingredient/product claimed to promote hair growth",
+        "what_does_NOT_count": "General hair care without growth focus"
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "What complete hair care routines are people sharing with specific products and steps?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 300,
+      "strict_relevance_criteria": {
+        "entity_required": "Multiple products named (3+) in routine context",
+        "context_required": "EXPLICIT routine structure with steps/order",
+        "what_counts": "Complete routine with product names and sequence",
+        "what_does_NOT_count": "Single product mention, generic advice"
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "What hair care myths are people debunking, and what is the truth?",
+      "difficulty": "hard",
+      "estimated_relevant_conversations": 80,
+      "strict_relevance_criteria": {
+        "entity_required": "Myth/misconception explicitly identified",
+        "context_required": "EXPLICIT correction/truth provided",
+        "what_counts": "Clear myth + correction with reasoning",
+        "what_does_NOT_count": "General tips without myth framing"
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "What products or methods do people recommend for curly or wavy hair specifically?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 120,
+      "strict_relevance_criteria": {
+        "entity_required": "Curly/wavy hair context AND specific product/method",
+        "context_required": "EXPLICIT recommendation for curly/wavy hair",
+        "what_counts": "Product/method specifically for curl definition/care",
+        "what_does_NOT_count": "Mentioning curls without product recommendation"
+      }
+    }
+  ]
+}

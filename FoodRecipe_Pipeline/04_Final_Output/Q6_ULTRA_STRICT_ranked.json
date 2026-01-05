@@ -1,0 +1,908 @@
+{
+  "question": "Baking recipes",
+  "question_id": "Q6",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 297,
+  "top_results": [
+    {
+      "post_id": "26865174",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30420288",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26720302",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "24386803",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 12",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "24637590",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29484830",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 14",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "27434872",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "34208142",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 14",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "28892510",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 20",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "30230366",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 14",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "28649298",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 10",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26293887",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26720364",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "30556116",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 12",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27778707",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 10",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "27372754",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "34883325",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "27873433",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31347788",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "32563026",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "31271399",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "30329729",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "26858204",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "35860127",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "30008300",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30963338",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "27725418",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "27577014",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "29763688",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "35214502",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "29481444",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 17",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "31718078",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "30983025",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "29481445",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 17",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "29215042",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "32085473",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 7",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "34554585",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "31282371",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "25536700",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "25520560",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27139156",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "33505628",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 17",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "28935518",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "25952669",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "27772168",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "32416415",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 20",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "31032351",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "31873589",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "33505646",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 13",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "30872755",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 20",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "31563836",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "34053989",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "33039240",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "26601138",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 10",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "30106006",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "26851615",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 12",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "28927393",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 18",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30438285",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "31421827",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "35028194",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 17",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "32543790",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 13",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "33154615",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 11",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25395644",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "32867000",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26579467",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 12",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "35290752",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "33334650",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 33",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "29619301",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "27251004",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 6",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "30141944",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 12",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "34046263",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 11",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "30254574",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 16",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "31714029",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 7",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "25723413",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "26851642",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 15",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "36039383",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 17",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "25799819",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "33210200",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "27293882",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "33334714",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 34",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "32416383",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "33334685",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 26",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "32313514",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 21",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "32246912",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "35036020",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 7",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "29469318",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "28354429",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 16",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "28536737",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 10",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "31984597",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 5",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "29729945",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 40",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "29115349",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 7",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "31717578",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 7",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "34313954",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 11",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "34014742",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "29255706",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "29921520",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "34046243",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 4",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "25914660",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "34843951",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 9",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "36042347",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Measurements: 8",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "question": "Energy foods",
+  "question_id": "Q8",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 157,
+  "top_results": [
+    {
+      "post_id": "25035894",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: iron, banana, nuts",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "29793359",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, fatigue + food | Foods: iron, vitamin b",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "25263931",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: nutrient + energy, food + energy | Foods: iron, banana, nuts",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25851470",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: fatigue + food, nutrient + energy | Foods: iron, b12, nuts",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "24958234",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29317704",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, fatigue + food | Foods: iron, vitamin b",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "26431943",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, boost energy food | Foods: iron, b12",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "24655220",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, fatigue + food | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "25806190",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: nutrient + energy, food + energy | Foods: iron, oats, dates",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "25987120",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: iron, b12, vitamin b",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25081928",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: boost energy food, food + energy | Foods: iron, vitamin b, nuts",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "32985086",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: iron, vitamin b, nuts",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "35475744",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: fatigue + food, nutrient + energy | Foods: iron, nuts",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "33705929",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: iron, b12",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "26889580",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, nuts",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "26930285",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, b12, vitamin b",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "34734748",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "29074668",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: fatigue + food, nutrient + energy | Foods: vitamin b",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "35279886",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "28417213",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "29396224",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + energy | Foods: banana, green tea",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "33863509",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: fatigue + food, nutrient + energy | Foods: vitamin b",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "24828308",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient, fatigue + food | Foods: iron",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "33504502",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + energy | Foods: banana, oats",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "29540951",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, b12",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "31308314",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient | Foods: b12, vitamin b, nuts",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "31709191",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "32693414",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "28998376",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "31467016",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, vitamin b",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "27275811",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + energy | Foods: iron, banana, nuts",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25137872",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, b12, vitamin b",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "26707606",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "31380887",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: fatigue + food | Foods: iron, dates",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "26077610",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: b12",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "26737557",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, banana, nuts",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "26398276",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: boost energy food, food + energy | Foods: nuts",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "31479037",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "25044161",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "27477960",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27301765",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient | Foods: banana, oats, honey",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "30846285",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: fatigue + food | Foods: vitamin b, nuts, oats",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "35452508",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, b12, vitamin b",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "25298686",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: fatigue + food | Foods: banana, dates, honey",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "27616808",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, b12, vitamin b",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "33576595",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b, banana",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "34484811",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient, fatigue + food | Foods: dates",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26203289",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + energy | Foods: banana, dates, honey",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "30070620",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, b12",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "25979077",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient | Foods: dates, honey",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "27551345",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "28788926",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: b12, vitamin b",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "30790995",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + energy | Foods: nuts, oats",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "28523342",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient | Foods: iron, b12",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "26199432",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: food + energy | Foods: iron, nuts, oats",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "32876003",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: energy + nutrient, nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "32777554",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: nutrient + energy | Foods: iron, b12",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "28641636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "25598651",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "35687247",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: boost energy food | Foods: iron",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "34685701",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "28044604",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: vitamin b",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "27986757",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "27407569",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "35397328",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: fatigue + food | Foods: iron",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "30208520",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "26429173",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: energy + nutrient | Foods: banana",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "30292912",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: energy + nutrient | Foods: b12",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "31485907",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: dates",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "34395286",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: vitamin b",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "36062712",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29099808",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: b12",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "30007620",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "24788999",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: b12",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "29122966",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: fatigue + food | Foods: iron",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "28732433",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: energy + nutrient | Foods: nuts",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "31402681",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: fatigue + food | Foods: honey",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "30993691",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: energy + nutrient | Foods: iron",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "28363362",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: fatigue + food | Foods: honey",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "30367505",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: vitamin b",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "25689250",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "32009924",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: energy + nutrient | Foods: nuts",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "30884251",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "25976278",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: dates",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "27689208",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: oats",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "29623611",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: fatigue + food | Foods: nuts",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "25478669",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: dates",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "25294122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "34782089",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "24945549",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: nuts",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "31198300",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "25472074",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: banana",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "29995775",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: nuts",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "29547908",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "24267507",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: b12",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "26075060",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: nutrient + energy | Foods: iron",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "29171710",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: dates",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "29079325",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: oats",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "36045823",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: food + energy | Foods: dates",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "26042988",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: fatigue + food | Foods: honey",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

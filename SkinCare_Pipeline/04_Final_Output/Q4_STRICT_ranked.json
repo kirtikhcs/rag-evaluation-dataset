@@ -1,0 +1,908 @@
+{
+  "question": "What affordable or budget skincare products are people recommending?",
+  "question_id": "Q4",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 178,
+  "top_results": [
+    {
+      "post_id": "35160102",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_info": "Price: affordable, drugstore | Products: aveeno, dr. jart",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "27641139",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_info": "Price: affordable | Products: mamaearth",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28086427",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_info": "Price: worth it | Products: beauty of joseon",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "31482329",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: nykaa, cetaphil",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30559431",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: plum, simple",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31526102",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention | Products: pond, nykaa",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "32716634",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: cerave, neutrogena",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "26150302",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: cetaphil, cerave",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "32526488",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: aveeno, neutrogena",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "34879807",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: cerave, avene",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "26086662",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: sebamed, plum",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "33508030",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: dupe | Products: simple, skin1004",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "31601811",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: neutrogena, eucerin",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "35319234",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: cerave, la roche-posay",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "32004381",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention | Products: nykaa, vaseline",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30258134",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: plum, simple",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "30680966",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: dot & key, plum",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "32601391",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: fixderma, cetaphil",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "25318582",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention, affordable | Products: nykaa, dot & key",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "28645094",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, dupe | Products: cetaphil, cerave",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "31537450",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: cerave, neutrogena",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "32004342",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: simple, plum",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "33625035",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: drugstore | Products: neutrogena, la roche-posay",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "35161442",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: minimalist, skinceuticals",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "33299627",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention | Products: sulwhasoo, wow",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30390447",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: lakme, fixderma",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "35339467",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: dupe | Products: cosrx, bodywise",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "24501384",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention, affordable | Products: nivea, dove",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "35179367",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: neutrogena, dove",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "33041002",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, dupe | Products: cetaphil, la roche-posay",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31556513",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention | Products: nykaa, vaseline",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "24911706",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: derma co, beauty of joseon",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "35555359",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: drugstore | Products: numbuzin, isntree",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "28591877",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: simple, the inkey list",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "31735595",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: the ordinary, the inkey list",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "25922159",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention, affordable | Products: nykaa, dove",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "29761529",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: numbuzin, la roche-posay",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26410036",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: minimalist, fixderma",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "29049094",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: simple, laneige",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "25295946",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention | Products: cerave, vichy",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "29321799",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: worth it | Products: wishcare, juicy chemistry",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "30753622",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: beauty of joseon, anua",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "26722976",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: cerave, medicube",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "33624992",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: simple, cerave",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "32526500",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable, drugstore | Products: cerave, la roche-posay",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "30269972",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: deconstruct, simple",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "31274093",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: price mention | Products: nykaa, vaseline",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26849655",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_info": "Price: affordable | Products: nykaa, dot & key",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "29793624",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: dupe | Products: simple",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "28229432",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: skin1004, innisfree",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "35164489",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: cerave, skinceuticals",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "31077074",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention, affordable | Products: aveeno",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "26456354",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable, dupe | Products: simple",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "32293580",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention | Products: garnier",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "27929211",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention | Products: axisy",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "26850219",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: purito, mixsoon",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "29765827",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: pond, nivea",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30732263",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention | Products: simple",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "32071358",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "27566154",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: la roche-posay",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "30648523",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: price mention, affordable | Products: deconstruct, minimalist",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "27593912",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: minimalist, the ordinary",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "34041733",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: simple, dot & key",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "26751052",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: cerave, beauty of joseon",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "32526496",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: beauty of joseon",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "29761526",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: cetaphil, cerave",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "25198685",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: plum",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "31931491",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: nykaa, skin1004",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "26466612",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable, drugstore | Products: simple",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "32715125",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: dupe | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "31930220",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: simple",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "31784415",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: simple",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "32526510",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable, drugstore | Products: neutrogena, skinceuticals",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "33672677",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: dupe | Products: dr. althea",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "34036630",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: cosrx, wishcare",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "24893282",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention, affordable | Products: simple",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "32412431",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: the inkey list",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "29302202",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: neutrogena",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "28263737",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: dot & key",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "26863148",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: the ordinary, the inkey list",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "31420938",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "32334562",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: simple",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "25398726",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: dupe | Products: simple",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "31337998",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: nykaa",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "30638883",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: dupe | Products: simple",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "28501934",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable, dupe | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "29962334",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "30759563",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: price mention, affordable | Products: plum, minimalist",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "34112109",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention, affordable | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "28483283",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable, drugstore | Products: bioderma",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "25205898",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "32526486",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable, drugstore | Products: neutrogena, la roche-posay",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "35179283",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention | Products: numbuzin",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "26071441",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: simple, chemist at play",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "32147691",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: price mention | Products: nykaa, vaseline",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "30865061",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: tatcha",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "28080178",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: price mention | Products: cerave, beauty of joseon",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30798020",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: price mention, affordable | Products: minimalist",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "25201502",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_info": "Price: affordable | Products: aveeno",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "35495393",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_info": "Price: dupe | Products: numbuzin, the ordinary",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

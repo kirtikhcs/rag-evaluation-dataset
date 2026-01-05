@@ -1,0 +1,908 @@
+{
+  "question": "Breakfast recipes",
+  "question_id": "Q5",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 107,
+  "top_results": [
+    {
+      "post_id": "28653698",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "34554585",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "31379101",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "35028194",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "27288180",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "32717258",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "28767685",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "27778707",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "25036478",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "30329729",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "26858204",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "35214502",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "25174645",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "27088245",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "26580738",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "26601138",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "28669899",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "32190807",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "27429733",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "32414512",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "28419405",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "35290752",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "33596288",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "25723413",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "26851642",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "25799819",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "29097817",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "29235833",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "33889651",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "31720481",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "32926305",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "29380791",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "33235081",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "31346727",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "26075143",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "35178473",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "28411068",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "27063759",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "32694314",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "33360907",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "33219023",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "35678673",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "34400782",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "30148858",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28357186",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "29072952",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "31485884",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe, breakfast food",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "25655681",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "28077025",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "24825716",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26997045",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "29578117",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34255276",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "27959332",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "29758444",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "28093548",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "30601602",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "29757534",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "26811363",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "28641084",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "34746000",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "28803766",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "30858495",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "36051440",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "34390124",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "24949445",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "31122274",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "24373832",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "32138818",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25532291",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "24640523",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "31731498",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "29885195",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "32768995",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "26585627",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "28522177",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "26574345",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "29603251",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "26462736",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "34887193",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "26427595",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "36044872",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "35337250",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "27884281",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "29540726",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "26084818",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "30891224",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "31270382",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "30789989",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "25141069",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "34030665",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "30016607",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "33022085",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "25073798",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25661272",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "25941540",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "35351914",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30016611",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast food",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "25420875",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "29788510",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: breakfast + recipe",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

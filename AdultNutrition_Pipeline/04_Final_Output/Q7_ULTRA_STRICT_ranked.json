@@ -1,0 +1,350 @@
+{
+  "question": "Hormonal balance foods",
+  "question_id": "Q7",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 38,
+  "top_results": [
+    {
+      "post_id": "33561729",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: thyroid + food, hormone + food",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "25534328",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28312400",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: thyroid + food",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "33885980",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: thyroid + food",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "26222904",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: testosterone + food",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "25871115",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "35280036",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: pcos + food",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "29317704",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "32117294",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hormone + food",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "32090251",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: testosterone + food",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "33576760",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: menopause + food",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26283096",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "34493531",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "24908910",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "31202461",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: testosterone + food",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "32916426",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "30846285",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25987123",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "25294122",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "34430035",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "25886722",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: thyroid + food",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "34046312",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: pcos + food",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "33639148",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: testosterone + food",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "25296798",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "34061139",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hormone + food",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "31272516",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "25081928",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31731213",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "28788926",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "33572950",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "30681826",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: thyroid + food",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "27088245",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hormone + food",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "25414441",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hormone + food",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "27209005",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hormone + food",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "31744985",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hormone + food",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "26591892",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Links: testosterone + food",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "26237028",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Links: hormone + food",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "27436236",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Links: cortisol + food",
+      "is_relevant": true,
+      "rank": 38
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "question": "What product comparisons are people making, and which do they prefer?",
+  "question_id": "Q6",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 46,
+  "top_results": [
+    {
+      "post_id": "30733752",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_info": "Products compared: axis-y, anua, skin1004",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "31526102",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: pond, nykaa, skin 1004",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "24768991",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: simple, chemist at play",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26760289",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: nykaa, minimalist, plum",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "32281665",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: paula's choice, the ordinary",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "24950498",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: nykaa, celimax",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "26163276",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: simple, plum",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "29765827",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: pond, nivea",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "35319234",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: cerave, la roche-posay",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "32700764",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: vaseline, bodywise",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "28529606",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: cerave, eucerin",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "27593912",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: minimalist, the ordinary",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "28672879",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: simple, hyphen",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "31537450",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: cerave, neutrogena, olay",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "32816341",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: derma co, simple, cetaphil",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "27173617",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: simple, chemist at play",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "36051718",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: nykaa, beauty of joseon, skin1004",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25151439",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: simple, chemist at play",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "27786984",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: mamaearth, simple",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "26410036",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: minimalist, fixderma, the ordinary",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26914240",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: numbuzin, anua",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "25663834",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: simple, numbuzin",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "25298643",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: nykaa, dove",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "27299881",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: cerave, skinceuticals",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "31415779",
+      "entity_score": 10,
+      "context_score": 6,
+      "final_score": 16,
+      "key_info": "Products compared: simple, vaseline",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "32857651",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: simple, round lab, torriden",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "36187879",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: la roche-posay, clinique, celimax",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "29888808",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: neutrogena, la roche-posay, eucerin",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "35160102",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: aveeno, dr. jart, the ordinary",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "29762757",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: pond, vaseline, nivea",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "32402234",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: pond, vaseline, nivea",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "35161442",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: minimalist, skinceuticals, la roche-posay",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "27600538",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: derma co, simple",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "32357612",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: beauty of joseon, axis-y, dr.althea",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "26152448",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: simple, cosrx",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "28072660",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: tirtir, round lab, medicube",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "33428077",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: beauty of joseon, axis-y, cosrx",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "28080178",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: cerave, beauty of joseon, vichy",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26590833",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: neutrogena, vichy",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "32700765",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: minimalist, dr. althea",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "25295946",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: cerave, vichy, dove",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "35096213",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: skin1004, medicube",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "30753622",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: beauty of joseon, anua",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "33452049",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: simple, eucerin",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "33700501",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: dralthea, medicube",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "31856441",
+      "entity_score": 6,
+      "context_score": 4,
+      "final_score": 10,
+      "key_info": "Products compared: cosrx, cetaphil",
+      "is_relevant": true,
+      "rank": 46
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "question": "Shampoo/conditioner reviews",
+  "question_id": "Q3",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 259,
+  "top_results": [
+    {
+      "post_id": "31517815",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: tresemme, loreal, sunsilk",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26073436",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: tresemme, dove, head & shoulders",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "31517783",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: tresemme, pantene, dove",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "27274618",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, dove",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "35031991",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: dove, minimalist",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "26841166",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: minimalist, olaplex",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "25292619",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: dove, bare anatomy, re'equil",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "31846676",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: dove, sebamed",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "31226887",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: pantene, dove, biotique",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "31791489",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: pantene, dove, biotique",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25355308",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, nexxus",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "33920452",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, dove, olaplex",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "25184209",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: bare anatomy, olaplex",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "29575112",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: minimalist, olaplex",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "29465169",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: tresemme, nexxus",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "26564040",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, wow",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "28796214",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, dove, plum",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "26860723",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, plum",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "28549473",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: wow, olaplex",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "27364838",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: dove, plum",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26393837",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: head & shoulders, mamaearth, wow",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "31790014",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, bare anatomy",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "30848250",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: loreal, dove",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "33604167",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: tresemme, pantene, head & shoulders",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "26077585",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: dove, plum",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "32461703",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: dove, head & shoulders",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "26599788",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: bare anatomy, plum",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "27957649",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: wow, olaplex",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "35160105",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: pantene, head & shoulders",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "31226889",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: pantene, dove, head & shoulders",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "30559412",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: pantene, dove, head & shoulders",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "34792431",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: pantene, dove, head & shoulders",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "34040931",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Brands: pantene, olaplex",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "24585024",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "31888701",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: pantene, olaplex",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "25198286",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "32140482",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "30734188",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: plum",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "35680172",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "25567659",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal, dove",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27206324",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "35158408",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "31226890",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: tresemme, sunsilk, mamaearth",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "26646277",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "33761053",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "25790289",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "26246706",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: tresemme, loreal",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "28178833",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: dove",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "34792429",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: tresemme, sunsilk, mamaearth",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "33656693",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26084320",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "28897790",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: minimalist",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34957926",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "28180500",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "34240886",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "34275136",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: dove, plum, olaplex",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "31518178",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "24835149",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy, plum, olaplex",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "34199846",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: wow",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "30248770",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "22752417",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: plum",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "25619369",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25076828",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "34392152",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "33604892",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "27901150",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "29755940",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "27295564",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "28388435",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "30296955",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "28179796",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "24624501",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "26127274",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "33133462",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "33178960",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: pantene",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "35090060",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "31324428",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: bare anatomy",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "24836140",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Brands: wow, plum",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "33507404",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: pantene",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "29466792",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: nexxus",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "29765597",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: nexxus",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "24648431",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: dove",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "31883370",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "33346180",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "35140412",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: dove",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "34386847",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "32017516",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: wow",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "29609605",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "26725003",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "26297479",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: loreal",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "26331930",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: dove",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "35760896",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "35696678",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "33706320",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: pantene",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25337979",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "34888896",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "24825396",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: wow",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30741602",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: pantene",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "33037306",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: olaplex",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "33257553",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Brands: mamaearth",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

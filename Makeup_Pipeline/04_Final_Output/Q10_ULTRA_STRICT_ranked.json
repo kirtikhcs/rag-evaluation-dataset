@@ -1,0 +1,908 @@
+{
+  "question": "Setting products",
+  "question_id": "Q10",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 231,
+  "top_results": [
+    {
+      "post_id": "32564987",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + setting, recommendation + setting | Brands: charlotte tilbury, laura mercier",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: maybelline, fenty",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "24822427",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30440941",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + setting, recommendation + setting | Brands: mac",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "34337138",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: nyx, huda",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "27718977",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "31886485",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + setting, recommendation + setting | Brands: elf",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "35141426",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: charlotte tilbury, laura mercier",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "28246949",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + setting, recommendation + setting | Brands: maybelline, huda",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "27744198",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + setting, recommendation + setting | Brands: nyx, huda",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "26726352",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: huda",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "29884982",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26541930",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "24487814",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: setting + benefit, brand + setting | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "34838122",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + setting | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "33342461",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: nyx",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "28084767",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, huda",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: urban decay, huda",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "28542817",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "25119379",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: fenty, huda",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "27445567",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, huda",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "31362004",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "33193142",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, elf",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "30168472",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "28241339",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "32026999",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: laura mercier, maybelline",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: elf, mac",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: nyx, mac",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "32720030",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, huda",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "34918765",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, fenty",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: nyx, mac",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "30301683",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, laura mercier",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "35211873",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, laura mercier",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "31735092",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: elf, morphe",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "24545636",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: elf, morphe",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "34034560",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: nyx",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "36085169",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: huda, hourglass",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, nyx",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "33523714",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: nyx, elf",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "30881261",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, huda",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "27170113",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, laura mercier",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "35159721",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: fenty",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, hourglass",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, urban decay",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "34997631",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "31408043",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: laura mercier, huda",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "27772518",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, fenty",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "32926934",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "25296692",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "33513068",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, fenty",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "30754805",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25300010",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "34169994",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "24937282",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + setting | Brands: morphe",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "25299970",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "26078059",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + setting | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "32573479",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: nyx, milani",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "24938635",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, huda",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25967814",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: fenty, huda",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "33157578",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "28294277",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: setting + benefit | Brands: fenty, huda",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "31378395",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, nyx",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "24229027",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + setting | Brands: elf, milani",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "32080575",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "28523550",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: setting + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "34899587",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "28943258",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "25746925",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "34031144",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: elf, mac",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "35706187",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "25511634",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "36084888",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, morphe",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "30598026",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: huda",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "29375938",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "29619179",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: nyx, elf",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "30436291",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: huda",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "34385467",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, elf",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "29489978",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, urban decay",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "35215838",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "29902946",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "34737794",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, mac",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "34536881",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "29482338",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: fenty, huda",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28194041",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "30616106",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: huda",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "28246616",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: charlotte tilbury, huda",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "32761550",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: setting + benefit | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "27077162",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, mac",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "27431322",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + setting | Brands: maybelline, elf",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

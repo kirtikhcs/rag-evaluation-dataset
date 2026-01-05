@@ -1,0 +1,908 @@
+{
+  "question": "DIY treatments",
+  "question_id": "Q4",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 207,
+  "top_results": [
+    {
+      "post_id": "34059073",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: onion, fenugreek, amla, olive oil",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "24479004",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion, fenugreek",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "33514587",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: curd, hibiscus, amla, coconut oil",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "29493281",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: curd, aloe vera, aloe, henna",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30008843",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: aloe vera, aloe, hibiscus, amla",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30176070",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: onion, fenugreek, methi, hibiscus",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "30425772",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: avocado, onion, methi, amla",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "30385130",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: avocado, onion, fenugreek, methi",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26904187",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: onion, fenugreek, hibiscus, amla",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "26558947",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: onion, fenugreek, methi, coconut oil",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "26904189",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: onion, fenugreek, hibiscus, amla",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "28687870",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: egg, aloe vera, aloe, onion",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "31979390",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: aloe vera, aloe, fenugreek, amla",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "30110655",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: banana, avocado, amla, olive oil",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "25507215",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: honey, aloe vera, aloe, lemon",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30942617",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: curd, aloe vera, aloe, coconut oil",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "31730553",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: egg, curd, onion, methi",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "34197725",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion, coconut oil",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31113485",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: aloe vera, aloe, fenugreek, amla",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "30552669",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: yogurt, aloe vera, aloe, coconut oil",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26978884",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: aloe vera, aloe, fenugreek, hibiscus",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "25586167",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: fenugreek, methi, hibiscus, henna",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "28707122",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: aloe vera, aloe, amla, olive oil",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "33387309",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Ingredients: egg, yogurt, honey, banana",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "31569454",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: hibiscus, amla",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30971377",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, hibiscus, amla",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "28845617",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: methi, hibiscus, amla",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "27202091",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: methi, amla",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "34887127",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, coconut oil",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "24831287",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, amla",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "30441044",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: henna, amla",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "30109096",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: curd, aloe vera, aloe, amla",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "35335478",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, coconut oil",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "31440030",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, amla, coconut oil",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "24131968",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, coconut oil",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "34530116",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, amla",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "33497922",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, fenugreek, methi, lemon",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26528598",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: curd, coconut oil",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "25509608",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, coconut oil",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "29110446",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, methi, amla",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "28357303",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, amla",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "29081268",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, hibiscus",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "32458336",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: henna, lemon, coconut oil",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "29762657",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, methi, hibiscus, henna",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "27376642",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, amla, coconut oil",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "31121378",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion, amla",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "24824092",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "30154517",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: methi, hibiscus, henna, amla",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "35481556",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: methi, hibiscus, amla",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "28653725",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, olive oil",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "31989540",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, fenugreek",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "29456548",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion, fenugreek",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "30985949",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: egg, avocado, amla, lemon",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "25793392",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: hibiscus, amla",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "26652547",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, amla",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "24646098",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, fenugreek",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "27365352",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: honey, aloe vera, aloe, lemon",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "28448253",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: amla, coconut oil",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "30409432",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, fenugreek, methi, amla",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "28649866",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, henna, amla",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "32869507",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion, fenugreek",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "28517431",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, henna, amla",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "24594202",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, coconut oil",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "28605417",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, methi, coconut oil",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "25284187",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, amla",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "32715333",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, fenugreek, coconut oil",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "26310074",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion, fenugreek",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "34357543",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, hibiscus, amla, coconut oil",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "34046315",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "26243131",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: olive oil, coconut oil",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30302712",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29281863",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, amla, coconut oil",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "26986420",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, hibiscus, coconut oil",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29820268",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, coconut oil",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "31661516",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: honey, olive oil, coconut oil",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "29614980",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, amla, coconut oil",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "31979396",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, hibiscus, coconut oil",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "30966931",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, coconut oil",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "29725145",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion, amla",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "33938707",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, fenugreek, amla",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "28297618",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, hibiscus, lemon",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "31345640",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, fenugreek, coconut oil",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "33502213",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: avocado, aloe vera, aloe, fenugreek",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "33173695",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, lemon",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "25392641",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, amla, lemon",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "27476635",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: egg, olive oil",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "27891156",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, onion",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "28206525",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, henna, amla",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "29599625",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "26096922",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "24896914",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, methi, lemon",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "24621422",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, fenugreek",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "30613508",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, lemon",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "34958899",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: curd, banana, fenugreek, lemon",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28707085",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, amla",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "25492054",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "33660669",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: onion, fenugreek",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30176080",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, methi, hibiscus",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "35762598",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Ingredients: aloe vera, aloe, methi, rice water",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "26303901",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Ingredients: fenugreek, methi",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

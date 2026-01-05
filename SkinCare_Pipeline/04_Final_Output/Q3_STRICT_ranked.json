@@ -1,0 +1,908 @@
+{
+  "question": "What before-and-after skin transformations are people sharing, including timeline and products used?",
+  "question_id": "Q3",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 165,
+  "top_results": [
+    {
+      "post_id": "25354993",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: six months | Products: aminu, beauty of joseon",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26760289",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: 15 days | Products: nykaa, minimalist",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "29888808",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: 12 weeks | Products: neutrogena, la roche-posay",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30798990",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: 2 days | Products: nykaa, bodywise",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "29470201",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: 5 weeks | Products: simple, hyphen",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "28079420",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: three days | Products: garnier, cetaphil",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "31748393",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: 10 days | Products: re'equil, juicy chemistry",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "34391209",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Timeline: two days | Products: uriage, cerave",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "34771544",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 4 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "35102378",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: seven days | Products: medicube",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "27641139",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 7 days | Products: mamaearth",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "35612199",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 4 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "29087400",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 1 week | Products: dr. althea",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "25755117",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 2 weeks | Products: plum",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "29215536",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: in a week | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "34886810",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 3 months | Products: wishcare",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "29923991",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: three weeks | Products: derma co",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "27929211",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 14 days | Products: axisy",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "32722186",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 7 days | Products: dr. althea",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "32524432",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 4 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "30089961",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 4 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "32071358",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 2 weeks | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "26124771",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 7days | Products: mamaearth",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "35337593",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 5 months | Products: eucerin",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "32861200",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: three days | Products: anua",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "36152221",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 4 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "24893282",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 3 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "26327520",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 53 years | Products: simple",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "30298642",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 7 days | Products: skin1004",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "27604461",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: seven days | Products: dr.althea",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31606274",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 11 months | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25398726",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 10 days | Products: simple",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "35491309",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 4 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "33491162",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: within a week | Products: medicube",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "29962334",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: two weeks | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "25414050",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: seven weeks | Products: medicube",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "30798020",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: two months | Products: minimalist",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26588339",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: two weeks | Products: skinceuticals",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "34776101",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 7 weeks | Products: deconstruct",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "32058428",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: after a week | Products: wow",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "32195059",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: 7 days | Products: anua",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "27965594",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_info": "Timeline: in a week | Products: anua",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "34536671",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: rhode, vaseline",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "26457064",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple, the ordinary",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "25655551",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: deconstruct",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "30873759",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: tirtir",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "32036767",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: celimax",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26760280",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "28227193",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: cosrx",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "34536583",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: torriden",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "27785500",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: plum",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "31883762",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "27141717",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: himalaya",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "28510116",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: rhode",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "26456354",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "25300454",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: deconstruct",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "25751234",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "31688364",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa, bodywise",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "24483195",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "29516255",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: kiehl",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "29470205",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: medicube",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "26424502",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25650606",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: plum",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "27641136",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: celimax",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "31013404",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "29746073",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "32526488",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: aveeno, neutrogena",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "27606341",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: axis-y",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "32852716",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: celimax, bodywise",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "24950498",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa, celimax",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30733752",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: axis-y, anua",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "26744001",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "31229215",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple, vaseline",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "28986019",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: dot & key",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "30936375",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "35319234",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: cerave, la roche-posay",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "28864260",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "25205903",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "28087597",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "26635493",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: dr.althea",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "30753670",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: plum",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "33672648",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple, the ordinary",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "30990335",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: anua",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "33701411",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: axisy",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "32526496",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: beauty of joseon",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "32608901",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "32150721",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: garnier, kiehl",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "26088555",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: cosrx, anua",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "24588036",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa, simple",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "28086427",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: beauty of joseon",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "29090590",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "35337850",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple, the ordinary",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "26429742",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: simple",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "27659411",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "27259212",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: anua",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "29651325",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: anua",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "33498832",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: cosrx",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "28576879",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: hyphen",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "30589996",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa, bodywise",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "31167611",
+      "entity_score": 4,
+      "context_score": 4,
+      "final_score": 8,
+      "key_info": "Timeline: N/A | Products: nykaa, simple",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

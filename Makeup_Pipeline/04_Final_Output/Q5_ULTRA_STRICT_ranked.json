@@ -1,0 +1,908 @@
+{
+  "question": "Blush/bronzer",
+  "question_id": "Q5",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 355,
+  "top_results": [
+    {
+      "post_id": "26220121",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: elf",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, hourglass",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: too faced, elf",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: hourglass, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "28241339",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, patrick ta",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, too faced",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, milani",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "34997631",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani, patrick ta",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26384240",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: elf, mac",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "25526993",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: rare beauty, patrick ta",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "33025580",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30612534",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26081708",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: elf, rare beauty",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "27589761",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: elf, rare beauty",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "30170971",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "32573479",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani, hourglass",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "31036838",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, hourglass",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "28294277",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: hourglass, fenty",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "27718977",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, tarte",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "25620116",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, fenty",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "28378044",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: elf, patrick ta",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "28943258",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, patrick ta",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "31877258",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, too faced",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "26467083",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: hourglass, fenty",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "32903282",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: elf, nyx",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "28085021",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "26867149",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: nars, benefit",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31947343",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, recommendation + blush | Brands: elf",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "33759628",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: tarte",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "27583000",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33181744",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: too faced, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "30998377",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: rare beauty, patrick ta",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "26760979",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "27787465",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: patrick ta, hourglass",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "35977647",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, elf",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "34382141",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: too faced, milani",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "27649628",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, benefit",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "29468972",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, benefit",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "29757680",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, too faced",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "32277958",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, too faced",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "32136547",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: nars, too faced",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "35331154",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "28651831",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, rare beauty",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "29878210",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, recommendation + blush | Brands: milani, elf",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "26727886",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: nars, elf",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "25060588",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: nars, hourglass",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "36112611",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, elf",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26584647",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: milani, rare beauty",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "33873394",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "25065053",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "33195489",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani, hourglass",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "35347041",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, milani",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "27589911",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: patrick ta",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "33038089",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: elf",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "34894516",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, recommendation + blush | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "26847515",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "29077558",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: too faced, elf",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "27155319",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: hourglass",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "25479902",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, fenty",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "25437887",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, recommendation + blush | Brands: mac",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "31141386",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani, elf",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "26099325",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: patrick ta, fenty",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "29107476",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, colourpop",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "28837083",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "36049931",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: milani, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "25713894",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: patrick ta",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "33696097",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: nars",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "28503612",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + blush, recommendation + blush | Brands: rare beauty, patrick ta",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "35346227",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: elf",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "32049842",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, colourpop",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "32774008",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: blush + type, brand + blush | Brands: benefit, tarte",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "35035056",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: benefit",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: nars, hourglass",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "33342461",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: nyx",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "29353559",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: patrick ta",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "29208200",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: benefit, too faced",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: nars, hourglass",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "30994122",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: nars, too faced",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: nars, too faced",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: nars, benefit",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "27445567",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: patrick ta",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: milani",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "33193142",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + blush | Brands: elf, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "30168472",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: nars, hourglass",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "28182598",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: elf",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: patrick ta, fenty",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "30282342",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: mac",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "27034923",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "32026999",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: too faced, rare beauty",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + blush | Brands: elf, fenty",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "29482178",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: benefit",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "30784985",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: mac",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "35092636",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + blush | Brands: nars, benefit",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "29577814",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: elf",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "24377135",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: elf, mac",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: nyx",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "25177512",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: tarte",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "35211873",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: elf, hourglass",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: mac",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "28820913",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: blush + type | Brands: mac",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

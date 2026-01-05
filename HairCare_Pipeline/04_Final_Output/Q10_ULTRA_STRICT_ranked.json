@@ -1,0 +1,575 @@
+{
+  "question": "Curly/wavy products",
+  "question_id": "Q10",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 63,
+  "top_results": [
+    {
+      "post_id": "30329185",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: diffuser, define",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "33761036",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, curl cream, leave-in",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "29074301",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, mousse, scrunch",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25537666",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, mousse, leave-in",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "35100070",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: mousse, define",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29191286",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, leave-in",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "32576953",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, mousse, leave-in",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "35100051",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: mousse, define",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26636139",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, diffuser, scrunch",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "34888896",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, mousse, curl cream",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "34395928",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: leave-in, diffuser, define",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26703039",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, curl cream, diffuser",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "33509287",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: mousse, leave-in, define",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "30048602",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: product + curl, define curls | Products: gel, define",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "28240981",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, define",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "33623286",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: mousse, define",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "28492498",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, leave-in, define",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "28797272",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, leave-in, define",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "29891727",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: product + curl, define curls | Products: leave-in, define",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "33032838",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: product + curl, define curls | Products: diffuser, scrunch, define",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "32791276",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: leave-in, define",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "32289589",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: product + curl, define curls | Products: leave-in, define",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "27020856",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, leave-in, diffuser",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "27931858",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: product + curl, define curls | Products: gel, define",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "27024930",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, mousse, curl cream",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "34886089",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, leave-in, scrunch",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "30432343",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: curl + product, product + curl | Products: gel, mousse, leave-in",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "33761053",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl | Products: mousse, leave-in",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "28987519",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl, define curls | Products: define",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "34467085",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl, define curls | Products: define",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "32133099",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product, product + curl | Products: define",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25639119",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: define curls | Products: gel, leave-in",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "33432430",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product, product + curl | Products: leave-in",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "24624501",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product | Products: gel, diffuser",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "34275141",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl, define curls | Products: define",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "34386847",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product, product + curl | Products: leave-in",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "29609605",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product | Products: curl cream, define",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "24921709",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl | Products: gel, mousse, leave-in",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "30727737",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl, define curls | Products: define",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "35138548",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl, define curls | Products: define",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "25530995",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: product + curl, define curls | Products: define",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "33697999",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product, product + curl | Products: leave-in",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "25831489",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product, product + curl | Products: define",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "25932917",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product | Products: gel, leave-in, diffuser",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "30151432",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: curl + product, product + curl | Products: define",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "30605122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: curl + product | Products: define",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "32839951",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: define curls | Products: gel",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "30744093",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: curl + product | Products: leave-in",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "27295564",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: product + curl | Products: scrunch",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "25712419",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: cgm method, define curls | Products: ",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26860723",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: product + curl | Products: leave-in",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "32570075",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: define curls | Products: leave-in",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "32588185",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: curl + product | Products: mousse",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "25263578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: curl + product | Products: define",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "31142194",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: product + curl | Products: leave-in",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "32369816",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: curl + product | Products: define",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "24896914",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: curl + product | Products: define",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "33717765",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: define curls | Products: leave-in",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "34186467",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: curl + product | Products: gel",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "24848914",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: cgm method | Products: ",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "29275572",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: cgm method | Products: ",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "32097919",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: define curls | Products: ",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "24820813",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: define curls | Products: ",
+      "is_relevant": true,
+      "rank": 63
+    }
+  ]
+}

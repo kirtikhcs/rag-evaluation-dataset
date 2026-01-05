@@ -1,0 +1,908 @@
+{
+  "question": "Blush/bronzer products",
+  "question_id": "Q5",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 923,
+  "top_results": [
+    {
+      "post_id": "35035056",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26220121",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, sheglam | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass, charlotte tilbury | Benefits: cream, shimmer",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: fenty, mac | Benefits: cream, powder, matte",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "34101456",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: glow",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "33342461",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: powder, liquid",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "29353559",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "35677612",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "24381745",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: fenty | Benefits: glow, shimmer",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28084767",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Benefits: cream, powder, matte",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "29208200",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, too faced, charlotte tilbury | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: powder, shimmer",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "28386467",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta, hourglass | Benefits: cream",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "25797022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, rare beauty | Benefits: powder, liquid, glow",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "28542817",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: fenty, mac | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass, charlotte tilbury | Benefits: powder, glow, matte",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, elf, patrick ta | Benefits: powder, glow",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30994122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, too faced, tarte | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "31786639",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, too faced, rare beauty | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "35334596",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: cream, glow, matte",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, benefit, too faced | Benefits: powder, natural, glow",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "25119379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, fenty | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "27445567",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "31362004",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx, colourpop | Benefits: powder, liquid, natural",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milani | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31145488",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: cream, shimmer, pigment",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass, charlotte tilbury | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "31902033",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "26454553",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, mac, nyx | Benefits: powder",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "33193142",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, charlotte tilbury | Benefits: liquid, glow",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "30168472",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass, charlotte tilbury | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "24889744",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: powder",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "28182598",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta, fenty | Benefits: powder",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "28241339",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, patrick ta, mac | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "27303374",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: powder, glow, matte",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "30282342",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: cream, liquid, natural",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "26730322",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milani, mac, nyx | Benefits: powder, liquid, glow",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: powder, glow",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "27034923",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "32026999",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, rare beauty, mac | Benefits: cream, powder",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, too faced, tarte | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, fenty, mac | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "29482178",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: cream, powder, matte",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, mac, nyx | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "30784985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, sheglam | Benefits: natural, glow, matte",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "25934316",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: glow, pigment",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "34247955",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars | Benefits: cream, powder, matte",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milani, elf, nyx | Benefits: powder, matte",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "24822427",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, charlotte tilbury, mac | Benefits: cream, powder, matte",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "34918765",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta, charlotte tilbury, sheglam | Benefits: powder",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "35092636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, benefit, rare beauty | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "29577814",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "24377135",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, mac | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, benefit, too faced | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "26543844",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milani, nyx | Benefits: powder",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "27870173",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: fenty | Benefits: cream",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "26674636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, elf | Benefits: powder",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26543827",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milani, nyx | Benefits: powder",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "26328863",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: cream, glow, shimmer",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "32861128",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, rare beauty, patrick ta | Benefits: powder",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, clinique, nyx | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "25177512",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte | Benefits: natural, glow, shimmer",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "30301683",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, elf, charlotte tilbury | Benefits: natural",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "35211873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, hourglass, charlotte tilbury | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "31735092",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: powder, liquid, natural",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "31475582",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx, sheglam | Benefits: powder, liquid",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: cream, powder, shimmer",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "28820913",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: natural, glow",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "31263519",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, milani, fenty | Benefits: powder, matte",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "29076489",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, elf | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "29076876",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, charlotte tilbury, fenty | Benefits: natural",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "35346118",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, benefit, elf | Benefits: cream, glow",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "25807497",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: cream, glow, matte",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "30991046",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, clinique | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "29888441",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: powder, liquid",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "24545636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milani, elf | Benefits: powder, liquid, matte",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "36085169",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta, hourglass | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, benefit, tarte | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "28519433",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: patrick ta, sheglam | Benefits: powder",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "33523714",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, charlotte tilbury | Benefits: powder",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "32005125",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, hourglass | Benefits: cream, liquid, glow",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, milani, elf | Benefits: cream, powder, liquid",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: powder, liquid, matte",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "27170113",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass, charlotte tilbury | Benefits: powder, glow, matte",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "35159721",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: fenty | Benefits: cream",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milani, mac, nyx | Benefits: powder, liquid, glow",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "32421873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: cream, glow, pigment",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "25630855",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass, charlotte tilbury | Benefits: cream, powder, glow",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac | Benefits: powder, liquid",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "29076106",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, clinique | Benefits: cream, powder, matte",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "29063286",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, patrick ta, mac | Benefits: cream, powder, natural",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

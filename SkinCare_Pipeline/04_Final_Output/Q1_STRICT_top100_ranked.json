@@ -1,0 +1,273 @@
+{
+  "question": "What specific product complaints do people share, including what went wrong and which product caused the issue?",
+  "question_parsed": {
+    "entities": [
+      "A NAMED product or brand (not generic terms like 'serum' or 'cream')",
+      "The product must be the CAUSE of the problem, not just mentioned"
+    ],
+    "context": "EXPLICIT COMPLAINT with personal experience. Must contain: (1) What went WRONG - specific negative outcome (broke out, irritation, redness, didn't work, waste of money, allergic reaction, made it worse, etc.), (2) PERSONAL experience language (I, my, me) - not educational or hypothetical, (3) CAUSAL link between the named product and the negative outcome."
+  },
+  "evaluation_criteria": {
+    "entity_requirement": "A NAMED product or brand that caused the problem (not generic terms)",
+    "context_requirement": "EXPLICIT complaint with personal experience and causal link",
+    "what_counts": "Personal experience describing a negative outcome with a specific product",
+    "what_does_NOT_count": "General warnings, ingredient education, hypothetical concerns, promotional content"
+  },
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_strict_threshold": 13,
+  "top_100": [
+    {
+      "post_id": "26494211",
+      "entity_score": 10,
+      "entity_justification": "Multiple brands named (innisfree, laneige) with clear causal link to complaint.",
+      "context_score": 10,
+      "context_justification": "Multiple explicit complaints (not effective, pilling) in personal experience narrative.",
+      "final_score": 20,
+      "brands_found": [
+        "innisfree",
+        "laneige"
+      ],
+      "complaints_found": [
+        "not effective",
+        "pilling"
+      ],
+      "causal_evidence": "'innisfree' linked to 'not effective'",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "35093035",
+      "entity_score": 10,
+      "entity_justification": "Multiple brands named (medicube, first aid beauty) with clear causal link to complaint.",
+      "context_score": 8,
+      "context_justification": "Clear complaint ('regret/disappointed') with personal experience and causal link.",
+      "final_score": 18,
+      "brands_found": [
+        "medicube",
+        "first aid beauty"
+      ],
+      "complaints_found": [
+        "regret/disappointed"
+      ],
+      "causal_evidence": "'medicube' linked to 'regret/disappointed'",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26721255",
+      "entity_score": 10,
+      "entity_justification": "Multiple brands named (anua, skin1004) with clear causal link to complaint.",
+      "context_score": 8,
+      "context_justification": "Clear complaint ('regret/disappointed') with personal experience and causal link.",
+      "final_score": 18,
+      "brands_found": [
+        "anua",
+        "skin1004"
+      ],
+      "complaints_found": [
+        "regret/disappointed"
+      ],
+      "causal_evidence": "'anua' linked to 'regret/disappointed'",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "24918927",
+      "entity_score": 10,
+      "entity_justification": "Multiple brands named (cerave, simple) with clear causal link to complaint.",
+      "context_score": 8,
+      "context_justification": "Clear complaint ('regret/disappointed') with personal experience and causal link.",
+      "final_score": 18,
+      "brands_found": [
+        "cerave",
+        "simple"
+      ],
+      "complaints_found": [
+        "regret/disappointed"
+      ],
+      "causal_evidence": "'simple' linked to 'regret/disappointed'",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30516420",
+      "entity_score": 8,
+      "entity_justification": "Brand 'cetaphil' explicitly named as cause of the problem.",
+      "context_score": 8,
+      "context_justification": "Clear complaint ('clogged pores') with personal experience and causal link.",
+      "final_score": 16,
+      "brands_found": [
+        "cetaphil"
+      ],
+      "complaints_found": [
+        "clogged pores"
+      ],
+      "causal_evidence": "'cetaphil' linked to 'clogged pores'",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31235451",
+      "entity_score": 8,
+      "entity_justification": "Brand 'anua' explicitly named as cause of the problem.",
+      "context_score": 8,
+      "context_justification": "Clear complaint ('clogged pores') with personal experience and causal link.",
+      "final_score": 16,
+      "brands_found": [
+        "anua"
+      ],
+      "complaints_found": [
+        "clogged pores"
+      ],
+      "causal_evidence": "'anua' linked to 'clogged pores'",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "26076440",
+      "entity_score": 8,
+      "entity_justification": "Brand 'nivea' explicitly named as cause of the problem.",
+      "context_score": 8,
+      "context_justification": "Clear complaint ('pilling') with personal experience and causal link.",
+      "final_score": 16,
+      "brands_found": [
+        "nivea"
+      ],
+      "complaints_found": [
+        "pilling"
+      ],
+      "causal_evidence": "'nivea' linked to 'pilling'",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "33670767",
+      "entity_score": 5,
+      "entity_justification": "Brand 'neutrogena' mentioned with complaint, but causal link not explicit.",
+      "context_score": 6,
+      "context_justification": "Complaint ('waste of money') in personal context but causal link weak.",
+      "final_score": 11,
+      "brands_found": [
+        "neutrogena"
+      ],
+      "complaints_found": [
+        "waste of money"
+      ],
+      "causal_evidence": "",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "29651325",
+      "entity_score": 5,
+      "entity_justification": "Brand 'anua' mentioned with complaint, but causal link not explicit.",
+      "context_score": 6,
+      "context_justification": "Complaint ('clogged pores') in personal context but causal link weak.",
+      "final_score": 11,
+      "brands_found": [
+        "anua"
+      ],
+      "complaints_found": [
+        "clogged pores"
+      ],
+      "causal_evidence": "",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "26026859",
+      "entity_score": 5,
+      "entity_justification": "Brand 'bioderma' mentioned with complaint, but causal link not explicit.",
+      "context_score": 6,
+      "context_justification": "Complaint ('regret/disappointed') in personal context but causal link weak.",
+      "final_score": 11,
+      "brands_found": [
+        "bioderma"
+      ],
+      "complaints_found": [
+        "regret/disappointed",
+        "clogged pores"
+      ],
+      "causal_evidence": "",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25404264",
+      "entity_score": 5,
+      "entity_justification": "Brand 'l'oreal' mentioned with complaint, but causal link not explicit.",
+      "context_score": 6,
+      "context_justification": "Complaint ('regret/disappointed') in personal context but causal link weak.",
+      "final_score": 11,
+      "brands_found": [
+        "l'oreal"
+      ],
+      "complaints_found": [
+        "regret/disappointed"
+      ],
+      "causal_evidence": "",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "34776101",
+      "entity_score": 5,
+      "entity_justification": "Brand 'deconstruct' mentioned with complaint, but causal link not explicit.",
+      "context_score": 6,
+      "context_justification": "Complaint ('too harsh/drying') in personal context but causal link weak.",
+      "final_score": 11,
+      "brands_found": [
+        "deconstruct"
+      ],
+      "complaints_found": [
+        "too harsh/drying"
+      ],
+      "causal_evidence": "",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "32058423",
+      "entity_score": 5,
+      "entity_justification": "Brand 'skin1004' mentioned with complaint, but causal link not explicit.",
+      "context_score": 6,
+      "context_justification": "Complaint ('regret/disappointed') in personal context but causal link weak.",
+      "final_score": 11,
+      "brands_found": [
+        "skin1004"
+      ],
+      "complaints_found": [
+        "regret/disappointed"
+      ],
+      "causal_evidence": "",
+      "is_personal": true,
+      "is_educational": false,
+      "is_relevant": true,
+      "rank": 13
+    }
+  ]
+}

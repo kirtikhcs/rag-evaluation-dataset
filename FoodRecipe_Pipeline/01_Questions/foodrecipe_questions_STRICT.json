@@ -1,0 +1,133 @@
+{
+  "discovery_methodology": {
+    "approach": "Analyzed 2,000 Food & Recipe conversations for EXPLICIT, SCOREABLE patterns",
+    "dataset": "conversations_foodRecipe.json",
+    "criteria_for_inclusion": [
+      "Pattern must have 50+ conversations with EXPLICIT content",
+      "Two evaluators must AGREE whether a conversation answers the question",
+      "Question asks for something DIRECTLY STATED, not implied"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What quick and easy recipes (under 30 minutes) are people sharing with full ingredient lists?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 400,
+      "strict_relevance_criteria": {
+        "entity_required": "Recipe with time mentioned (quick, easy, X minutes) AND ingredients listed",
+        "context_required": "EXPLICIT recipe with cooking time and ingredient list",
+        "what_counts": "Complete quick recipe with time and ingredients",
+        "what_does_NOT_count": "Just mentioning quick meals without recipe"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "What dessert or sweet recipes are people sharing, and what makes them special?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 350,
+      "strict_relevance_criteria": {
+        "entity_required": "Dessert/sweet dish named AND recipe or method",
+        "context_required": "EXPLICIT dessert recipe with ingredients or steps",
+        "what_counts": "Dessert recipe with how to make it",
+        "what_does_NOT_count": "Just showing desserts without recipe"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "What healthy or protein-rich recipes are people recommending for fitness or diet goals?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 250,
+      "strict_relevance_criteria": {
+        "entity_required": "Healthy/protein context AND recipe with ingredients",
+        "context_required": "EXPLICIT health benefit or fitness goal mentioned",
+        "what_counts": "Healthy recipe with stated nutritional benefit",
+        "what_does_NOT_count": "Just mentioning healthy food without recipe"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "What chicken or meat recipes are people sharing with cooking methods and seasonings?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 350,
+      "strict_relevance_criteria": {
+        "entity_required": "Chicken/meat dish AND cooking method or seasonings",
+        "context_required": "EXPLICIT recipe with how to cook the meat",
+        "what_counts": "Meat recipe with method and seasonings",
+        "what_does_NOT_count": "Just showing cooked meat without recipe"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "What breakfast recipes are people sharing for quick morning meals?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 250,
+      "strict_relevance_criteria": {
+        "entity_required": "Breakfast context AND recipe with ingredients",
+        "context_required": "EXPLICIT breakfast recipe",
+        "what_counts": "Morning meal recipe with ingredients",
+        "what_does_NOT_count": "Just showing breakfast without recipe"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "What baking recipes are people sharing with precise measurements and techniques?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 280,
+      "strict_relevance_criteria": {
+        "entity_required": "Baking context AND precise measurements",
+        "context_required": "EXPLICIT baking recipe with quantities",
+        "what_counts": "Baking recipe with cups, grams, or precise measurements",
+        "what_does_NOT_count": "Baked goods without measurements"
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "What pasta or noodle recipes are people sharing with sauce and topping ideas?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 180,
+      "strict_relevance_criteria": {
+        "entity_required": "Pasta/noodles AND sauce or toppings mentioned",
+        "context_required": "EXPLICIT pasta recipe with sauce details",
+        "what_counts": "Pasta recipe with sauce and how to make it",
+        "what_does_NOT_count": "Just showing pasta without recipe"
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "What Indian or desi recipes are people sharing with traditional ingredients and methods?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "Indian dish AND traditional ingredients/spices",
+        "context_required": "EXPLICIT Indian recipe with method",
+        "what_counts": "Indian recipe with spices and cooking steps",
+        "what_does_NOT_count": "Just showing Indian food without recipe"
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "What cooking tips or hacks are people sharing for better results?",
+      "difficulty": "hard",
+      "estimated_relevant_conversations": 150,
+      "strict_relevance_criteria": {
+        "entity_required": "Cooking tip/hack/technique explicitly stated",
+        "context_required": "EXPLICIT tip with explanation of why it works",
+        "what_counts": "Clear cooking tip with method and benefit",
+        "what_does_NOT_count": "General cooking without specific tips"
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "What drink or beverage recipes are people sharing (smoothies, coffee, cocktails)?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "Drink/beverage AND recipe with ingredients",
+        "context_required": "EXPLICIT drink recipe",
+        "what_counts": "Beverage recipe with ingredients and method",
+        "what_does_NOT_count": "Just showing drinks without recipe"
+      }
+    }
+  ]
+}

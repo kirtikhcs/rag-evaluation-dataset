@@ -1,0 +1,908 @@
+{
+  "question": "Quick and easy recipes",
+  "question_id": "Q1",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 1046,
+  "top_results": [
+    {
+      "post_id": "30156594",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26336610",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "24640788",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "28086432",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30167497",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30734745",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "34991911",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "33529038",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "30420288",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "34738072",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "28063621",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26860265",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "27021379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "28655211",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27742268",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "26720302",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "24386803",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "24637590",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "29484830",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "33189824",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26811363",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "29649117",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "25807468",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "26851550",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "29631211",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "31251064",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "27434872",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "32991522",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "34208142",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "30293426",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "27864415",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "32561794",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "28892510",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "24633162",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "30230366",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "30167877",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "30097869",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "28217617",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "28649298",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "26293887",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "26720364",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "30556116",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "27778707",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "24953155",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "27372754",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "36031634",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "36088296",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26859250",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "30578713",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "34883325",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "33984813",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "31008535",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "28528825",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "29960214",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "27873433",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "25036478",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "31267379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "31316722",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "30441488",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "31347788",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "32563026",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "27294259",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25492691",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "26710655",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "34197005",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "31271399",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "28606625",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "32358379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "24445310",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "28501986",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30329729",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "26858204",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "25291247",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "32147886",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "30008300",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "34894901",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "28653698",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "27766269",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "30963338",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "25378551",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "28424082",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "35036342",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "31888767",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "28285450",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "32422720",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "30007000",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "25400771",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "27577014",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "35481739",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "31889363",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "29763688",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "35214502",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "29481444",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "28793500",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "31718078",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "29060159",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "34254472",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "35855599",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "26089358",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "28803761",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Ingredients: True | Steps: True",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

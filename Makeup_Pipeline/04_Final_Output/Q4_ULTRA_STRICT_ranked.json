@@ -1,0 +1,161 @@
+{
+  "question": "Affordable dupes",
+  "question_id": "Q4",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 17,
+  "top_results": [
+    {
+      "post_id": "34419355",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: maybelline, revlon | High-end: mac",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26066634",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: nyx, maybelline | High-end: mac, armani",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "25139389",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: nyx, maybelline | High-end: mac, armani",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "24943363",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: colourpop | High-end: nars",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "31877258",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: elf, maybelline | High-end: chanel, mac",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "35033710",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: elf, revlon | High-end: too faced, tarte",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "36050697",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: elf, nyx | High-end: dior",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "28246949",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: maybelline, essence | High-end: hourglass",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26867149",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: elf, nyx | High-end: charlotte tilbury, mac",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28933677",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: maybelline | High-end: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "30998189",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: elf | High-end: charlotte tilbury, mac",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "33195489",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: milani, covergirl | High-end: hourglass",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "32722447",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Affordable: elf | High-end: mac",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "35329295",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Affordable: nyx, maybelline | High-end: charlotte tilbury, mac",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "29326546",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Affordable: maybelline, loreal | High-end: tarte",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "33348279",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Affordable: elf | High-end: too faced",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "30281749",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Affordable: essence | High-end: nars",
+      "is_relevant": true,
+      "rank": 17
+    }
+  ]
+}

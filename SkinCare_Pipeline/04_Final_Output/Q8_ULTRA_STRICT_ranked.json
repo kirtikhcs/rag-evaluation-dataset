@@ -1,0 +1,909 @@
+{
+  "question": "Complete morning/night skincare routines",
+  "question_id": "Q8",
+  "ultra_strict_criteria": "3+ named products + AM/PM specified + step order indicated",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 112,
+  "top_results": [
+    {
+      "post_id": "30871917",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM routine | 6 products: laneige, the ordinary, medicube, rhode",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "26850219",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 6 products: celimax, mixsoon, purito, skin1004",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "33623252",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "PM routine | 6 products: re'equil, bioderma, cetaphil, cerave",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "27055066",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 5 products: cosrx, klairs, simple, isntree",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "29492068",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 5 products: laneige, beauty of joseon, dove, tatcha",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31259885",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 9 products: clinique, the ordinary, simple, plum",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "28339152",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 5 products: the ordinary, innisfree, celimax, derma co",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "33299598",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 5 products: clinique, drunk elephant, medicube, wow",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "24918927",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM routine | 5 products: simple, mixsoon, thankyou farmer, cerave",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "32357612",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 6 products: beauty of joseon, medicube, dr.althea, tirtir",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25805299",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 5 products: medicube, anua, mixsoon, dr. althea",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "32504866",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM routine | 13 products: the ordinary, dot & key, fixderma, simple",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "30269943",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM/PM routine | 5 products: beauty of joseon, plum, cerave, derma co",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "31243984",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM routine | 5 products: nykaa, bioderma, cerave, la roche-posay",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "32007731",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM routine | 5 products: laneige, anua, paula's choice, tatcha",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "28936999",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM routine | 5 products: anua, numbuzin, dr.althea, skin1004",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "33950360",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "AM routine | 8 products: klairs, uriage, paula's choice, jumiso",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "34536671",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "AM routine | 6 products: medicube, anua, vaseline, rhode",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "34822271",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "AM routine | 6 products: bodywise, nivea, dove, chemist at play",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "35160102",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "AM routine | 5 products: the ordinary, medicube, dr. jart, aveeno",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26822749",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM routine | 4 products: wishcare, chemist at play, minimalist, simple",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "31607060",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: nykaa, bioderma, neutrogena, simple",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "29664638",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM routine | 4 products: cerave, bioderma, simple, minimalist",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "28645094",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: eucerin, cerave, neutrogena, cetaphil",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "35161442",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM routine | 4 products: skinceuticals, la roche-posay, vichy, minimalist",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "31309860",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: beauty of joseon, the ordinary, nykaa, dr. althea",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "28079420",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM routine | 4 products: wishcare, plum, garnier, cetaphil",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "27028126",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM routine | 4 products: tatcha, laneige, cetaphil, paula's choice",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "24484721",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: anua, nykaa, eucerin, cetaphil",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "24911706",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: derma co, hyphen, cosrx, beauty of joseon",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "29846368",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "AM routine | 5 products: the ordinary, biotique, wow, mamaearth",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "31243978",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: laneige, the ordinary, simple, dot & key",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "32855163",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 9 products: beauty of joseon, medicube, some by mi, anua",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "34205597",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM routine | 4 products: clinique, numbuzin, tirtir, skin1004",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "27670567",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: beauty of joseon, the ordinary, laneige, cerave",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "31883387",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "AM/PM routine | 4 products: jumiso, skin 1004, garnier, kiehl",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "32857651",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: torriden, simple, round lab",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26150302",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: cerave, neutrogena, cetaphil",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "34879807",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: dr. jart, cerave, avene",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "31874630",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: anua, glow recipe, the inkey list",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "35093071",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: purito, simple, cetaphil",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "32481295",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: the ordinary, cerave, innisfree",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "29762757",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: vaseline, pond, nivea",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "35216430",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: anua, beauty of joseon, purito",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "32601391",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: dot & key, fixderma, cetaphil",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "31537450",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: olay, cerave, neutrogena",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "31931491",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: wishcare, nykaa, skin1004",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "32526510",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: vichy, neutrogena, skinceuticals",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "29415931",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: round lab, dr. althea, skin1004",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "24949219",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "PM routine | 3 products: clinique, wishcare, garnier",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "33625035",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: la roche-posay, neutrogena, kiehl",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "25205904",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: beauty of joseon, anua, cosrx",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "32015256",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: clinique, rhode, paula's choice",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "32128822",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "AM routine | 4 products: tatcha, cosrx, the ordinary, the inkey list",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "32254441",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: anua, cosrx, medicube",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "33635004",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 4 products: nykaa, bioderma, neutrogena, simple",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "33720459",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "AM routine | 4 products: round lab, purito, cosrx, skin1004",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "33190833",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: anua, simple, skin1004",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "27789070",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: skinceuticals, cerave, eucerin",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "32526486",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: la roche-posay, neutrogena, cetaphil",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "35343351",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: anua, purito, medicube",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "31276220",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: paula's choice, medicube, kiehl",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "35495393",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: the inkey list, the ordinary, numbuzin",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "32276010",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: dot & key, plum, cetaphil",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "27759449",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "AM routine | 4 products: la roche-posay, cosrx, the ordinary, skin1004",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "35132637",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: tatcha, laneige, torriden",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "32150686",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM/PM routine | 3 products: tatcha, garnier, kiehl",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "32581182",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: purito, cosrx, medicube",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "33623673",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "AM routine | 3 products: anua, dr. althea, simple",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "35164489",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 3 products: skinceuticals, cerave, cetaphil",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30559431",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 6 products: nivea, simple, plum, cetaphil",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "26760289",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 3 products: plum, nykaa, minimalist",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "32526488",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 4 products: aveeno, la roche-posay, neutrogena, eucerin",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "36206686",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 4 products: anua, mixsoon, axis-y, skin1004",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "36187879",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: clinique, celimax, la roche-posay",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "29888808",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 4 products: olay, la roche-posay, neutrogena, eucerin",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "30258134",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 6 products: nivea, simple, plum, cetaphil",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "24636685",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: cosrx, anua, cerave",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "28645077",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: anua, the ordinary, cetaphil",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "26751052",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 6 products: beauty of joseon, the ordinary, celimax, cetaphil",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "26152436",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: drunk elephant, aminu, beauty of joseon",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "32402234",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: vaseline, pond, nivea",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "24588036",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: bodywise, nykaa, simple",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "34198882",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: tatcha, rhode, innisfree",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "34456523",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 5 products: nivea, dove, chemist at play, cerave",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "31881008",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: round lab, anua, skin1004",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "33299627",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 3 products: wow, innisfree, sulwhasoo",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "33394028",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 6 products: beauty of joseon, cosrx, medicube, skin 1004",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "26275793",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 5 products: cosrx, cetaphil, cerave, torriden",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "36051718",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "AM routine | 3 products: beauty of joseon, nykaa, skin1004",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "24477535",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "PM routine | 7 products: the ordinary, vichy, cosrx, avene",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "28072660",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 4 products: round lab, medicube, tirtir, kiehl",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "35555359",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 4 products: anua, numbuzin, medicube, isntree",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "35096198",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 6 products: medicube, paula's choice, skin1004, round lab",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "33428077",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 7 products: beauty of joseon, cosrx, medicube, tirtir",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28416172",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 4 products: celimax, anua, medicube, round lab",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "28536837",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 5 products: mixsoon, tirtir, tatcha, rhode",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "32291311",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 4 products: beauty of joseon, anua, cosrx, skin 1004",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "25553879",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM routine | 4 products: la roche-posay, cerave, eucerin, cetaphil",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "30780302",
+      "entity_score": 8,
+      "context_score": 6,
+      "final_score": 14,
+      "key_evidence": "AM/PM routine | 8 products: innisfree, avene, dot & key, uriage",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

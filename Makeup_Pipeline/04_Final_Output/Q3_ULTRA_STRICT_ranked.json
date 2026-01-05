@@ -1,0 +1,908 @@
+{
+  "question": "Eyeshadow palettes",
+  "question_id": "Q3",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 207,
+  "top_results": [
+    {
+      "post_id": "35035056",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, recommendation + palette | Brands: dior",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "31120870",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: colourpop",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28803384",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25296692",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "25075220",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: colourpop",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "35215838",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: too faced, huda",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "31886685",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "27154581",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "34553615",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: colourpop, anastasia",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "25526970",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: natasha denona, huda",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "32222709",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: morphe, colourpop",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26725614",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "25429726",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "27155357",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "28800848",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: morphe, natasha denona",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "24835542",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "35689329",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: pat mcgrath",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "32018499",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: too faced, colourpop",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30432799",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: natasha denona",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "29349174",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, brand + palette | Brands: urban decay",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "32049842",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: palette + look, recommendation + palette | Brands: morphe, colourpop",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "32222712",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + palette, recommendation + palette | Brands: morphe, colourpop",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "26220121",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: flower knows",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: pat mcgrath, nars",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "35023595",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: flower knows",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: urban decay, too faced",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: too faced, nars",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "31070874",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: flower knows",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31902033",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe, colourpop",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: urban decay, too faced",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "35210138",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: urban decay",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: too faced, pat mcgrath",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26543844",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26543827",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "28110327",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "32170538",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "33586329",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: natasha denona, pat mcgrath",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "25522819",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "29076106",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: morphe",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26164435",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "29610851",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: mac",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26066634",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: colourpop, huda",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "26744939",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: huda, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "27143923",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: anastasia",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "35948540",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: mac",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "34729232",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "25139389",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: colourpop, huda",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "25967814",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: huda, dior",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30729979",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "31378395",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "28378044",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: dior",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "36084888",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: too faced, morphe",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "26133347",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: too faced, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "30598026",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "29375938",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: huda, nars",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "34385467",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: morphe, pat mcgrath",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "31711603",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda, mac",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "26467083",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: dior",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "28101888",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "32903282",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "34536881",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: too faced",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "31279937",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe, colourpop",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29482338",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: too faced, huda",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "29912910",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "30616106",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "31141406",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "24499845",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: nars",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "35348068",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: anastasia",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "31149919",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: nars, anastasia",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "29342121",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: urban decay, huda",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "35141426",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: charlotte tilbury, dior",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "27591056",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: urban decay, natasha denona",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "35222043",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "26867149",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: nars, mac",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "31146905",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "29345413",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "27608818",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "35003440",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "33898559",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: mac",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "29357984",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "28785131",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: huda",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "31260102",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: colourpop, mac",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "29855435",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: morphe, huda",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "28803275",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: flower knows",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "26333769",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: morphe",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "35977647",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: morphe, colourpop",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28794836",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + palette | Brands: mac",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "31583699",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: too faced, colourpop",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "34765726",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: too faced, colourpop",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "32277958",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: palette + look | Brands: too faced, huda",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "30878166",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + palette | Brands: colourpop, anastasia",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

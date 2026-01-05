@@ -1,0 +1,908 @@
+{
+  "question": "Mascara products",
+  "question_id": "Q7",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 520,
+  "top_results": [
+    {
+      "post_id": "35035056",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, dior | Benefits: volume, dramatic, natural",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "34838122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, benefit | Benefits: volume, length, lift",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior, charlotte tilbury, mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "35677612",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: volume, waterproof, natural",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "28084767",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior, charlotte tilbury | Benefits: curl",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "29208200",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, too faced, charlotte tilbury | Benefits: curl",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass, milk | Benefits: ",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: lift",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28386467",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass | Benefits: waterproof",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25797022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, rare beauty | Benefits: ",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, too faced, tarte | Benefits: natural",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "27445567",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, milk | Benefits: lift",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "31362004",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: natural",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, essence | Benefits: waterproof",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "35163317",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass | Benefits: volume, length, curl",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, charlotte tilbury, hourglass | Benefits: curl, waterproof, natural",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "26454553",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, mac | Benefits: curl",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "24889744",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: waterproof",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: dramatic, fluffy",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "27303374",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: lift, waterproof",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "30282342",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: volume, length, natural",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: essence | Benefits: ",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, dior, mac | Benefits: lift",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, covergirl | Benefits: lift",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, too faced, tarte | Benefits: fluffy",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, elf, mac | Benefits: length, lift, natural",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "29482178",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: ",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, mac, milk | Benefits: length",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "34247955",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: lancome, nars | Benefits: waterproof",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, elf | Benefits: lift",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "24822427",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, benefit, charlotte tilbury | Benefits: ",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "25660838",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal | Benefits: ",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "34918765",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, charlotte tilbury | Benefits: waterproof",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "35092636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, nars, hourglass | Benefits: curl",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "29577814",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: waterproof",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, covergirl | Benefits: lift, waterproof",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "24377135",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, elf | Benefits: natural",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "31482856",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, lancome | Benefits: lift",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, too faced, dior | Benefits: natural",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: curl, lift, waterproof",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "32861128",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, hourglass, rare beauty | Benefits: lift",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "35211873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf, dior | Benefits: curl, fluffy",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "31735092",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, milk | Benefits: lift, natural",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "31263519",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: covergirl, lancome, mac | Benefits: waterproof",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "29076876",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, nars | Benefits: curl, natural",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "35346118",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, benefit, elf | Benefits: lift",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "25807497",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "30991046",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, mac | Benefits: lift, natural",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: lancome, nars | Benefits: waterproof, natural",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "24545636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, covergirl, dior | Benefits: waterproof, dramatic",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "25176937",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: ",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, tarte, charlotte tilbury | Benefits: waterproof, natural",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, mac, nars | Benefits: ",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, elf | Benefits: ",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30881261",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, benefit | Benefits: lift",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "33753553",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milk | Benefits: lift",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, dior, mac | Benefits: lift",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "32475375",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milk | Benefits: curl",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "25630855",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, nars, milk | Benefits: lift",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, nars, hourglass | Benefits: curl",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "29076106",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, elf | Benefits: ",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "29063286",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, benefit, mac | Benefits: curl, lift, waterproof",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "31408043",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: lancome, dior | Benefits: natural, fluffy",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "27772518",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior, charlotte tilbury | Benefits: ",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "32926934",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte, lancome, mac | Benefits: curl",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "25296692",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, benefit, mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "35879755",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior, nars | Benefits: ",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "35500686",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal | Benefits: lift",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "30988379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury | Benefits: ",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "26877464",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, mac, nars | Benefits: natural",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "25300010",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: dramatic",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "26384240",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal, elf, mac | Benefits: volume, natural",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "25526993",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: rare beauty | Benefits: lift",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "33025580",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: rare beauty | Benefits: ",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "27032220",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, dior, thrive | Benefits: curl, lift",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "29610851",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf, mac | Benefits: curl",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "25178466",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: loreal | Benefits: volume, clump, waterproof",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "30612534",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: milk | Benefits: curl, natural",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "26066634",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, benefit | Benefits: volume, length, lift",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "25650684",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, lancome, mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "29207890",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: lift, natural",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "25299970",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: dramatic",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "31220919",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, elf | Benefits: ",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "32019538",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: natural",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "35163663",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, dior | Benefits: curl",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "35948540",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, thrive | Benefits: lift",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "34729232",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, essence | Benefits: natural",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "30760795",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: ",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "32573479",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass, milk | Benefits: curl, lift, natural",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "29355203",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: dior, rare beauty | Benefits: natural",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "24938635",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte, dior, charlotte tilbury | Benefits: natural",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25139389",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, loreal, benefit | Benefits: volume, length, lift",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "33157578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit, mac, hourglass | Benefits: ",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "34744313",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: benefit | Benefits: natural",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30729979",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte, essence, dior | Benefits: natural",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "35678440",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: essence, covergirl | Benefits: curl, natural",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "31378395",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, dior, mac | Benefits: lift",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

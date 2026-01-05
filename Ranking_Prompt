@@ -1,0 +1,43 @@
+TASK: Force-rank these conversations for answering the given research question. No ties.
+
+---
+
+RESEARCH QUESTION:
+"{question}"
+
+---
+
+CONVERSATIONS TO RANK:
+All scored {score} out of 5. Determine the order within this group.
+
+{conversations_array}
+
+---
+
+RANKING CRITERIA (in order):
+
+1. Completeness — addresses more of what the question asks
+2. Specificity — concrete details over vague statements
+3. Directness — explicit over implied
+4. Depth — rich context over surface mentions
+
+---
+
+OUTPUT (valid JSON only):
+
+{
+  "ranked": [
+    {
+      "id": "...",
+      "rank": 1,
+      "why_relevant": "<from relevance_scoring for id>"
+      "relevance_score": "<from relevance_scoring for id>"
+    },
+    {
+      "id": "...",
+      "rank": 2,
+      "why_relevant": "<from relevance_scoring for id>"
+      "relevance_score": "<from relevance_scoring for id>"
+    }
+  ]
+}

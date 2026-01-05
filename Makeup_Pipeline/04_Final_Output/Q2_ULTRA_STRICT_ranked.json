@@ -1,0 +1,908 @@
+{
+  "question": "Lipstick/lips with benefits",
+  "question_id": "Q2",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 449,
+  "top_results": [
+    {
+      "post_id": "34419355",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: mac, maybelline",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: charlotte tilbury, too faced",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "35215914",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31291125",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "35159721",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: fenty",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "30998187",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: nyx",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26701958",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: loreal",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "32092635",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: huda",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "31220919",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "34203558",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: loreal",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "29075905",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: huda",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "30460156",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "34937980",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: mac",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "25291358",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: maybelline, loreal",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "25808336",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: fenty",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "34737794",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: mac, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31314587",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "25864973",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: nyx",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "33867064",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "34090808",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "30860777",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "33880006",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "32012611",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "30611168",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "33339908",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: nars",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "32656607",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: rare beauty",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "25287852",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "28072639",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: charlotte tilbury, dior",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33515871",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "28360026",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: fenty, nyx",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "26456152",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: nyx, elf",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "33874075",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "28063044",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "30443284",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "27662351",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: mac",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "35347041",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, brand + lip | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "32722447",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: mac, elf",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "30440123",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: huda",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "25819109",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "33861116",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: mac",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "27832543",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: nyx, elf",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "30989987",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: revlon, elf",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "26934477",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: elf",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "25413873",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: brand + lip, recommendation + lip | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "32427734",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: lip + benefit, recommendation + lip | Brands: maybelline",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "35035056",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: dior",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26337624",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "24381745",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: fenty",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "28084767",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: charlotte tilbury, dior",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "25797022",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: rare beauty, huda",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "32263221",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: dior",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "30994122",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "31145488",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + lip | Brands: nyx",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "35004981",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nyx",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "31902033",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "30168472",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: fenty, maybelline",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "27303374",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nyx, maybelline",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "30282342",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: mac",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + lip | Brands: patrick ta",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, dior",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nyx, maybelline",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "27034923",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: charlotte tilbury",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, fenty",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "35841102",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, nyx",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "24883269",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29209594",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "24822427",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29577814",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "30440941",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, dior",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nyx, maybelline",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "34549701",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: rom&nd",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "26328863",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "29766970",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, dior",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "32861128",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: fenty, rare beauty",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "34729317",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: revlon",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, huda",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "31263519",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "29076876",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "33586329",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "27298596",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: fenty",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "28084905",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + lip | Brands: dior",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: nars, charlotte tilbury",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "24198327",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "24376105",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: fenty",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "33523714",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: recommendation + lip | Brands: charlotte tilbury, maybelline",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "30167148",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: charlotte tilbury, patrick ta",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, dior",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, nars",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "24972944",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: fenty",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "29063286",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: mac, nyx",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "35695151",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: lip + benefit | Brands: elf",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "27772518",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: brand + lip | Brands: charlotte tilbury, dior",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

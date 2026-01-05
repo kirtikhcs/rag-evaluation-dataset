@@ -1,0 +1,908 @@
+{
+  "question": "Drink/beverage recipes",
+  "question_id": "Q10",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 511,
+  "top_results": [
+    {
+      "post_id": "28086432",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, coffee",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30734745",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, shake",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "34208142",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, matcha",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25672742",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, shake",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30160354",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, coffee",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29354913",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "28649298",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, tea",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "34746000",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, latte",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "30556116",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "31161348",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: chai, tea",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "36031634",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "25350745",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, tea",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "35003334",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, matcha",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "32563026",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27781331",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, tea",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "26403068",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, latte",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "27635536",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, milkshake",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "31204747",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, tea",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "33485591",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: matcha, tea",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "29060159",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "31998941",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, tea",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "29626681",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "27337773",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "30157621",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, tea",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "34554585",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, tea",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "25176837",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, matcha",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "34185763",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: matcha, tea",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "25178691",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, latte",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "34390124",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, juice",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "32556483",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, matcha",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "24842380",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "30106006",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, shake",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "27730621",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, cocktail",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "33168229",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, coffee",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "24956331",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, tea",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "27825815",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, coffee",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "24640523",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, shake",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "28494742",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, coffee",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "35209113",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, tea",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "26326848",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, coffee",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "29204082",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "27429733",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, tea",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "34990031",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, latte",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "31570310",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, tea",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28357161",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, latte",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "35481600",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, tea",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "33334650",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, tea",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "34189248",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, latte",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "30639947",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "26583730",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, milkshake",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "25723413",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, shake",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "33210196",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, shake",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "28199810",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "32420859",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, shake",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "28199802",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, tea",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "33334685",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, shake",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "29034219",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, latte",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "33889651",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, latte",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "27601878",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, shake",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "35404419",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, shake",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "35691267",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, coffee",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "35034900",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, coffee",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "26805820",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: cocktail, tea",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "30010920",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26044594",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: matcha, tea",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "30864853",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "29880234",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "26747441",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "29988711",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, shake",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "26712676",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30967931",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, latte",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29083001",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, cocktail",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "32283609",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "31563775",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "28446302",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, tea",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "25370897",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, tea",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "28741950",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, cocktail",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "35124185",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "36022484",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, tea",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "26424291",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, shake",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "26879944",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "25131723",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: chai, tea",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "24646173",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: latte, matcha",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "33903805",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, shake",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "25103009",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "32553793",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, milkshake",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "30664975",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, tea",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "26639826",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: shake, milkshake",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "25300571",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "27491964",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "30372162",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, chai",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "30980384",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "29313712",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, shake",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "28049789",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: smoothie, tea",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28797329",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "31886436",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, matcha",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "35863580",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, lemonade",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30613353",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, coffee",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "36179848",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: coffee, tea",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "25186734",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Drinks: juice, tea",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

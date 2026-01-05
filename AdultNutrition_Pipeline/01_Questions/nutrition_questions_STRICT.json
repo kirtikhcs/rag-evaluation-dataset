@@ -1,0 +1,134 @@
+{
+  "discovery_methodology": {
+    "approach": "Analyzed 2,000 Adult Nutrition conversations for EXPLICIT, SCOREABLE patterns",
+    "dataset": "conversations_adultNutrition.json",
+    "criteria_for_inclusion": [
+      "Pattern must have 50+ conversations with EXPLICIT content",
+      "Two evaluators must AGREE whether a conversation answers the question",
+      "Question asks for something DIRECTLY STATED, not implied",
+      "Each question has specific ENTITY and CONTEXT requirements"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What specific gut health issues are people discussing, and what foods or supplements do they recommend for each?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 400,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED gut issue (bloating, leaky gut, SIBO, IBS, acid reflux, constipation) AND a specific food/supplement",
+        "context_required": "EXPLICIT recommendation linking the food/supplement to the gut issue",
+        "what_counts": "Clear gut issue + specific remedy recommendation",
+        "what_does_NOT_count": "General gut health tips without specific issues, just mentioning probiotics without context"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "What protein sources or supplements are people recommending for specific goals (muscle building, weight loss, general health)?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 350,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED protein source (whey, plant protein, eggs, chicken, paneer, lentils) AND a specific goal",
+        "context_required": "EXPLICIT link between protein and goal (for muscle, for weight loss, for energy)",
+        "what_counts": "Protein recommendation with clear purpose/goal stated",
+        "what_does_NOT_count": "Just mentioning protein without goal, generic 'eat more protein' advice"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "What vitamin or mineral deficiency symptoms are people describing, and what supplements do they recommend?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED vitamin/mineral (B12, D3, iron, zinc, magnesium) AND deficiency symptoms OR supplement recommendation",
+        "context_required": "EXPLICIT connection between deficiency/symptoms and supplement",
+        "what_counts": "Deficiency symptoms described + supplement solution, or supplement with stated benefits",
+        "what_does_NOT_count": "Just listing vitamins, generic supplement advice"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "What foods or dietary changes do people recommend for managing blood sugar or diabetes?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 150,
+      "strict_relevance_criteria": {
+        "entity_required": "Blood sugar/diabetes/insulin context AND specific food or dietary recommendation",
+        "context_required": "EXPLICIT recommendation for blood sugar management",
+        "what_counts": "Foods to eat/avoid for blood sugar, dietary patterns for diabetes",
+        "what_does_NOT_count": "Mentioning diabetes without food recommendations, general health tips"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "What anti-inflammatory foods or supplements are people recommending, and for what conditions?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 180,
+      "strict_relevance_criteria": {
+        "entity_required": "Anti-inflammatory context AND specific food/supplement named",
+        "context_required": "EXPLICIT anti-inflammatory benefit or condition being addressed (joint pain, arthritis, general inflammation)",
+        "what_counts": "Food/supplement with clear anti-inflammatory purpose",
+        "what_does_NOT_count": "Mentioning inflammation without recommendations"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "What complete meal plans or 'what I eat in a day' routines are people sharing with specific foods?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 300,
+      "strict_relevance_criteria": {
+        "entity_required": "Multiple meals mentioned (breakfast, lunch, dinner) with specific foods",
+        "context_required": "EXPLICIT meal structure - full day or multiple meals with named foods",
+        "what_counts": "Complete meal plan with specific foods for each meal",
+        "what_does_NOT_count": "Single meal mentions, generic meal advice without specific foods"
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "What foods or supplements do people recommend for hormonal balance (thyroid, PCOS, menopause, testosterone)?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 150,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific hormone/condition (thyroid, PCOS, menopause, testosterone, cortisol) AND food/supplement",
+        "context_required": "EXPLICIT recommendation for hormonal health",
+        "what_counts": "Food/supplement linked to specific hormonal condition",
+        "what_does_NOT_count": "General hormone mentions, vague 'balance hormones' without specifics"
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "What foods or habits do people recommend for better energy levels and reducing fatigue?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 250,
+      "strict_relevance_criteria": {
+        "entity_required": "Energy/fatigue context AND specific food, supplement, or habit",
+        "context_required": "EXPLICIT energy benefit stated",
+        "what_counts": "Foods/supplements/habits with clear energy-boosting purpose",
+        "what_does_NOT_count": "Mentioning energy without specific recommendations"
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "What nutrition myths are people debunking, and what is the truth they're sharing?",
+      "difficulty": "hard",
+      "estimated_relevant_conversations": 100,
+      "strict_relevance_criteria": {
+        "entity_required": "A specific myth/misconception being addressed",
+        "context_required": "EXPLICIT myth-busting - stating what's wrong AND what's correct",
+        "what_counts": "Clear myth identified + correction/truth provided",
+        "what_does_NOT_count": "General education without myth framing, opinions without evidence"
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "What foods do people recommend eating or avoiding for better sleep quality?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 120,
+      "strict_relevance_criteria": {
+        "entity_required": "Sleep context AND specific food/supplement/habit",
+        "context_required": "EXPLICIT sleep benefit or sleep-disrupting effect",
+        "what_counts": "Foods to eat/avoid for sleep with clear reasoning",
+        "what_does_NOT_count": "Mentioning sleep without food recommendations"
+      }
+    }
+  ]
+}

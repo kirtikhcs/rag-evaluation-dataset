@@ -1,0 +1,18 @@
+{
+  "question": "Before/after transformations with timeline + products",
+  "question_id": "Q3",
+  "ultra_strict_criteria": "EXPLICIT timeline (X days/weeks/months) + transformation language + named products credited for results",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 1,
+  "top_results": [
+    {
+      "post_id": "24893282",
+      "entity_score": 5,
+      "context_score": 10,
+      "final_score": 15,
+      "key_evidence": "Timeline: 3 weeks | Products: simple",
+      "is_relevant": true,
+      "rank": 1
+    }
+  ]
+}

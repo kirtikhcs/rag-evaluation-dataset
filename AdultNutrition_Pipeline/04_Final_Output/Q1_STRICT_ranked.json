@@ -1,0 +1,908 @@
+{
+  "question": "Gut health issues + food/supplement recommendations",
+  "question_id": "Q1",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 777,
+  "top_results": [
+    {
+      "post_id": "25035894",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health | Remedies: probiotic, prebiotic, fermented",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "24663618",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: leaky gut, sibo | Remedies: probiotic, prebiotic, ginger",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "35128235",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: fiber, collagen",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26716871",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, digestion | Remedies: fiber, digestive enzyme",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "33183486",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, apple cider vinegar",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "33092026",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "24367393",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, curd",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "24367382",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: curd, fiber",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "35092335",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gas | Remedies: prebiotic, yogurt, fiber",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "32562250",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "33219060",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "25413328",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "25235435",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "26025439",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, digestion | Remedies: probiotic, prebiotic",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "31122137",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health | Remedies: probiotic, prebiotic, fermented",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "25296645",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "33867669",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, digestion | Remedies: yogurt, collagen",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "30301512",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: prebiotic, turmeric",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "35985054",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "29890139",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, indigestion | Remedies: probiotic, prebiotic, fermented",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "30028587",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, fiber",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "25104385",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, ibs | Remedies: fiber, turmeric",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "28483423",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, digestion | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "29401539",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: probiotic, prebiotic, fermented",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "26390170",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: probiotic, prebiotic, curd",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "25184442",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: fermented, curd",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "24889868",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, ibs | Remedies: fiber, turmeric",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "29396224",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: probiotic, curd, fiber",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "25266800",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, ibs | Remedies: fiber, turmeric",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "24828308",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: constipation, digestion | Remedies: yogurt, collagen",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "28622130",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gas | Remedies: probiotic",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "30596415",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: fiber, psyllium",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "33716725",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: constipation, microbiome | Remedies: probiotic, fiber",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "29040367",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health | Remedies: probiotic, fermented, yogurt",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "27501497",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: probiotic, prebiotic, fermented",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "26583272",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "29483443",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, microbiome | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "31948263",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gas | Remedies: apple cider vinegar",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "28410013",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: probiotic, prebiotic, curd",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "29989419",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, microbiome | Remedies: probiotic, fiber",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "26909298",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, yogurt, fiber",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "27854481",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "33885980",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: collagen",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "26706105",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: probiotic, ginger, turmeric",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "25406579",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: curd, ginger",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "33380382",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "26919836",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: psyllium, ginger, turmeric",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "30935766",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, fermented, collagen",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "28078189",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, indigestion | Remedies: probiotic",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "31467016",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: probiotic, fiber, collagen",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "25851470",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: fermented, yogurt, kefir",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "29521238",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "26338047",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, prebiotic",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "29991292",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: constipation, gut health | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "26429173",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "24938954",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, gut bacteria | Remedies: probiotic, fiber, apple cider vinegar",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "30564373",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health | Remedies: collagen, bone broth, ginger",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "25024143",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: fiber, psyllium",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "29233359",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: constipation, diarrhea | Remedies: probiotic, yogurt, curd",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "32235118",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, digestive enzyme",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "27429009",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "34042103",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, digestion | Remedies: probiotic, prebiotic",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25402513",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: constipation, gut health | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "32717112",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "26222904",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: fiber, collagen",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "27910558",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: digestion | Remedies: fiber, ginger, turmeric",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "31873190",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: leaky gut, gut health | Remedies: fermented, kefir, kimchi",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "24827603",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: probiotic, digestive enzyme",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "30235752",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, leaky gut | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25482607",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: fiber, collagen",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "26836981",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: probiotic",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "31873142",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: leaky gut, gut health | Remedies: prebiotic",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "27779646",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: ibs, constipation | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "24830732",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, curd",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "25405319",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "27869471",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: yogurt, fiber",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "28235530",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "28554809",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: yogurt, curd, turmeric",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "25947350",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gas | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "28700214",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "31122623",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: leaky gut, gut health | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "27729857",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, ibs | Remedies: prebiotic, yogurt, collagen",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "33034467",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: collagen",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "35280036",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, digestion | Remedies: probiotic, yogurt, fiber",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "27223716",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, yogurt",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "27775673",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: constipation, gut health | Remedies: fiber, digestive enzyme",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "25612877",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: digestion, microbiome | Remedies: probiotic, prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "25781406",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, microbiome | Remedies: probiotic, fermented, yogurt",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "30992489",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gas | Remedies: probiotic",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "26418706",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: digestion, microbiome | Remedies: probiotic, yogurt, collagen",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "31565445",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: prebiotic, fiber",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "25544683",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, sibo | Remedies: probiotic, fiber",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "34691066",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, microbiome | Remedies: kimchi, fiber",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "25926989",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, constipation | Remedies: probiotic, kefir, kimchi",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "29581532",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, digestion | Remedies: probiotic, prebiotic, collagen",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "35781014",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health | Remedies: fermented, fiber, ginger",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "33576760",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: gut health, digestion | Remedies: probiotic, collagen",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "30036423",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: fiber",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "28890892",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gas | Remedies: digestive enzyme",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "34034747",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Issues: bloating, gut health | Remedies: probiotic, fermented, yogurt",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

@@ -1,0 +1,2219 @@
+{
+  "question": "What skincare products are people calling their 'holy grail' or 'must-have', and what specific results did they achieve?",
+  "question_parsed": {
+    "entities": [
+      "A NAMED product or brand (specific product name, not just brand)",
+      "Must be explicitly labeled as 'holy grail', 'must-have', 'game changer', '10/10', 'obsessed', 'life saver', etc."
+    ],
+    "context": "STRONG ENDORSEMENT + SPECIFIC RESULTS. Must contain: (1) Holy grail/must-have language explicitly tied to a product, (2) SPECIFIC results achieved (what the product DID - cleared acne, reduced dark spots, hydrated, brightened, etc.), (3) Personal experience language. NOT just listing products or generic 'love it' without results."
+  },
+  "evaluation_criteria": {
+    "entity_requirement": "A NAMED product explicitly called holy grail, must-have, game changer, etc.",
+    "context_requirement": "SPECIFIC results achieved (cleared acne, reduced spots, brightened, etc.) + personal experience",
+    "what_counts": "Strong personal recommendation with specific product name AND stated outcome",
+    "what_does_NOT_count": "Generic praise without results, just listing products, sponsored without personal experience"
+  },
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 119,
+  "top_100": [
+    {
+      "post_id": "24918927",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (cerave, simple, mixsoon) explicitly called holy grail.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (smooth skin, glass skin/radiant) from personal experience.",
+      "final_score": 20,
+      "hg_language": [
+        "holy grail"
+      ],
+      "products_found": [
+        "cerave cream",
+        "simple",
+        "mixsoon serum",
+        "dr althea",
+        "thankyou farmer sunscreen"
+      ],
+      "results_found": [
+        "smooth skin",
+        "glass skin/radiant",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "34889868",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (simple, bodywise) explicitly called must-have.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (smooth skin, saw results) from personal experience.",
+      "final_score": 20,
+      "hg_language": [
+        "must-have",
+        "absolute favorite"
+      ],
+      "products_found": [
+        "simple",
+        "bodywise wash"
+      ],
+      "results_found": [
+        "smooth skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "30780302",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (dot & key, skin1004, innisfree) explicitly called game changer.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (glass skin/radiant, saw results) from personal experience.",
+      "final_score": 20,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "dot & key gel",
+        "skin1004 pads",
+        "innisfree pads",
+        "dr. althea mask"
+      ],
+      "results_found": [
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "25655551",
+      "entity_score": 8,
+      "entity_justification": "Product 'deconstruct' explicitly called game changer.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, healed/repaired) from personal experience.",
+      "final_score": 18,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "deconstruct moisturizer"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "27641139",
+      "entity_score": 8,
+      "entity_justification": "Product 'mamaearth' explicitly called 10/10.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, saw results) from personal experience.",
+      "final_score": 18,
+      "hg_language": [
+        "10/10",
+        "obsessed with"
+      ],
+      "products_found": [
+        "mamaearth moisturizer"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "27111242",
+      "entity_score": 8,
+      "entity_justification": "Product 'kiehls' explicitly called holy grail.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (cleared acne, healed/repaired) from personal experience.",
+      "final_score": 18,
+      "hg_language": [
+        "holy grail"
+      ],
+      "products_found": [
+        "kiehls sunscreen"
+      ],
+      "results_found": [
+        "cleared acne",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "31277612",
+      "entity_score": 8,
+      "entity_justification": "Product 'lakme' explicitly called game changer.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, plump/firm skin) from personal experience.",
+      "final_score": 18,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "lakme moisturizer"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "plump/firm skin",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "35102378",
+      "entity_score": 8,
+      "entity_justification": "Product 'medicube' explicitly called holy grail.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 16,
+      "hg_language": [
+        "holy grail"
+      ],
+      "products_found": [
+        "medicube serum"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "27641136",
+      "entity_score": 8,
+      "entity_justification": "Product 'celimax' explicitly called game changer.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 16,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "celimax cream"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "26708802",
+      "entity_score": 8,
+      "entity_justification": "Product 'dove' explicitly called game changer.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 16,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "dove wash"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25617290",
+      "entity_score": 8,
+      "entity_justification": "Product 'pond' explicitly called must-have.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 16,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "pond lotion"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "29800198",
+      "entity_score": 8,
+      "entity_justification": "Product 'cerave' explicitly called must-have.",
+      "context_score": 8,
+      "context_justification": "Specific result ('healed/repaired') with personal experience.",
+      "final_score": 16,
+      "hg_language": [
+        "must-have",
+        "staple/essential"
+      ],
+      "products_found": [
+        "cerave cream"
+      ],
+      "results_found": [
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "30733752",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (anua, skin1004, purito) explicitly called 10/10.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('evened skin tone') but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "anua serum",
+        "skin1004",
+        "purito serum",
+        "axis-y serum"
+      ],
+      "results_found": [
+        "evened skin tone",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "32504866",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (cerave, the ordinary, neutrogena) explicitly called must-have.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('cleared acne') but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "cerave cleanser",
+        "the ordinary",
+        "neutrogena sunscreen",
+        "cetaphil cleanser",
+        "nykaa",
+        "plum serum",
+        "dot & key sunscreen",
+        "fixderma sunscreen",
+        "deconstruct serum",
+        "simple oil",
+        "skin1004 serum",
+        "aminu serum",
+        "wishcare sunscreen"
+      ],
+      "results_found": [
+        "cleared acne",
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27786984",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (mamaearth, simple) explicitly called must-have.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('brightened skin') but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have",
+        "game changer"
+      ],
+      "products_found": [
+        "mamaearth moisturizer",
+        "simple moisturizer"
+      ],
+      "results_found": [
+        "brightened skin",
+        "hydrated skin",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "31274093",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (nykaa, vaseline) explicitly called game changer.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('reduced dark spots') but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "nykaa",
+        "vaseline serum"
+      ],
+      "results_found": [
+        "reduced dark spots",
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "31271507",
+      "entity_score": 10,
+      "entity_justification": "Multiple products (deconstruct, simple) explicitly called game changer.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('glass skin/radiant') but personal experience unclear.",
+      "final_score": 15,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "deconstruct wash",
+        "simple"
+      ],
+      "results_found": [
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "34536671",
+      "entity_score": 5,
+      "entity_justification": "Product 'vaseline' mentioned with changed my skin language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, glass skin/radiant) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "changed my skin"
+      ],
+      "products_found": [
+        "vaseline",
+        "anua serum",
+        "medicube",
+        "torriden serum",
+        "glow recipe serum",
+        "rhode"
+      ],
+      "results_found": [
+        "brightened skin",
+        "glass skin/radiant",
+        "transformed skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30936371",
+      "entity_score": 5,
+      "entity_justification": "Product 'dot & key' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, plump/firm skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "dot & key sunscreen",
+        "simple"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "plump/firm skin",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "25650606",
+      "entity_score": 5,
+      "entity_justification": "Product 'plum' mentioned with changed my skin language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, transformed skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "changed my skin"
+      ],
+      "products_found": [
+        "plum serum"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "transformed skin",
+        "saw results"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "29746073",
+      "entity_score": 5,
+      "entity_justification": "Product 'chemist at play' mentioned with game changer language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (cleared acne, controlled oil) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "game changer",
+        "changed my skin"
+      ],
+      "products_found": [
+        "chemist at play wash"
+      ],
+      "results_found": [
+        "cleared acne",
+        "controlled oil",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "24950498",
+      "entity_score": 5,
+      "entity_justification": "Product 'nykaa' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, plump/firm skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "nykaa",
+        "celimax"
+      ],
+      "results_found": [
+        "brightened skin",
+        "plump/firm skin",
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "29321969",
+      "entity_score": 5,
+      "entity_justification": "Product 'beauty of joseon' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (reduced dark spots, minimized pores) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "beauty of joseon serum",
+        "celimax cream"
+      ],
+      "results_found": [
+        "reduced dark spots",
+        "minimized pores"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "31930220",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with must-have language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, hydrated skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have",
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple cream"
+      ],
+      "results_found": [
+        "brightened skin",
+        "hydrated skin",
+        "smooth skin",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "29302215",
+      "entity_score": 5,
+      "entity_justification": "Product 'innisfree' mentioned with must-have language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, plump/firm skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "innisfree"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "plump/firm skin",
+        "glass skin/radiant",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "32357612",
+      "entity_score": 5,
+      "entity_justification": "Product 'beauty of joseon' mentioned with must-have language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (glass skin/radiant, saw results) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "beauty of joseon serum",
+        "medicube mask",
+        "skin1004 ampoule",
+        "dr.althea cream",
+        "axis-y serum",
+        "tirtir"
+      ],
+      "results_found": [
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "32334562",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with must-have language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, glass skin/radiant) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "brightened skin",
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31401615",
+      "entity_score": 5,
+      "entity_justification": "Product 'nykaa' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, smooth skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "nykaa",
+        "bodywise lotion"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "smooth skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "31127670",
+      "entity_score": 5,
+      "entity_justification": "Product 'nykaa' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (evened skin tone, saw results) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "nykaa",
+        "deconstruct serum",
+        "simple"
+      ],
+      "results_found": [
+        "evened skin tone",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "33491162",
+      "entity_score": 5,
+      "entity_justification": "Product 'medicube' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (plump/firm skin, glass skin/radiant) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "medicube"
+      ],
+      "results_found": [
+        "plump/firm skin",
+        "glass skin/radiant",
+        "anti-aging results",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "28877966",
+      "entity_score": 5,
+      "entity_justification": "Product 'aminu' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, hydrated skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "aminu serum"
+      ],
+      "results_found": [
+        "brightened skin",
+        "hydrated skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "28483283",
+      "entity_score": 5,
+      "entity_justification": "Product 'bioderma' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, plump/firm skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "bioderma"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "plump/firm skin",
+        "glass skin/radiant",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "25205898",
+      "entity_score": 5,
+      "entity_justification": "Product 'the ordinary' mentioned with game changer language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, saw results) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "the ordinary"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "30567045",
+      "entity_score": 5,
+      "entity_justification": "Product 'nykaa' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, glass skin/radiant) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "nykaa"
+      ],
+      "results_found": [
+        "brightened skin",
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "25414050",
+      "entity_score": 5,
+      "entity_justification": "Product 'medicube' mentioned with must-have language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (glass skin/radiant, healed/repaired) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have",
+        "staple/essential"
+      ],
+      "products_found": [
+        "medicube serum"
+      ],
+      "results_found": [
+        "glass skin/radiant",
+        "healed/repaired",
+        "transformed skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "25377732",
+      "entity_score": 5,
+      "entity_justification": "Product 'kiehls' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, plump/firm skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "kiehls"
+      ],
+      "results_found": [
+        "brightened skin",
+        "plump/firm skin"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "30604273",
+      "entity_score": 5,
+      "entity_justification": "Product 'anua' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (transformed skin, saw results) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "anua serum",
+        "purito cream"
+      ],
+      "results_found": [
+        "transformed skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26026859",
+      "entity_score": 5,
+      "entity_justification": "Product 'bioderma' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, controlled oil) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "bioderma oil"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "controlled oil"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "27752382",
+      "entity_score": 5,
+      "entity_justification": "Product 'pond' mentioned with obsessed with language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, hydrated skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "obsessed with"
+      ],
+      "products_found": [
+        "pond lotion"
+      ],
+      "results_found": [
+        "brightened skin",
+        "hydrated skin",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "27290911",
+      "entity_score": 5,
+      "entity_justification": "Product 'cosrx' mentioned with must-have language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, glass skin/radiant) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "cosrx"
+      ],
+      "results_found": [
+        "brightened skin",
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "31243978",
+      "entity_score": 5,
+      "entity_justification": "Product 'the ordinary' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, saw results) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "the ordinary toner",
+        "dot & key sunscreen",
+        "simple",
+        "laneige toner"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "36119247",
+      "entity_score": 5,
+      "entity_justification": "Product 'cetaphil' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, plump/firm skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "cetaphil"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "plump/firm skin",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "29049094",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (hydrated skin, controlled oil) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple wash",
+        "laneige"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "controlled oil"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "28798658",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, hydrated skin) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "brightened skin",
+        "hydrated skin"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "26410014",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (brightened skin, evened skin tone) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "brightened skin",
+        "evened skin tone",
+        "glass skin/radiant",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "24650601",
+      "entity_score": 5,
+      "entity_justification": "Product 'tatcha' mentioned with obsessed with language, but link not explicit.",
+      "context_score": 10,
+      "context_justification": "Multiple specific results (glass skin/radiant, saw results) from personal experience.",
+      "final_score": 15,
+      "hg_language": [
+        "obsessed with"
+      ],
+      "products_found": [
+        "tatcha serum"
+      ],
+      "results_found": [
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "25057689",
+      "entity_score": 8,
+      "entity_justification": "Product 'olay' explicitly called must-have.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "olay serum"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "evened skin tone",
+        "saw results"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "25300454",
+      "entity_score": 8,
+      "entity_justification": "Product 'deconstruct' explicitly called game changer.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "deconstruct moisturizer"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26318277",
+      "entity_score": 8,
+      "entity_justification": "Product 'bioderma' explicitly called must-have.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "bioderma sunscreen"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "glass skin/radiant",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "24647983",
+      "entity_score": 8,
+      "entity_justification": "Product 'garnier' explicitly called must-have.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "garnier moisturizer"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "25798634",
+      "entity_score": 8,
+      "entity_justification": "Product 'la roche-posay' explicitly called holy grail.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('saw results') but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "holy grail"
+      ],
+      "products_found": [
+        "la roche-posay balm"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "26407186",
+      "entity_score": 8,
+      "entity_justification": "Product 'mamaearth' explicitly called game changer.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('saw results') but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "mamaearth wash"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "28375600",
+      "entity_score": 8,
+      "entity_justification": "Product 'paula's choice' explicitly called holy grail.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('controlled oil') but personal experience unclear.",
+      "final_score": 13,
+      "hg_language": [
+        "holy grail",
+        "must-have"
+      ],
+      "products_found": [
+        "paula's choice exfoliant"
+      ],
+      "results_found": [
+        "controlled oil",
+        "minimized pores"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "30559431",
+      "entity_score": 5,
+      "entity_justification": "Product 'neutrogena' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "neutrogena",
+        "cetaphil",
+        "nivea oil",
+        "plum moisturiser",
+        "ponds gel",
+        "simple"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "32852716",
+      "entity_score": 5,
+      "entity_justification": "Product 'celimax' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "celimax",
+        "bodywise"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "27659411",
+      "entity_score": 5,
+      "entity_justification": "Product 'chemist at play' mentioned with game changer language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "chemist at play oil"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "32763449",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('reduced dark spots') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "reduced dark spots"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "29302202",
+      "entity_score": 5,
+      "entity_justification": "Product 'neutrogena' mentioned with must-have language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "must-have",
+        "staple/essential"
+      ],
+      "products_found": [
+        "neutrogena"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "33299598",
+      "entity_score": 5,
+      "entity_justification": "Product 'clinique' mentioned with must-have language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('glass skin/radiant') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "must-have",
+        "staple/essential"
+      ],
+      "products_found": [
+        "clinique",
+        "wow",
+        "anua serum",
+        "medicube mask",
+        "drunk elephant"
+      ],
+      "results_found": [
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "33174732",
+      "entity_score": 5,
+      "entity_justification": "Product 'nivea' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('glass skin/radiant') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "nivea lotion"
+      ],
+      "results_found": [
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "24930502",
+      "entity_score": 5,
+      "entity_justification": "Product 'dr. althea' mentioned with holy grail language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('glass skin/radiant') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "holy grail"
+      ],
+      "products_found": [
+        "dr. althea cream"
+      ],
+      "results_found": [
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "30980617",
+      "entity_score": 5,
+      "entity_justification": "Product 'la roche-posay' mentioned with must-have language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "la roche-posay serum"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "33720459",
+      "entity_score": 5,
+      "entity_justification": "Product 'cosrx' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "cosrx cream",
+        "skin1004",
+        "round lab sunscreen",
+        "purito cream"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "33842621",
+      "entity_score": 5,
+      "entity_justification": "Product 'tatcha' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('glass skin/radiant') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "tatcha cream"
+      ],
+      "results_found": [
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "30992389",
+      "entity_score": 5,
+      "entity_justification": "Product 'cosrx' mentioned with must-have language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "cosrx serum"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "35555359",
+      "entity_score": 5,
+      "entity_justification": "Product 'anua' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "anua moisturiser",
+        "isntree ampoule",
+        "numbuzin serum",
+        "medicube serum"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "35343351",
+      "entity_score": 5,
+      "entity_justification": "Product 'anua' mentioned with changed my skin language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "changed my skin"
+      ],
+      "products_found": [
+        "anua serum",
+        "medicube pads",
+        "purito cream"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "29761529",
+      "entity_score": 5,
+      "entity_justification": "Product 'la roche-posay' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "la roche-posay",
+        "numbuzin",
+        "skin1004"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "25032377",
+      "entity_score": 5,
+      "entity_justification": "Product 'garnier' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('saw results') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "garnier serum"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "29542055",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple cleanser"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "27260599",
+      "entity_score": 5,
+      "entity_justification": "Product 'celimax' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('healed/repaired') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "celimax cream"
+      ],
+      "results_found": [
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "30753622",
+      "entity_score": 5,
+      "entity_justification": "Product 'anua' mentioned with 10/10 language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('cleared acne') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "anua serum",
+        "beauty of joseon toner"
+      ],
+      "results_found": [
+        "cleared acne"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "28510713",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('brightened skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "brightened skin"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "31415779",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 8,
+      "context_justification": "Specific result ('hydrated skin') with personal experience.",
+      "final_score": 13,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple",
+        "vaseline lotion"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "33867139",
+      "entity_score": 5,
+      "entity_justification": "Product 'dot & key' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('glass skin/radiant') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "dot & key serum",
+        "simple"
+      ],
+      "results_found": [
+        "glass skin/radiant",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "25755117",
+      "entity_score": 5,
+      "entity_justification": "Product 'plum' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('reduced dark spots') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "plum serum"
+      ],
+      "results_found": [
+        "reduced dark spots",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "32293580",
+      "entity_score": 5,
+      "entity_justification": "Product 'garnier' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('reduced dark spots') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "garnier serum"
+      ],
+      "results_found": [
+        "reduced dark spots",
+        "brightened skin",
+        "glass skin/radiant",
+        "healed/repaired"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "25528762",
+      "entity_score": 5,
+      "entity_justification": "Product 'cerave' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "cerave"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "25654166",
+      "entity_score": 5,
+      "entity_justification": "Product 'chemist at play' mentioned with game changer language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('controlled oil') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "game changer"
+      ],
+      "products_found": [
+        "chemist at play oil"
+      ],
+      "results_found": [
+        "controlled oil",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "33874578",
+      "entity_score": 5,
+      "entity_justification": "Product 'dot & key' mentioned with obsessed with language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('cleared acne') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "obsessed with"
+      ],
+      "products_found": [
+        "dot & key serum",
+        "simple"
+      ],
+      "results_found": [
+        "cleared acne",
+        "brightened skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "34906659",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('healed/repaired') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "35093035",
+      "entity_score": 5,
+      "entity_justification": "Product 'medicube' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('saw results') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "medicube toner"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "30258134",
+      "entity_score": 5,
+      "entity_justification": "Product 'neutrogena' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "neutrogena",
+        "cetaphil",
+        "nivea",
+        "plum moisturiser",
+        "ponds gel",
+        "simple"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "35216430",
+      "entity_score": 5,
+      "entity_justification": "Product 'anua' mentioned with holy grail language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "holy grail",
+        "staple/essential"
+      ],
+      "products_found": [
+        "anua",
+        "beauty of joseon toner",
+        "purito serum"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "controlled oil"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "28645094",
+      "entity_score": 5,
+      "entity_justification": "Product 'cerave' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('healed/repaired') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "cerave cleanser",
+        "neutrogena serum",
+        "cetaphil cleanser",
+        "eucerin serum"
+      ],
+      "results_found": [
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "28683094",
+      "entity_score": 5,
+      "entity_justification": "Product 'cerave' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('healed/repaired') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "cerave cream"
+      ],
+      "results_found": [
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "27600584",
+      "entity_score": 5,
+      "entity_justification": "Product 'neutrogena' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('healed/repaired') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "neutrogena cream"
+      ],
+      "results_found": [
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "28086427",
+      "entity_score": 5,
+      "entity_justification": "Product 'beauty of joseon' mentioned with 10/10 language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "10/10"
+      ],
+      "products_found": [
+        "beauty of joseon cream"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "28246493",
+      "entity_score": 5,
+      "entity_justification": "Product 'lakme' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('healed/repaired') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "lakme",
+        "simple"
+      ],
+      "results_found": [
+        "healed/repaired"
+      ],
+      "is_sponsored": true,
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "33866703",
+      "entity_score": 5,
+      "entity_justification": "Product 'dot & key' mentioned with must-have language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('brightened skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "must-have",
+        "staple/essential"
+      ],
+      "products_found": [
+        "dot & key moisturizer"
+      ],
+      "results_found": [
+        "brightened skin",
+        "hydrated skin",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "28373215",
+      "entity_score": 5,
+      "entity_justification": "Product 'skin1004' mentioned with must-have language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('saw results') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "skin1004"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "25625304",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('evened skin tone') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "evened skin tone",
+        "healed/repaired",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "28933932",
+      "entity_score": 5,
+      "entity_justification": "Product 'cetaphil' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "cetaphil cream"
+      ],
+      "results_found": [
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "31309860",
+      "entity_score": 5,
+      "entity_justification": "Product 'the ordinary' mentioned with must-have language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('glass skin/radiant') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "must-have"
+      ],
+      "products_found": [
+        "the ordinary",
+        "nykaa",
+        "beauty of joseon sunscreen",
+        "dr. althea cream"
+      ],
+      "results_found": [
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28500065",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('glass skin/radiant') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "glass skin/radiant",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "28650291",
+      "entity_score": 5,
+      "entity_justification": "Product 'nivea' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('smooth skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "nivea serum"
+      ],
+      "results_found": [
+        "smooth skin",
+        "glass skin/radiant"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "26122917",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('cleared acne') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "cleared acne",
+        "healed/repaired"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "26458431",
+      "entity_score": 5,
+      "entity_justification": "Product 'minimalist' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('hydrated skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "minimalist"
+      ],
+      "results_found": [
+        "hydrated skin",
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "26721344",
+      "entity_score": 5,
+      "entity_justification": "Product 'skin1004' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('saw results') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "skin1004"
+      ],
+      "results_found": [
+        "saw results"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "32860482",
+      "entity_score": 5,
+      "entity_justification": "Product 'simple' mentioned with staple/essential language, but link not explicit.",
+      "context_score": 5,
+      "context_justification": "Result mentioned ('brightened skin') but personal experience unclear.",
+      "final_score": 10,
+      "hg_language": [
+        "staple/essential"
+      ],
+      "products_found": [
+        "simple"
+      ],
+      "results_found": [
+        "brightened skin",
+        "hydrated skin"
+      ],
+      "is_sponsored": false,
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

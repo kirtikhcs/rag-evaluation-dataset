@@ -1,0 +1,14 @@
+{
+  "question": "What specific product complaints do people share, including what went wrong and which product caused the issue?",
+  "question_parsed": {
+    "entities": [
+      "A NAMED product or brand that CAUSED the problem",
+      "Not just mentioned - must be the SOURCE of the complaint"
+    ],
+    "context": "GENUINE COMPLAINT about a specific product. Must be: (1) NEGATIVE experience - not sarcasm, not 'I don't regret', (2) PERSONAL first-hand experience, (3) SPECIFIC product caused SPECIFIC problem, (4) NOT sponsored/promotional content, (5) NOT educational/hypothetical"
+  },
+  "strict_methodology": "Ultra-strict pattern matching with context verification. Disqualifies: sponsored content, sarcasm, positive reviews, educational content, product listings without complaints.",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 0,
+  "top_results": []
+}

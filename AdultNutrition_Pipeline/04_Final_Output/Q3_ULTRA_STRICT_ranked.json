@@ -1,0 +1,908 @@
+{
+  "question": "Vitamin deficiency with supplements",
+  "question_id": "Q3",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 225,
+  "top_results": [
+    {
+      "post_id": "24663618",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "34734748",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: zinc, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "29206907",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: zinc, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "28821663",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "24828308",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "34685701",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, iron | Specific: True",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "33985262",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "25890533",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: magnesium, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "31308314",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "31709191",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: B12, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "32693414",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: B12, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "33380382",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "31467016",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "25851470",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "30208520",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "25786989",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: magnesium, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "29939585",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: B12, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25137872",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31286595",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: magnesium, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "35872833",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: B12, iron | Specific: True",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "31380887",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "25653053",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "29317704",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "30015166",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, iron | Specific: True",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "30030016",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "29122966",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, iron | Specific: True",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "29582947",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: magnesium, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "32033376",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "35883516",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: magnesium, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "25634821",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "27855626",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "29610349",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "28800123",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "31139526",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "25987120",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "24179402",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "33823414",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "29754641",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26698479",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "30335957",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: zinc, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27551345",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "26969447",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: B12, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "34541549",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "25081928",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: zinc, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "33578463",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: zinc, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "28078171",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: zinc, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "31500862",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "32574260",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, iron | Specific: True",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "25524035",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "31559875",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "26085365",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "27436223",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: vitamin D, magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "29954492",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: B12, zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "33705929",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Deficiencies: iron, general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "25035894",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "26930285",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "34409812",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "25235435",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "29074668",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "26465663",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "25287353",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "25534328",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "25799763",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "25104385",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "28417213",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "33491728",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "24889868",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "29396224",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "33863509",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25266800",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "28281171",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "25941178",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "28044604",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "33716725",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "28657478",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "25184482",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "31709169",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "35260079",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "32710000",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "25311972",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "28998376",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "29521238",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: iron | Specific: True",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "24958234",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: B12 | Specific: True",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "24476689",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "31532384",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "30292912",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "26120331",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "33232297",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "25945097",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "25017238",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: general deficiency | Specific: True",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "35335593",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "35862823",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "32911772",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "25066538",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "32506856",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "31407646",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "26707606",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: iron | Specific: True",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "28382795",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: magnesium | Specific: True",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "33426526",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: zinc | Specific: True",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "28330795",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Deficiencies: vitamin D | Specific: True",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

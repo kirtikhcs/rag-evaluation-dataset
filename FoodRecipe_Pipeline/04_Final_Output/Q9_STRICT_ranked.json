@@ -1,0 +1,908 @@
+{
+  "question": "Cooking tips/hacks",
+  "question_id": "Q9",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 260,
+  "top_results": [
+    {
+      "post_id": "24640788",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, chop, season",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30420288",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: bake, chop, slice",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "28655211",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, chop, season",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "32561794",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, season",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "27908017",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, grill",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "32936016",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: slice",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "31271399",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: bake, grill, prep",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "36051440",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, grill, slice",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "27781331",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: season",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "31204747",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, slice, prep",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "35679039",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: slice, prep",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30983025",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: bake, grill, slice",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26717261",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, fry, prep",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "32099965",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "25278140",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: fry, season, prep",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "27088245",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: prep",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "24842380",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "30106006",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, fry, season",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "26851615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, prep",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "25368748",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: fry, season, prep",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "33027830",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: prep",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "30302579",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, slice, season",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "29396206",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, chop, prep",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "30984146",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: prep",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "26091857",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, grill, slice",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "35290742",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: prep",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "29479032",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, slice",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "34002954",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, fry, chop",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "30488393",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, season, prep",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "27635462",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: bake",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "28354429",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, fry, season",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "28716925",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "32135024",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: chop",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "31717578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, grill",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "31425551",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "29609802",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "25223465",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: bake",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "29880234",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "36012367",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: season, prep",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "27215753",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, slice",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "33788493",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, slice",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "30664975",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, slice",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "36023888",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "28248309",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28518187",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake, slice",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "28810652",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, chop, season",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "25174013",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, fry, season",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "33709359",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, chop",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "26110924",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "33718404",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "35004412",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, slice, prep",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "25294122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34047745",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: prep",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "31415644",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook, bake",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "27271051",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: chop, slice, season",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "25989557",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "33295341",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "32667434",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Cooking: grill",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "24935943",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, chop, prep",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "31575708",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, bake, fry",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "24509128",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, chop, prep",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "34147199",
+      "entity_score": 4,
+      "context_score": 8,
+      "final_score": 12,
+      "key_info": "Cooking: ",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "35220009",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, slice, season",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "29757534",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, chop, season",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "30608735",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "30097869",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "27372754",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, fry, chop",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "33498208",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "26867850",
+      "entity_score": 4,
+      "context_score": 8,
+      "final_score": 12,
+      "key_info": "Cooking: ",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "24947845",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "28606625",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, bake, prep",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "28653698",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, season, prep",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "30007000",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, fry, prep",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "27435859",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: slice, prep",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "29180194",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, fry, chop",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "29481445",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "34956005",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "32101893",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: grill, chop",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "24841571",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, grill, slice",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "27094109",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, prep",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "32556483",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: grill",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "28927389",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, season, prep",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "33039240",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: prep",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "28394443",
+      "entity_score": 4,
+      "context_score": 8,
+      "final_score": 12,
+      "key_info": "Cooking: ",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "32159979",
+      "entity_score": 4,
+      "context_score": 8,
+      "final_score": 12,
+      "key_info": "Cooking: ",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "31730575",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, season, marinate",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "33168229",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, season, prep",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "35159437",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, season, prep",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "25289731",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, fry, season",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "33722670",
+      "entity_score": 4,
+      "context_score": 8,
+      "final_score": 12,
+      "key_info": "Cooking: ",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "28005668",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: fry, season",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "26264628",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: season",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "31995406",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, bake, prep",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "34046028",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: grill",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "28653402",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, season",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "32867000",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, bake, fry",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "31567921",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, chop, slice",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "31155865",
+      "entity_score": 4,
+      "context_score": 8,
+      "final_score": 12,
+      "key_info": "Cooking: ",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "34189248",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: cook, bake, slice",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "30070104",
+      "entity_score": 8,
+      "context_score": 4,
+      "final_score": 12,
+      "key_info": "Cooking: season, prep",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

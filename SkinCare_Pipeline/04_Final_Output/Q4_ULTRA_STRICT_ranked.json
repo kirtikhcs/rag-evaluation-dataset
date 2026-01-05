@@ -1,0 +1,306 @@
+{
+  "question": "Affordable products with value justification",
+  "question_id": "Q4",
+  "ultra_strict_criteria": "EXPLICIT price/affordability mention + value justification (why worth it) + named products",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 33,
+  "top_results": [
+    {
+      "post_id": "33625035",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "drugstore: drugstore | Products: la roche-posay, neutrogena",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "28501934",
+      "entity_score": 10,
+      "context_score": 7,
+      "final_score": 17,
+      "key_evidence": "affordable: budget-friendly, dupe: alternative to | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "29470205",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "price: rs. 30 | Products: medicube",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "35160102",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "affordable: affordable, drugstore: drugstore | Products: the ordinary, medicube",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "35319234",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "affordable: budget friendly, drugstore: drugstore | Products: la roche-posay, cerave",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "26410036",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "price: ₹25, affordable: affordable | Products: deconstruct, the ordinary",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "32526500",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "drugstore: drugstore | Products: olay, la roche-posay",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "31856441",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "affordable: affordable | Products: cosrx, cetaphil",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "27641139",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "affordable: affordable | Products: mamaearth",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "27566154",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "affordable: affordable | Products: la roche-posay",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25318582",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_evidence": "price: under ₹300, price: ₹300 | Products: nykaa, dot & key",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "30438442",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "drugstore: pharmacy | Products: beauty of joseon",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "32004342",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_evidence": "affordable: budget-friendly | Products: plum, simple",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "28661346",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "price: just 2 | Products: axis-y",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "33299627",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_evidence": "price: just 2 | Products: wow, innisfree",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "24911706",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_evidence": "affordable: budget-friendly | Products: derma co, hyphen",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "35555359",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_evidence": "drugstore: pharmacy | Products: anua, numbuzin",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "28591877",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_evidence": "affordable: affordable | Products: the inkey list, simple",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30024263",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "affordable: affordable, drugstore: pharmacy | Products: dove",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "26722976",
+      "entity_score": 8,
+      "context_score": 5,
+      "final_score": 13,
+      "key_evidence": "affordable: budget-friendly | Products: cerave, medicube",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "31077074",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "price: under 750 | Products: aveeno",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "32071358",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "price: just 2 | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "24893282",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "price: just 3, affordable: affordable | Products: simple",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "29302202",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "affordable: affordable | Products: neutrogena",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "28263737",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "affordable: affordable | Products: dot & key",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "32334562",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "affordable: affordable | Products: simple",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "29962334",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "affordable: cheap | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "34112109",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "price: just 60, affordable: budget-friendly | Products: the ordinary",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "28483283",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "affordable: affordable, drugstore: pharmacy | Products: bioderma",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "35179283",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "price: just 2 | Products: numbuzin",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "25201502",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "affordable: affordable | Products: aveeno",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "24851440",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "affordable: affordable, drugstore: drugstore | Products: cerave",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "26410014",
+      "entity_score": 6,
+      "context_score": 5,
+      "final_score": 11,
+      "key_evidence": "price: ₹129 | Products: simple",
+      "is_relevant": true,
+      "rank": 33
+    }
+  ]
+}

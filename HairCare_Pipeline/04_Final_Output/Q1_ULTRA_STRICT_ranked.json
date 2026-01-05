@@ -1,0 +1,908 @@
+{
+  "question": "Hair fall remedies with results",
+  "question_id": "Q1",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 368,
+  "top_results": [
+    {
+      "post_id": "27020504",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, castor",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "24915864",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "33497922",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion, rosemary",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "35156421",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, hairfall + product + result | Ingredients: minoxidil, caffeine",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "30288041",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, biotin",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "34664753",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, minoxidil, amla",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "29441427",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "32682821",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, castor",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "27318825",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion, rosemary, biotin",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "30859458",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, bhringraj",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "27067127",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, amla",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "25524149",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, amla",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "30110655",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, result + hairfall | Ingredients: bhringraj, amla",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "25369180",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, amla",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27383022",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, castor",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "33938707",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion, rosemary, amla",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "29765045",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion, rosemary, biotin",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "31275939",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion, rosemary",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "31730553",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion, amla",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "35319238",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, biotin, minoxidil",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "24588377",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: ingredient + hairfall, hairfall + product + result | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "35260142",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: ingredient + hairfall, hairfall + product + result | Ingredients: onion, rosemary, biotin",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "34906671",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary, minoxidil",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "31557120",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: ingredient + hairfall, hairfall + product + result | Ingredients: rosemary, amla",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "24585024",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "28965917",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "27566180",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: minoxidil, caffeine",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "28845617",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "30329185",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "27606493",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: minoxidil, caffeine",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "24519012",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "26646277",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "27878726",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: bhringraj, amla",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "28695923",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + product + result | Ingredients: onion, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "26850985",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "28994089",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "26084320",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "34059073",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: result + hairfall | Ingredients: onion, amla",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "28156330",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, bhringraj",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "24907583",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: onion, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "29849261",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: redensyl",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "34957926",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "25932063",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "34240886",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "31518178",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, biotin",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "24479004",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: result + hairfall | Ingredients: onion, bhringraj, amla",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "29794071",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "26297621",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "27454816",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "25076828",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "30750383",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "30567292",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, result + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34687863",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, amla",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "28388540",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, result + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "33864124",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: result + hairfall | Ingredients: rosemary, caffeine",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "28408889",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: bhringraj, amla",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "27411338",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "27954516",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: onion",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "31324428",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "24706370",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "32651924",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "30935140",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, amla",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "28234507",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "30425772",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: onion, rosemary, minoxidil",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "24887970",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: onion, castor",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "35481556",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + product + result, result + hairfall | Ingredients: amla",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "26829822",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "30960053",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "31147068",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "26979939",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: biotin, caffeine",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "35696678",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "28654450",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "29308650",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: biotin, redensyl, caffeine",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "33598904",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "30385130",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: onion, rosemary, minoxidil",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "24346828",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, biotin",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "25763718",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, biotin",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "33908978",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, minoxidil, redensyl",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "28484306",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: biotin, redensyl, caffeine",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "34953404",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, result + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "29466412",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, result + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "35954550",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, hairfall + product + result | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "28896146",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + product + result | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "30610188",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "26904187",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: onion, rosemary, amla",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "28817500",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: redensyl",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "26508999",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: onion, bhringraj",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "29438923",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, result + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "30437181",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "29640150",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, biotin",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "28664194",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, result + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "28180403",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall, result + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "34888948",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, redensyl",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "28177062",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, bhringraj",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "24706417",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: rosemary, biotin",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "33912753",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: amla",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "24859326",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: ingredient + hairfall | Ingredients: bhringraj, amla",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "24706271",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "27707172",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient | Ingredients: rosemary, minoxidil, redensyl",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "30465215",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: hairfall + ingredient, ingredient + hairfall | Ingredients: rosemary",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

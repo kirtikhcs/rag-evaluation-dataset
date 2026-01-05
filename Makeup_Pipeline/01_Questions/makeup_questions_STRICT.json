@@ -1,0 +1,133 @@
+{
+  "discovery_methodology": {
+    "approach": "Analyzed 2,000 Makeup conversations for EXPLICIT, SCOREABLE patterns",
+    "dataset": "conversations_makeup.json",
+    "criteria_for_inclusion": [
+      "Pattern must have 50+ conversations with EXPLICIT content",
+      "Two evaluators must AGREE whether a conversation answers the question",
+      "Question asks for something DIRECTLY STATED, not implied"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What foundation or base products are people recommending, and for what skin type or finish?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 350,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific foundation/base product named (brand + product)",
+        "context_required": "EXPLICIT recommendation with skin type or finish mentioned",
+        "what_counts": "Foundation recommendation with stated benefit (coverage, finish, skin type)",
+        "what_does_NOT_count": "Just mentioning foundation without recommendation"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "What lipstick or lip products are people loving, and what makes them stand out?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 400,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific lip product named (brand + shade or product)",
+        "context_required": "EXPLICIT positive review or recommendation with reason",
+        "what_counts": "Lip product with stated benefit (color, longevity, formula)",
+        "what_does_NOT_count": "Just listing lip products without opinion"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "What eyeshadow palettes are people recommending, and what looks can you create with them?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 250,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific eyeshadow palette named",
+        "context_required": "EXPLICIT recommendation or look description",
+        "what_counts": "Palette with stated benefit or look created",
+        "what_does_NOT_count": "Just mentioning palette without context"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "What affordable or drugstore makeup dupes are people recommending for high-end products?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 150,
+      "strict_relevance_criteria": {
+        "entity_required": "BOTH affordable product AND high-end product it dupes",
+        "context_required": "EXPLICIT dupe comparison or affordable recommendation",
+        "what_counts": "Clear dupe pairing with comparison",
+        "what_does_NOT_count": "Just mentioning affordable products without dupe context"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "What blush or bronzer products are trending, and how do people apply them?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 300,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific blush/bronzer product named",
+        "context_required": "EXPLICIT recommendation or application technique",
+        "what_counts": "Blush/bronzer with stated benefit or application method",
+        "what_does_NOT_count": "Just mentioning blush without context"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "What concealer products do people recommend for under-eye coverage or blemishes?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific concealer product named",
+        "context_required": "EXPLICIT recommendation for under-eye or blemish coverage",
+        "what_counts": "Concealer with stated purpose and benefit",
+        "what_does_NOT_count": "Just listing concealer in routine"
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "What mascara products are people recommending for volume, length, or curl?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific mascara product named",
+        "context_required": "EXPLICIT benefit stated (volume, length, curl, no clump)",
+        "what_counts": "Mascara with specific benefit claimed",
+        "what_does_NOT_count": "Just mentioning mascara without benefit"
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "What complete makeup routines or GRWM looks are people sharing with product lists?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 350,
+      "strict_relevance_criteria": {
+        "entity_required": "Multiple products named (5+) in routine context",
+        "context_required": "EXPLICIT full face or GRWM structure",
+        "what_counts": "Complete makeup routine with product names",
+        "what_does_NOT_count": "Single product mention, partial routine"
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "What makeup hacks or techniques are people sharing for better application?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 180,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific technique or hack described",
+        "context_required": "EXPLICIT tip with method explained",
+        "what_counts": "Clear hack/technique with how-to",
+        "what_does_NOT_count": "General makeup tips without specific method"
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "What setting products (powder, spray) do people recommend for long-lasting makeup?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "Specific setting product named (powder or spray)",
+        "context_required": "EXPLICIT longevity or setting benefit",
+        "what_counts": "Setting product with stated benefit",
+        "what_does_NOT_count": "Just mentioning powder without setting context"
+      }
+    }
+  ]
+}

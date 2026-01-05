@@ -1,0 +1,909 @@
+{
+  "question": "Products recommended for specific skin types",
+  "question_id": "Q5",
+  "ultra_strict_criteria": "EXPLICIT skin type + EXPLICIT recommendation for that skin type + named products",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 179,
+  "top_results": [
+    {
+      "post_id": "30166095",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Skin type: sensitive | Products: purito, minimalist",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30298642",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Skin type: sensitive | Products: skin1004",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "31693372",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: dot & key, simple",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "30559431",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: nivea, simple",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "24768991",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: chemist at play, simple",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "34822271",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: bodywise, nivea",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "34879807",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: dr. jart, cerave",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "32281665",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: the ordinary, paula's choice",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "24950498",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: combination | Products: celimax, nykaa",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "31874630",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: anua, glow recipe",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "30258134",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: nivea, simple",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "34906668",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: cerave, simple",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "26453129",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: cerave, simple",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "33672648",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: the ordinary, simple",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27055066",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: cosrx, klairs",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "33672696",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: beauty of joseon, deconstruct",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "33698769",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: mamaearth, biotique",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "29762757",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: vaseline, pond",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "35216430",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: anua, beauty of joseon",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "29664638",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: cerave, bioderma",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "32601391",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: dot & key, fixderma",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "32402234",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: vaseline, pond",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "25318582",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: nykaa, dot & key",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "28645094",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: eucerin, cerave",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "33698802",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: nivea, pond",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "26088555",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: anua, cosrx",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "31259885",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: clinique, the ordinary",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "32526510",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: vichy, neutrogena",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "32861171",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: celimax, skin1004",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "34456523",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: nivea, dove",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31881008",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: round lab, anua",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "35679391",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: anua, la roche posay",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "35161442",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: skinceuticals, la roche-posay",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "24918927",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: simple, mixsoon",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "25805299",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: medicube, anua",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "32504866",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: the ordinary, dot & key",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "30390447",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: lakme, fixderma",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "25592741",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: plum, minimalist",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "31309860",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: beauty of joseon, the ordinary",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "28079420",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: wishcare, plum",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27028126",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: tatcha, laneige",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "32254441",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: anua, cosrx",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "29069765",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: numbuzin, medicube",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "33635004",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: nykaa, bioderma",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "30759563",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: wishcare, simple",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "26659195",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: clinique, the ordinary",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "33190833",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: anua, simple",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "29884532",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: laneige, sulwhasoo",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "24506755",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: minimalist, round lab",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "29761529",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: la roche-posay, numbuzin",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "30157503",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: wishcare, simple",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "32516799",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: plum, nykaa",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "34552624",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: celimax, simple",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "31243978",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: laneige, the ordinary",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "32855163",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: beauty of joseon, medicube",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "32276010",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: dot & key, plum",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "26590833",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: vichy, neutrogena",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "35132637",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: tatcha, laneige",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "35160152",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: celimax, simple",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "36048811",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: neutrogena, simple",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "26700698",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: clinique, anua",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "25787131",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: medicube, anua",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "33883056",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: bodywise, nykaa",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "33932619",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: wishcare, simple",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "30753622",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: anua, beauty of joseon",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "30432019",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: cerave, neutrogena",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "33624992",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: acne-prone | Products: la roche-posay, cerave",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "26348835",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: simple, skin1004",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "24455914",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: bodywise, nykaa",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "24501139",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: derma co, deconstruct",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "33950360",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: klairs, uriage",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "29706954",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: la roche-posay, nykaa",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "33700501",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: dralthea, medicube",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "31856441",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: cosrx, cetaphil",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "31882958",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: oily | Products: anua, skin1004",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "27790496",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: anua, numbuzin",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "30270462",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: sensitive | Products: nykaa, cetaphil",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "34391209",
+      "entity_score": 8,
+      "context_score": 7,
+      "final_score": 15,
+      "key_evidence": "Skin type: dry | Products: cerave, uriage",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "28797679",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: dry | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "32036767",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: celimax",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "32620620",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: oily | Products: dot & key",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "28249082",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: simple",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "29793624",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: simple",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "31784425",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: oily | Products: derma co",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "27247152",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: oily | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "31077074",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: dry | Products: aveeno",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "29087400",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: dr. althea",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "30516420",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: cetaphil",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "26152471",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: oily | Products: anua",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "29470205",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: dry | Products: medicube",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "29629355",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: kiehl",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "29746073",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "28633162",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: axis-y",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "29356521",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: acne-prone | Products: cerave",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "27754314",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: dry | Products: simple",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "29634163",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: simple",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "26744001",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: dry | Products: simple",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "28986019",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: oily | Products: dot & key",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "25167835",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: acne-prone | Products: ponds",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "29962806",
+      "entity_score": 6,
+      "context_score": 7,
+      "final_score": 13,
+      "key_evidence": "Skin type: sensitive | Products: chemist at play",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

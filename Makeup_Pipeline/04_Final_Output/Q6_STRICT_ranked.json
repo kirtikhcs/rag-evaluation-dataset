@@ -1,0 +1,908 @@
+{
+  "question": "Concealer products",
+  "question_id": "Q6",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 551,
+  "top_results": [
+    {
+      "post_id": "26337624",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac, hourglass | Benefits: light",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "30282312",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, fenty, catrice | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "34101456",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: light",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "33342461",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: light",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "35677612",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, light, medium",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29208200",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, nyx, charlotte tilbury | Benefits: light",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "30611414",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "31874640",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, hydrat, light",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "28386467",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass | Benefits: ",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "28542817",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac, fenty | Benefits: hydrat",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "30025431",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, mac | Benefits: coverage, full, long wear",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "32564987",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, elf, hourglass | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "34556698",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: catrice | Benefits: brighten",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "30994122",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, tarte, too faced | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "35093074",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, too faced | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "35542197",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, tarte, too faced | Benefits: medium, natural",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "25119379",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, fenty | Benefits: full, medium",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "35223019",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: light, medium",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "27303390",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, hourglass, charlotte tilbury | Benefits: hydrat, light, natural",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "26454553",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx, mac, charlotte tilbury | Benefits: full",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "30550643",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, la girl, fenty | Benefits: coverage, brighten, light",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "28241339",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac, kosas | Benefits: natural",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "27303374",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx | Benefits: brighten, light",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "30282342",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: coverage, hydrat, light",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "28678226",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: kosas | Benefits: full, light, medium",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "26730322",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx, kosas | Benefits: brighten",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "28458615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx, mac | Benefits: light",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "25799267",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: catrice | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "34760708",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx | Benefits: full, light, medium",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "27034923",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: charlotte tilbury, revolution | Benefits: crease, full",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "32026999",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, too faced, mac | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "30029978",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, tarte | Benefits: hydrat, light",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "31682220",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, mac, fenty | Benefits: crease, natural",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "31132960",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, nyx, mac | Benefits: light, medium",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "34247955",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars | Benefits: hydrat, light, medium",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "34760696",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf, nyx | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "24822427",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, charlotte tilbury | Benefits: light",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "34918765",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, charlotte tilbury, sheglam | Benefits: light",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "35092636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, rare beauty, hourglass | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "29577814",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, full, light",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "35223022",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx | Benefits: light",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "24377135",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf, mac | Benefits: brighten, light, natural",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "30510163",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, too faced, fenty | Benefits: light, natural",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "26543844",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: ",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "26674636",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: light",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "27928455",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx, revolution | Benefits: coverage, full, light",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "26543827",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx | Benefits: ",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "32861128",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: fenty, rare beauty, hourglass | Benefits: light, medium",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "29692238",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx, mac, revolution | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "35211873",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf, nyx | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "31475582",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nyx, sheglam | Benefits: light",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "28518894",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: light",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "35346118",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, elf | Benefits: hydrat",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "25807497",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "30991046",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: natural",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "34732320",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars | Benefits: light, medium, natural",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "36085169",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass | Benefits: light",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30431096",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, crease, hydrat",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "29884392",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, tarte, nyx | Benefits: light, natural",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "24198327",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac, kosas | Benefits: light",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "28519433",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: sheglam | Benefits: light",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "33523714",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, charlotte tilbury | Benefits: ",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "32005125",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, hourglass, kosas | Benefits: light",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "26096432",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, elf, nyx | Benefits: full, light",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "32315985",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf, revolution | Benefits: medium",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "27170113",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass, charlotte tilbury | Benefits: light",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "35166660",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: coverage, light, medium",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "33753553",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: kosas | Benefits: coverage, hydrat",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "28458609",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx, mac | Benefits: light",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25630855",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac | Benefits: medium",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "28528578",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, hourglass, charlotte tilbury | Benefits: hydrat, light, medium",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "26579828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, mac | Benefits: light",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "29076106",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf | Benefits: coverage, crease, full",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29063286",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx, mac | Benefits: full, light, medium",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "34997631",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, fenty, charlotte tilbury | Benefits: brighten, light",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "26458597",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: light",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "28093073",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, mac | Benefits: hydrat, full",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "27772518",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: fenty, charlotte tilbury, kosas | Benefits: coverage, light",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "32926934",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: tarte, mac, hourglass | Benefits: light, medium",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "25296692",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, fenty | Benefits: light",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "35879755",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars | Benefits: light",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "26659216",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, fenty, kosas | Benefits: light",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "26877464",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: nars, too faced, mac | Benefits: natural",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "25300010",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: light",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "34169994",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac, fenty | Benefits: light, medium",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "26384240",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, mac | Benefits: light, natural",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "28798814",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: hourglass, charlotte tilbury | Benefits: coverage, hydrat, full",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "30808211",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: hydrat",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "29610851",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, elf, nyx | Benefits: coverage, crease, light",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "26066634",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nyx, mac | Benefits: light, long wear",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "25650684",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: too faced, mac | Benefits: light",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "29207890",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: hydrat, light, natural",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "25161848",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, nars, elf | Benefits: ",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "26744939",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf, charlotte tilbury, sheglam | Benefits: medium",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "25299970",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: light",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "34149437",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline, mac | Benefits: medium",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "35163663",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: hydrat, full",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "35948540",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: mac | Benefits: ",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "34729232",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: maybelline | Benefits: hydrat, full, light",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "31873615",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_info": "Brands: elf | Benefits: hydrat, light, medium",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

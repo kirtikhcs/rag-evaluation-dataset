@@ -1,0 +1,68 @@
+TASK: Score how precisely this conversation answers the given research question.
+
+---
+
+RESEARCH QUESTION:
+"{question}"
+
+---
+
+CONVERSATION:
+
+post_id: {post_id}
+post_text: {post_text}
+video_description: {video_description}
+
+---
+
+SCORING METHODOLOGY:
+
+Step 1: PARSE THE QUESTION
+What exactly is the question asking for? What entities, topics, or information must be present for a conversation to be a valid answer?
+
+Step 2: EXAMINE THE CONVERSATION
+What is actually present in this conversation? What entities, topics, or information does it contain?
+
+Step 3: MEASURE THE MATCH
+How much of what the question asks for is present in this conversation?
+
+---
+
+SCORING RUBRIC:
+
+5 — COMPLETE MATCH
+Directly addresses what the question asks. All key elements present. Citing this as an answer would be unquestionable.
+
+4 — STRONG MATCH
+Clearly addresses the question with minor gaps. Relevance is obvious.
+
+3 — PARTIAL MATCH
+Addresses some aspects of the question but misses others. Related but incomplete.
+
+2 — WEAK MATCH
+Same domain but doesn't address what the question asks. Tangentially related.
+
+1 — MINIMAL MATCH
+Surface-level connection only. Keyword match but content doesn't answer the question.
+
+0 — NO MATCH
+No meaningful connection to the question.
+
+---
+
+RULES:
+
+1. Score what is explicitly present, not what is implied
+2. If the question has multiple parts, all parts must be addressed for score 5
+3. Negative content (complaints, criticism) counts equally if it addresses the question
+4. Relevance matters, not writing quality
+
+---
+
+OUTPUT (valid JSON only):
+
+{
+  "id": "{post_id}",
+  "relevance_score": <0-5>,
+  "why_relevant": "<1-2 sentences: what in the conversation matches what the question asks, or why it doesn't match. Be specific — reference actual content from the conversation.>"
+}

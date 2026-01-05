@@ -1,0 +1,701 @@
+{
+  "question": "Blood sugar with food recommendations",
+  "question_id": "Q4",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 77,
+  "top_results": [
+    {
+      "post_id": "24470336",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Links: diabetes diet, low GI | Foods: cinnamon, oats, quinoa",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "29991292",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: bs + food | Foods: oats, quinoa",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "30264412",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: diabetes diet | Foods: cinnamon, bitter gourd, oats",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "26419766",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: diabetes diet, avoid for bs | Foods: methi",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "34537051",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: bs + food, diabetes diet | Foods: quinoa",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "30028955",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: diabetes diet, avoid for bs | Foods: methi",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "34046312",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_evidence": "Links: bs + food | Foods: cinnamon, fenugreek",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "31272516",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Links: sugar spike food, avoid for bs | Foods: cinnamon",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "26858097",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food, diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "24938954",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food | Foods: cinnamon",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "25402513",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food | Foods: oats",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "26858166",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: diabetes diet | Foods: methi",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "35280036",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: sugar spike food | Foods: oats",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "26298126",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: low GI | Foods: leafy green",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "25928621",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: diabetes diet | Foods: oats",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "30673801",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: diabetes diet, low GI | Foods: ",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "25948486",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food | Foods: cinnamon",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25520385",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food, diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "27197325",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: diabetes diet | Foods: oats",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "24201842",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food, diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "26618381",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: diabetes diet | Foods: oats",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "26534235",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: diabetes diet | Foods: quinoa",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "29908437",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food | Foods: leafy green",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "32920716",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food, diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "31279117",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: avoid for bs | Foods: methi",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "25909130",
+      "entity_score": 6,
+      "context_score": 10,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food, low GI | Foods: ",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "24798156",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: bs + food | Foods: methi",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "31008825",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: low GI | Foods: oats",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "34611828",
+      "entity_score": 8,
+      "context_score": 8,
+      "final_score": 16,
+      "key_evidence": "Links: avoid for bs | Foods: methi",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "35342959",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33092026",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25235435",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "25104385",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "24889868",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "29396224",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: low GI | Foods: ",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "25266800",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "28494010",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "26706105",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: avoid for bs | Foods: ",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26561009",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "31537928",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "28806781",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "34838763",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "32856764",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "29536094",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: low GI | Foods: ",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "28245671",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "31308298",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: avoid for bs | Foods: ",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "25024143",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "35503797",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "25298830",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "25827379",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "28610324",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "28551715",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "27794999",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "25926989",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "30993676",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "25507373",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "34754838",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "31433521",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "27362580",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: low GI | Foods: ",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "29677749",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "25471213",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "25886722",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "26037565",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "29995775",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "24794546",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "26237028",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: low GI | Foods: ",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "26481192",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: avoid for bs | Foods: ",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "28074683",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "26906540",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "28327834",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "34556143",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "36173258",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "34015657",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "30757772",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "31783840",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "32626300",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: diabetes diet | Foods: ",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "32561647",
+      "entity_score": 6,
+      "context_score": 8,
+      "final_score": 14,
+      "key_evidence": "Links: bs + food | Foods: ",
+      "is_relevant": true,
+      "rank": 77
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "question": "Nutrition myths debunked",
+  "question_id": "Q9",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_threshold": 719,
+  "top_results": [
+    {
+      "post_id": "27309192",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, truth | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "25752899",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "33092026",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "24367382",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: protein, sugar, weight",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "32854494",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: carb, protein, calorie",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "31685825",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, calorie",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "29074668",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, diet",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "32710716",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: fat, sugar, diet",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "35505735",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: sugar, supplement",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "29073000",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: sugar, calorie, diet",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "27746073",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, cholesterol, sugar",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "24840608",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "32741012",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: wrong, actually | Topics: fat, calorie, diet",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "29242205",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: fat, protein, diet",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "31555309",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: protein, salt, calorie",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "35188649",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: fat, protein, calorie",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "33504502",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: carb, fat, sugar",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25229319",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, calorie",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "29483443",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, fact | Topics: fat, cholesterol, diet",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "27986757",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: protein, egg, cholesterol",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "28494010",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: lie | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "31227148",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: wrong, truth | Topics: fat, protein, calorie",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "29989419",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "27419936",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "26909298",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "28806781",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, fact | Topics: protein, diet, weight",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "31767882",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, protein, sugar",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "29920536",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: protein, sugar, calorie",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "26864391",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: fat, protein, egg",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "30090993",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: protein, sugar, diet",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "33881752",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, truth | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "24958234",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: fact, lie | Topics: fat, egg, supplement",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "26994370",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, protein, diet",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "28245671",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, misinformation | Topics: fat, sugar, calorie",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "27784628",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: protein, egg, sugar",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "24374981",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, egg",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "31345846",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "25024143",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "28054454",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, truth | Topics: protein, supplement",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "32235118",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: protein, calorie, weight",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "27429009",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: sugar, diet, supplement",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "33232297",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: fat, diet, supplement",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "27215060",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "25017238",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: protein, sugar",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "24827603",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, weight",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "25816542",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: protein, egg, diet",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "30702559",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: fat, protein, diet",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "36062712",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, truth | Topics: protein, egg, sugar",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "34392078",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: wrong, actually | Topics: diet",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "30138864",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: wrong, actually | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "30586806",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, truth | Topics: protein, diet",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "32488030",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, truth | Topics: fat, diet, weight",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "35495819",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, egg",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "25063865",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: fat, protein, calorie",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "26957209",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, truth | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "31122623",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, fact | Topics: protein, calorie, diet",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "28551715",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, lie | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30028955",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, sugar, diet",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "29205346",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: wrong, truth | Topics: supplement",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "26770168",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "34944605",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: fat, protein, calorie",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "25612877",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: fat, protein, cholesterol",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "30992489",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: protein, diet, supplement",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "25371624",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, egg",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "25928621",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, lie | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "28943823",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, protein, egg",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "36035850",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, truth | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "36083483",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, cholesterol, sugar",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "25926989",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "28732433",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: fat, protein, calorie",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "29581532",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, cleanse",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "30673801",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: wrong, actually | Topics: fat, cholesterol, sugar",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "28890892",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "29918262",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, truth | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "29206899",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "34493531",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, protein, sugar",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "26720343",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, misconception | Topics: sugar, diet, weight",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "26855600",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: lie | Topics: fat, protein, egg",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "27204780",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: carb, diet",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "28955767",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, truth | Topics: protein, egg, sugar",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "26450278",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "26786021",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth | Topics: fat, protein, egg",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "27641483",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "29191175",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, fact | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "31099244",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: fat, sugar, weight",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "31119690",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: carb, fat, egg",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "32415602",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: fat, diet",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "36119373",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: protein, egg, diet",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "32773783",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: diet, supplement",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "35290742",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, lie | Topics: protein, supplement",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "25087381",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, sugar, detox",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "31616024",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: truth, fact | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "29623611",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, lie | Topics: diet, detox",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "36023888",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: carb, fat, sugar",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "27943135",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: fact, lie | Topics: carb, fat, protein",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "27490845",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: detox",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "28575901",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: wrong, fact | Topics: fat, sugar, weight",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "33794724",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, actually | Topics: fat, cholesterol",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "31139568",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: actually, fact | Topics: fat, protein, sugar",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "28800123",
+      "entity_score": 10,
+      "context_score": 8,
+      "final_score": 18,
+      "key_info": "Myth terms: myth, debunk | Topics: sugar, diet, supplement",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}

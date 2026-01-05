@@ -1,0 +1,133 @@
+{
+  "discovery_methodology": {
+    "approach": "Analyzed 2,000 conversations for EXPLICIT, SCOREABLE patterns - not keyword matches",
+    "criteria_for_inclusion": [
+      "Pattern must have 50+ conversations with EXPLICIT content (not just keyword mention)",
+      "Two evaluators must be able to AGREE whether a conversation answers the question",
+      "Question must ask for something DIRECTLY STATED in conversations, not implied",
+      "Each question has specific ENTITY and CONTEXT requirements defined"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What specific product complaints do people share, including what went wrong and which product caused the issue?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 577,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED product or brand that caused the problem",
+        "context_required": "EXPLICIT complaint - must state what went wrong (broke out, irritated, didn't work, waste of money, etc.)",
+        "what_counts": "Personal experience describing a negative outcome with a specific product",
+        "what_does_NOT_count": "General warnings, ingredient education without personal complaint, hypothetical concerns"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "What skincare products are people calling their 'holy grail' or 'must-have', and what specific results did they achieve?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 159,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED product explicitly called holy grail, must-have, game changer, or 10/10",
+        "context_required": "EXPLICIT positive endorsement with stated results (cleared skin, reduced acne, brightened, etc.)",
+        "what_counts": "Strong personal recommendation with specific product name and outcome",
+        "what_does_NOT_count": "Generic praise without naming product, sponsored content without personal results, just listing products"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "What before-and-after skin transformations are people sharing, including timeline and products used?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 184,
+      "strict_relevance_criteria": {
+        "entity_required": "NAMED product(s) credited for the transformation",
+        "context_required": "EXPLICIT timeline (X days/weeks/months) AND visible/stated results (cleared, reduced, transformed)",
+        "what_counts": "Personal transformation story with specific duration and products named",
+        "what_does_NOT_count": "Just before/after photos without product mention, general improvement claims without timeline"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "What affordable or budget skincare products are people recommending, and what makes them worth the price?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 336,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED product with price/affordability explicitly mentioned (under ₹X, budget, affordable, cheap)",
+        "context_required": "EXPLICIT value statement - why it's worth the money (works as well as, dupe for, great results for price)",
+        "what_counts": "Budget recommendation with specific product and value justification",
+        "what_does_NOT_count": "Just mentioning a product is affordable without explaining value, price lists without recommendations"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "What skincare products do people recommend for specific skin types (oily, dry, sensitive, acne-prone)?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 122,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED product AND a specific skin type (oily, dry, combination, sensitive, acne-prone)",
+        "context_required": "EXPLICIT match statement - product is recommended FOR that skin type",
+        "what_counts": "Clear skin-type-to-product match with personal experience or explicit recommendation",
+        "what_does_NOT_count": "Just mentioning skin type without product match, generic 'for all skin types' claims"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "What product comparisons are people making, and which product do they prefer and why?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 104,
+      "strict_relevance_criteria": {
+        "entity_required": "TWO or more NAMED products being compared (X vs Y, X better than Y)",
+        "context_required": "EXPLICIT preference stated with reason (prefer X because, X is better for, chose X over Y)",
+        "what_counts": "Direct comparison with clear winner and justification",
+        "what_does_NOT_count": "Just listing multiple products, mentioning alternatives without comparison"
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "What specific effects do people attribute to particular ingredients (niacinamide, retinol, vitamin C, etc.)?",
+      "difficulty": "hard",
+      "estimated_relevant_conversations": 46,
+      "strict_relevance_criteria": {
+        "entity_required": "A SPECIFIC ingredient name (not just 'serum' or 'active')",
+        "context_required": "EXPLICIT effect attributed to that ingredient (niacinamide helped my X, retinol caused Y)",
+        "what_counts": "Personal experience linking specific ingredient to specific outcome",
+        "what_does_NOT_count": "Educational content about what ingredients do, ingredient lists without personal effects"
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "What complete morning or night skincare routines are people sharing with specific product names and order?",
+      "difficulty": "easy",
+      "estimated_relevant_conversations": 898,
+      "strict_relevance_criteria": {
+        "entity_required": "Multiple NAMED products in a routine (at least 3 products)",
+        "context_required": "EXPLICIT routine structure - morning/night/AM/PM with step order",
+        "what_counts": "Complete routine with product names and sequence",
+        "what_does_NOT_count": "Single product mentions, generic routine advice without specific products"
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "What sunscreen-specific complaints or preferences do people have (texture, white cast, finish, reapplication)?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 150,
+      "strict_relevance_criteria": {
+        "entity_required": "SUNSCREEN as the product category (can be specific brand or general)",
+        "context_required": "EXPLICIT sunscreen-specific feedback (white cast, greasy, lightweight, no cast, easy to reapply)",
+        "what_counts": "Sunscreen review with specific texture/finish/application feedback",
+        "what_does_NOT_count": "Just mentioning SPF in routine, generic 'use sunscreen' advice"
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "What acne treatments have people tried, and what were their specific results (cleared, reduced, didn't work)?",
+      "difficulty": "medium",
+      "estimated_relevant_conversations": 200,
+      "strict_relevance_criteria": {
+        "entity_required": "A NAMED product or treatment used for ACNE",
+        "context_required": "EXPLICIT acne-related outcome (cleared acne, reduced pimples, didn't help breakouts, made acne worse)",
+        "what_counts": "Personal acne treatment experience with named product and stated result",
+        "what_does_NOT_count": "General acne tips, ingredient education for acne, products that happen to be for acne-prone skin"
+      }
+    }
+  ]
+}

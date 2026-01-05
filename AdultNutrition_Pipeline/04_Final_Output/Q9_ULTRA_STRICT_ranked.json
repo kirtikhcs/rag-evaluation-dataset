@@ -1,0 +1,908 @@
+{
+  "question": "Nutrition myths debunked",
+  "question_id": "Q9",
+  "total_conversations_evaluated": 2000,
+  "conversations_meeting_ultra_strict_threshold": 134,
+  "top_results": [
+    {
+      "post_id": "32854494",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, protein, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 1
+    },
+    {
+      "post_id": "32710716",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, sugar, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 2
+    },
+    {
+      "post_id": "34593101",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 3
+    },
+    {
+      "post_id": "29073000",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: sugar, calorie, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 4
+    },
+    {
+      "post_id": "32741012",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, calorie, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 5
+    },
+    {
+      "post_id": "29242205",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 6
+    },
+    {
+      "post_id": "31555309",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, salt, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 7
+    },
+    {
+      "post_id": "35188649",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 8
+    },
+    {
+      "post_id": "33504502",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 9
+    },
+    {
+      "post_id": "29483443",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, cholesterol, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 10
+    },
+    {
+      "post_id": "28494010",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 11
+    },
+    {
+      "post_id": "31227148",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 12
+    },
+    {
+      "post_id": "24958234",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, egg | Has correction: True",
+      "is_relevant": true,
+      "rank": 13
+    },
+    {
+      "post_id": "28245671",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, sugar, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 14
+    },
+    {
+      "post_id": "27784628",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, egg, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 15
+    },
+    {
+      "post_id": "25024143",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 16
+    },
+    {
+      "post_id": "33232297",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 17
+    },
+    {
+      "post_id": "25017238",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 18
+    },
+    {
+      "post_id": "30702559",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 19
+    },
+    {
+      "post_id": "29247583",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 20
+    },
+    {
+      "post_id": "30138864",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 21
+    },
+    {
+      "post_id": "30586806",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 22
+    },
+    {
+      "post_id": "32488030",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 23
+    },
+    {
+      "post_id": "25031651",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 24
+    },
+    {
+      "post_id": "29521243",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 25
+    },
+    {
+      "post_id": "28551715",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 26
+    },
+    {
+      "post_id": "30992489",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 27
+    },
+    {
+      "post_id": "25928621",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 28
+    },
+    {
+      "post_id": "26857967",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, calorie, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 29
+    },
+    {
+      "post_id": "36035850",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 30
+    },
+    {
+      "post_id": "31565225",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, calorie, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 31
+    },
+    {
+      "post_id": "25926989",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 32
+    },
+    {
+      "post_id": "30673801",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, cholesterol, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 33
+    },
+    {
+      "post_id": "26720343",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: sugar, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 34
+    },
+    {
+      "post_id": "26855600",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, egg | Has correction: True",
+      "is_relevant": true,
+      "rank": 35
+    },
+    {
+      "post_id": "27204780",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 36
+    },
+    {
+      "post_id": "30566959",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 37
+    },
+    {
+      "post_id": "28955767",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, egg, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 38
+    },
+    {
+      "post_id": "26450278",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 39
+    },
+    {
+      "post_id": "31099244",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 40
+    },
+    {
+      "post_id": "31119690",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, egg | Has correction: True",
+      "is_relevant": true,
+      "rank": 41
+    },
+    {
+      "post_id": "32415602",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 42
+    },
+    {
+      "post_id": "36119373",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, egg, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 43
+    },
+    {
+      "post_id": "25087381",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, sugar, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 44
+    },
+    {
+      "post_id": "29623611",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: diet, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 45
+    },
+    {
+      "post_id": "36023888",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 46
+    },
+    {
+      "post_id": "27943135",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 47
+    },
+    {
+      "post_id": "28575901",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, sugar, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 48
+    },
+    {
+      "post_id": "33794724",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, cholesterol | Has correction: True",
+      "is_relevant": true,
+      "rank": 49
+    },
+    {
+      "post_id": "28800123",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: sugar, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 50
+    },
+    {
+      "post_id": "29141029",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 51
+    },
+    {
+      "post_id": "35628439",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 52
+    },
+    {
+      "post_id": "25779905",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 53
+    },
+    {
+      "post_id": "34046312",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 54
+    },
+    {
+      "post_id": "32488607",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: salt, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 55
+    },
+    {
+      "post_id": "32752184",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 56
+    },
+    {
+      "post_id": "33584962",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, protein, egg | Has correction: True",
+      "is_relevant": true,
+      "rank": 57
+    },
+    {
+      "post_id": "30369538",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 58
+    },
+    {
+      "post_id": "33582350",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 59
+    },
+    {
+      "post_id": "33865046",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 60
+    },
+    {
+      "post_id": "25242588",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, egg, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 61
+    },
+    {
+      "post_id": "25398665",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, calorie, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 62
+    },
+    {
+      "post_id": "26722317",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: egg, cholesterol, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 63
+    },
+    {
+      "post_id": "32330569",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 64
+    },
+    {
+      "post_id": "32871777",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, egg | Has correction: True",
+      "is_relevant": true,
+      "rank": 65
+    },
+    {
+      "post_id": "34556143",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: cholesterol, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 66
+    },
+    {
+      "post_id": "27437961",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, cholesterol, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 67
+    },
+    {
+      "post_id": "30885590",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, calorie, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 68
+    },
+    {
+      "post_id": "29469189",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: egg, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 69
+    },
+    {
+      "post_id": "25183547",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, calorie, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 70
+    },
+    {
+      "post_id": "30359267",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 71
+    },
+    {
+      "post_id": "24888727",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 72
+    },
+    {
+      "post_id": "35475744",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, egg | Has correction: True",
+      "is_relevant": true,
+      "rank": 73
+    },
+    {
+      "post_id": "25283197",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 74
+    },
+    {
+      "post_id": "32641945",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, sugar, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 75
+    },
+    {
+      "post_id": "28794650",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 76
+    },
+    {
+      "post_id": "25886043",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 77
+    },
+    {
+      "post_id": "25296646",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 78
+    },
+    {
+      "post_id": "32727070",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 79
+    },
+    {
+      "post_id": "32626300",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, sugar, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 80
+    },
+    {
+      "post_id": "27385720",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, sugar, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 81
+    },
+    {
+      "post_id": "26122751",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, fat, protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 82
+    },
+    {
+      "post_id": "32777554",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 83
+    },
+    {
+      "post_id": "28943827",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, calorie | Has correction: True",
+      "is_relevant": true,
+      "rank": 84
+    },
+    {
+      "post_id": "26297226",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: carb, sugar, detox | Has correction: True",
+      "is_relevant": true,
+      "rank": 85
+    },
+    {
+      "post_id": "24954207",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: egg, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 86
+    },
+    {
+      "post_id": "34875905",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: protein, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 87
+    },
+    {
+      "post_id": "29230691",
+      "entity_score": 10,
+      "context_score": 10,
+      "final_score": 20,
+      "key_evidence": "Topics: fat, diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 88
+    },
+    {
+      "post_id": "35505735",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: sugar | Has correction: True",
+      "is_relevant": true,
+      "rank": 89
+    },
+    {
+      "post_id": "30596424",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 90
+    },
+    {
+      "post_id": "24933192",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: egg | Has correction: True",
+      "is_relevant": true,
+      "rank": 91
+    },
+    {
+      "post_id": "28054454",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 92
+    },
+    {
+      "post_id": "25945097",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 93
+    },
+    {
+      "post_id": "34392078",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 94
+    },
+    {
+      "post_id": "29712738",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 95
+    },
+    {
+      "post_id": "26418706",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 96
+    },
+    {
+      "post_id": "25544683",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 97
+    },
+    {
+      "post_id": "27102798",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 98
+    },
+    {
+      "post_id": "26620341",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: protein | Has correction: True",
+      "is_relevant": true,
+      "rank": 99
+    },
+    {
+      "post_id": "32773783",
+      "entity_score": 8,
+      "context_score": 10,
+      "final_score": 18,
+      "key_evidence": "Topics: diet | Has correction: True",
+      "is_relevant": true,
+      "rank": 100
+    }
+  ]
+}
